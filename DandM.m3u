@@ -1,16 +1,1 @@
-#EXTM3U
-#EXTINF:-1 tvg-id="mclas.movistarplus.es" tvg-name="ES: M+ CLÁSICOS" tvg-logo="https://docdog.top/logo/countries/spain/movistar/M_Clasicos.png" group-title="ES | CINE & SERIES",ES: M+ CLÁSICOS
-http://neorcqds.top:8080/live/101707039548139/53f55e29f723/5634.m3u8
-#EXTINF:-1 tvg-id="mindi.movistarplus.es" tvg-name="ES: M+ INDIE" tvg-logo="https://docdog.top/logo/countries/spain/movistar/M_Indie.png" group-title="ES | CINE & SERIES",ES: M+ INDIE
-http://neorcqds.top:8080/live/101707039548139/53f55e29f723/57282.m3u8
-#EXTINF:-1 tvg-id="tdep.movistarplus.es" tvg-name="ES: TELEDEPORTE" tvg-logo="https://docdog.top/logo/countries/spain/movistar/Teledeporte.png" group-title="ES | DEPORTES",ES: TELEDEPORTE
-http://neorcqds.top:8080/live/101707039548139/53f55e29f723/5735.m3u8
-#EXTINF:-1 tvg-id="La 2" tvg-name="ES: LA 2" tvg-logo="https://docdog.top/logo/countries/spain/movistar/LA_2.png" group-title="ES | GENERAL",ES: LA 2
-http://neorcqds.top:8080/live/101707039548139/53f55e29f723/5623.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="ES: La Septima" tvg-logo="https://docdog.top/logo/countries/new/es/La_Séptima.svg.webp" group-title="ES | GENERAL",ES: La Septima
-http://neorcqds.top:8080/live/101707039548139/53f55e29f723/74064.m3u8
-#EXTINF:-1 tvg-id="baby.movistarplus.es" tvg-name="ES: BABY TV" tvg-logo="https://docdog.top/logo/countries/spain/movistar/Baby_TV.png" group-title="ES | NINOS",ES: BABY TV
-http://neorcqds.top:8080/live/101707039548139/53f55e29f723/5559.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="MEX: TLC" tvg-logo="https://docdog.top/logo/countries/mexico/tlc.png" group-title="LAME | MEXICO",MEX: TLC
-http://neorcqds.top:8080/live/101707039548139/53f55e29f723/52583.m3u8
 
