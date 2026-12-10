@@ -1443,7 +1443,7 @@ https://jmp2.uk/plu-5c2d64ffbdf11b71587184b8.m3u8
 https://cdn.mycloudstream.io/hls/live/broadcast/uwcedjt2/index.m3u8
 #EXTINF:-1 group-title="Cine y series",Tv universal uruguay
 https://stream.universal.org.uy/hls/0/stream.m3u8
-#EXTINF:-1 group-title="Cine y series",Universal (estaba en el canal 21)
+#EXTINF:-1 group-title="Cine y series",Universal
 http://45.5.117.57:8200/play/a044/index.m3u8
 #EXTINF:-1 group-title="Cine y series",Universal cinema este Op 1
 http://45.130.161.15:8000/play/a038/index.m3u8
@@ -1647,74 +1647,24 @@ https://stmv6.voxtvhd.com.br/cineclasico/cineclasico/playlist.m3u8
 https://stmv6.voxtvhd.com.br/cineterror/cineterror/playlist.m3u8
 #EXTINF:-1 group-title="Cine y series",Zylo todo novelas
 https://dtsszjrztq9ti.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-yshah5p4v45g1/ToDoNovelas_ES.m3u8
-#EXTINF:-1 group-title="Deportes",30a golf kingdom
-https://30a-tv.com/feeds/vidaa/golf.m3u8
-#EXTINF:-1 group-title="Deportes",Acc network
-http://23.237.104.106:8080/USA_ACCN/index.m3u8
-#EXTINF:-1 group-title="Deportes",As3 sport tv
-https://streamtv.as3sport.online:3394/hybrid/play.m3u8
-#EXTINF:-1 group-title="Deportes",Aym sport
-http://38.65.175.84:8000/play/a0mk/index.m3u8
-#EXTINF:-1 group-title="Deportes",Aym sports 2
-https://aym-laspo.otteravision.com/aym/laspo/laspo.m3u8
-#EXTINF:-1 group-title="Deportes",Aym sports 4
-https://aym-batv.otteravision.com/aym/batv/batv.m3u8
-#EXTINF:-1 group-title="Deportes",Aym sports 5/combatv
-https://aym-cbtv.otteravision.com/aym/cbtv/cbtv.m3u8
-#EXTINF:-1 group-title="Deportes",Aym sports 6/bltv
-https://aym-bltv.otteravision.com/aym/bltv/bltv.m3u8
-#EXTINF:-1 group-title="Deportes",Aym sports Op 1
-https://aym-as.otteravision.com/aym/as/as.m3u8
-#EXTINF:-1 group-title="Deportes",Azteca deportes (feed)
-http://45.182.22.53:8000/play/a08f/index.m3u8
-#EXTINF:-1 group-title="Deportes",Azteca deportes network 3
-https://live-manifest.production-public.tubi.io/live/6bf131c3-d664-424c-93c9-49188a788980/playlist.m3u8
-#EXTINF:-1 group-title="Deportes",Azteca deportes network 3 fast
-https://azt-dep.otteravision.com/azt/dep/dep.m3u8
-#EXTINF:-1 group-title="Deportes",Azteca deportes network Op 1
-http://186.33.57.100:8000/play/a1x4/index.m3u8
-#EXTINF:-1 group-title="Deportes",Azteca deportes network Op 2
-http://38.225.117.1:9005/play/a01w/index.m3u8
-#EXTINF:-1 group-title="Deportes",Azteca deportes network Op 3
-http://181.225.190.242:8000/play/a009
-#EXTINF:-1 group-title="Deportes",Azteca deportes network Op 4
-http://190.61.101.11:7050/play/a08l/index.m3u8?hls
 #EXTINF:-1 group-title="Deportes",Azteca deportes Op 1
-http://45.130.161.15:8000/play/a024/index.m3u8
+http://45.182.22.53:8000/play/a08f/index.m3u8
 #EXTINF:-1 group-title="Deportes",Azteca deportes Op 2
-http://177.53.153.21:8000/play/a160/index.m3u8
+https://live-manifest.production-public.tubi.io/live/6bf131c3-d664-424c-93c9-49188a788980/playlist.m3u8
 #EXTINF:-1 group-title="Deportes",Azteca deportes Op 3
-http://177.53.153.21:8000/play/a198/index.m3u8
+http://177.53.153.21:8000/play/a160/index.m3u8
 #EXTINF:-1 group-title="Deportes",Azteca deportes Op 4
-http://45.5.118.152:8000/play/a01s/index.m3u8
+http://177.53.153.21:8000/play/a198/index.m3u8
 #EXTINF:-1 group-title="Deportes",Azteca deportes Op 5
 http://45.5.117.57:8200/play/a0e5/index.m3u8
-#EXTINF:-1 group-title="Deportes",Azteca deportes Op 6
-http://38.156.13.106:8888/play/a06n/index.m3u8
-#EXTINF:-1 group-title="Deportes",Azteca deportes premium
-https://jmp2.uk/plu-65cf60d166eec80008724e6f.m3u8
-#EXTINF:-1 group-title="Deportes",Bein sports (internacional)
-https://dbrb49pjoymg4.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-ams-aws/9416579a-7851-4e11-9930-3916076984c2/0.m3u8
+#EXTINF:-1 group-title="Deportes",Bein sports  Xtra ñ
+https://dc1644a9jazgj.cloudfront.net/beIN_Sports_Xtra_Espanol.m3u8
 #EXTINF:-1 group-title="Deportes",Bein sports usa
 https://tvsen6.aynaott.com/beinsports/index.m3u8
 #EXTINF:-1 group-title="Deportes",Bein sports xtra
 https://bein-xtra-bein.amagi.tv/playlist.m3u8
-#EXTINF:-1 group-title="Deportes",Bein sports xtra en español
-https://dc1644a9jazgj.cloudfront.net/beIN_Sports_Xtra_Espanol.m3u8
 #EXTINF:-1 group-title="Deportes",Bein sports xtra ñ
-http://186.33.57.100:8000/play/a1t9/index.m3u8
-#EXTINF:-1 group-title="Deportes",Bek sports west
-https://cdn3.wowza.com/5/ZWQ1K2NYTmpFbGsr/BEK-WOWZA-1/smil:BEKPRIMEW.smil/playlist.m3u8
-#EXTINF:-1 group-title="Deportes",Big ten network
-http://23.237.104.106:8080/USA_BTN/index.m3u8
-#EXTINF:-1 group-title="Deportes",Bundes liga
-http://186.33.1.71:8000/play/a045/index.m3u8
-#EXTINF:-1 group-title="Deportes",Canal 103 espn 5
-http://45.5.118.152:8000/play/a092/index.m3u8
-#EXTINF:-1 group-title="Deportes",Canal 108 espn 3
-http://45.5.118.152:8000/play/a005/index.m3u8
-#EXTINF:-1 group-title="Deportes",Canal del futbol (ecuador)
-http://181.119.185.32:8000/play/a002/index.m3u8?hls
+https://dbrb49pjoymg4.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-ams-aws/9416579a-7851-4e11-9930-3916076984c2/0.m3u8
 #EXTINF:-1 group-title="Deportes",Canal showsport
 https://livestream.lumpentv.com.ar/hls/lumpen.m3u8
 #EXTINF:-1 group-title="Deportes",Claro sport
@@ -1727,68 +1677,30 @@ http://45.5.117.57:8200/play/a03z/index.m3u8
 http://187.245.231.227:8000/play/a0qe/index.m3u8
 #EXTINF:-1 group-title="Deportes",Claro sports 2 (mexico)
 http://201.207.54.159:8000/play/a06m/index.m3u8
-#EXTINF:-1 group-title="Deportes",Claro sports 2 / tudn usa
-http://45.5.117.57:8200/play/a02a/index.m3u8
 #EXTINF:-1 group-title="Deportes",Claro sports 2 Op 1
-http://45.182.22.53:8000/play/a09x/index.m3u8
-#EXTINF:-1 group-title="Deportes",Claro sports 2 Op 2
 http://177.53.153.21:8000/play/a11c/index.m3u8
-#EXTINF:-1 group-title="Deportes",Claro sports 2 Op 3
-http://186.33.57.100:8000/play/a15z/index.m3u8
-#EXTINF:-1 group-title="Deportes",Claro sports 2 Op 4
+#EXTINF:-1 group-title="Deportes",Claro sports 2 Op 2
 http://181.119.177.253:8000/play/a00u/index.m3u8
-#EXTINF:-1 group-title="Deportes",Claro sports 2 Op 5
+#EXTINF:-1 group-title="Deportes",Claro sports 2 Op 3
 http://45.5.117.57:8200/play/a05n/index.m3u8
-#EXTINF:-1 group-title="Deportes",Claro sports 3
-http://187.245.231.227:8000/play/a0us/index.m3u8
 #EXTINF:-1 group-title="Deportes",Claro sports Op 1
-https://jmp2.uk/plu-6320d2755e54db000783fd87.m3u8
+http://187.245.231.227:8000/play/a0us/index.m3u8
 #EXTINF:-1 group-title="Deportes",Claro sports Op 2
-http://181.66.249.246:8000/play/a03l/index.m3u8
+https://jmp2.uk/plu-6320d2755e54db000783fd87.m3u8
 #EXTINF:-1 group-title="Deportes",Claro sports Op 3
-http://177.53.153.21:8000/play/a11b/index.m3u8
+http://181.66.249.246:8000/play/a03l/index.m3u8
 #EXTINF:-1 group-title="Deportes",Claro sports Op 4
-http://186.33.57.100:8000/play/a15y/index.m3u8
+http://177.53.153.21:8000/play/a11b/index.m3u8
 #EXTINF:-1 group-title="Deportes",Claro sports Op 5
 http://181.119.177.253:8000/play/a00t/index.m3u8
 #EXTINF:-1 group-title="Deportes",Claro sports Op 6
 http://45.182.22.53:8000/play/a0c2/index.m3u8
-#EXTINF:-1 group-title="Deportes",Claro sports Op 7
-http://45.171.64.30:6060/play/a00w/index.m3u8
-#EXTINF:-1 group-title="Deportes",D-sport 2 Op 1
-http://38.210.105.10:8000/play/a0j5/index.m3u8
 #EXTINF:-1 group-title="Deportes",Dazn la liga
 http://200.115.120.1:8000/play/ca081/index.m3u8
-#EXTINF:-1 group-title="Deportes",Deportes13 (chile)
-https://origin.dpsgo.com/ssai/event/uFiYkh4CQPCPgbs7WPKhXw/master.m3u8
-#EXTINF:-1 group-title="Deportes",Deportes tvc - hnd
-http://45.5.117.57:8200/play/a0f7/index.m3u8
-#EXTINF:-1 group-title="Deportes",Deportes tvc Op 1
-http://181.119.177.253:8000/play/a06d/index.m3u8
-#EXTINF:-1 group-title="Deportes",Deportes tvc Op 2
-http://45.182.22.53:8000/play/a0aa/index.m3u8
-#EXTINF:-1 group-title="Deportes",Deportv Op 1
-http://45.188.229.33:8000/play/a1cq/index.m3u8
-#EXTINF:-1 group-title="Deportes",Directv sports 2
-http://wispcinema2.sytes.net:25461/play/JayomOVSAUQ-NK0hQUhQMc3d8kRyC_ddZs3HaLK839Q/ts
 #EXTINF:-1 group-title="Deportes",Directv sports +
 http://wispcinema2.sytes.net:25461/play/JayomOVSAUQ-NK0hQUhQMQroGw55eTiQTNR5dybuUzA/ts
 #EXTINF:-1 group-title="Deportes",Directv sports Op 1
 http://wispcinema2.sytes.net:25461/play/JayomOVSAUQ-NK0hQUhQMS-byxUSKjuSWuq7RAR-7rM/ts
-#EXTINF:-1 group-title="Deportes",Directv sports Op 2
-http://38.56.111.14:8000/play/a041/index.m3u8
-#EXTINF:-1 group-title="Deportes",Ds sports uruguay premiu
-http://186.33.57.100:8000/play/a2o3/index.m3u8
-#EXTINF:-1 group-title="Deportes",Dsports 2 Op 1
-http://199.188.103.176:8000/play/a045/index.m3u8
-#EXTINF:-1 group-title="Deportes",Dsports 2 Op 2
-http://201.240.104.137:8000/play/dtv2/index.m3u8
-#EXTINF:-1 group-title="Deportes",Dsports 2 Op 3
-http://45.188.229.33:8000/play/a1ix/index.m3u8
-#EXTINF:-1 group-title="Deportes",Dsports + Op 1
-http://181.232.188.21:8282/play/a04b/index.m3u8
-#EXTINF:-1 group-title="Deportes",Dsports deco/arg
-http://181.224.255.210:8001/play/a0s8/index.m3u8
 #EXTINF:-1 group-title="Deportes",Dsports Op 1
 http://181.66.249.246:8000/play/a0km/index.m3u8
 #EXTINF:-1 group-title="Deportes",Dsports Op 2
@@ -1799,12 +1711,6 @@ http://177.53.153.21:8000/play/a0el/index.m3u8
 http://45.188.229.33:8000/play/a1iw/index.m3u8
 #EXTINF:-1 group-title="Deportes",Dsports+ Op 1
 http://201.240.104.137:8000/play/dtvmas/index.m3u8
-#EXTINF:-1 group-title="Deportes",E sports max
-http://38.156.13.106:8888/play/a05k/index.m3u8
-#EXTINF:-1 group-title="Deportes",E_sports_max_mic
-http://38.210.105.10:8000/play/Rin/index.m3u8
-#EXTINF:-1 group-title="Deportes",Entel 2 futbol
-http://186.33.57.100:8000/play/a2il/index.m3u8
 #EXTINF:-1 group-title="Deportes",Espn2 Op 1
 http://181.224.255.210:8001/play/a0oj/index.m3u8
 #EXTINF:-1 group-title="Deportes",Espn2 Op 2
@@ -1836,12 +1742,10 @@ http://190.119.168.226:4000/play/a0at/index.m3u8
 #EXTINF:-1 group-title="Deportes",Espn 2 (chile feed peru)
 http://38.3.176.165:15002/play/a069/index.m3u8
 #EXTINF:-1 group-title="Deportes",Espn 2 (feed) Op 1
-http://181.119.177.253:8000/play/a06c/index.m3u8
-#EXTINF:-1 group-title="Deportes",Espn 2 (feed) Op 2
 http://45.182.22.53:8000/play/a0az/index.m3u8
-#EXTINF:-1 group-title="Deportes",Espn 2 (feed) Op 3
+#EXTINF:-1 group-title="Deportes",Espn 2 (feed) Op 2
 http://181.119.177.253:8000/play/a0cl/index.m3u8
-#EXTINF:-1 group-title="Deportes",Espn 2 (feed) Op 4
+#EXTINF:-1 group-title="Deportes",Espn 2 (feed) Op 3
 http://45.182.22.53:8000/play/a0ck/index.m3u8
 #EXTINF:-1 group-title="Deportes",Espn 2 latin america colombia
 http://38.211.118.56:50002/play/a0fa/index.m3u8
@@ -1886,215 +1790,161 @@ http://186.33.57.100:8000/play/a1vi/index.m3u8
 #EXTINF:-1 group-title="Deportes",Espn 2 Op 17
 http://186.33.57.100:8000/play/a2fj/index.m3u8
 #EXTINF:-1 group-title="Deportes",Espn 2 Op 18
-http://186.33.57.100:8000/play/a1kr/index.m3u8
-#EXTINF:-1 group-title="Deportes",Espn 2 Op 19
 http://205.235.6.29:8000/play/a11i/index.m3u8
-#EXTINF:-1 group-title="Deportes",Espn 2 Op 20
+#EXTINF:-1 group-title="Deportes",Espn 2 Op 19
 http://45.130.161.15:8000/play/a02x/index.m3u8
-#EXTINF:-1 group-title="Deportes",Espn 2 Op 21
-http://38.224.231.176:8000/play/a02a/index.m3u8
-#EXTINF:-1 group-title="Deportes",Espn 2 Op 22
+#EXTINF:-1 group-title="Deportes",Espn 2 Op 20
 http://38.224.231.176:8000/play/a02v/index.m3u8
-#EXTINF:-1 group-title="Deportes",Espn 2 Op 23
+#EXTINF:-1 group-title="Deportes",Espn 2 Op 21
 http://181.66.249.246:8000/play/a0ff/index.m3u8
-#EXTINF:-1 group-title="Deportes",Espn 2 Op 24
+#EXTINF:-1 group-title="Deportes",Espn 2 Op 22
 http://38.52.200.209:8000/play/a07z/index.m3u8
-#EXTINF:-1 group-title="Deportes",Espn 2 Op 25
+#EXTINF:-1 group-title="Deportes",Espn 2 Op 23
 http://38.224.48.4:8000/play/a0x0/index.m3u8
-#EXTINF:-1 group-title="Deportes",Espn 2 Op 26
+#EXTINF:-1 group-title="Deportes",Espn 2 Op 24
 http://38.224.48.4:8000/play/a0y0/index.m3u8
-#EXTINF:-1 group-title="Deportes",Espn 2 Op 27
+#EXTINF:-1 group-title="Deportes",Espn 2 Op 25
 http://190.119.143.218:8000/play/a0ls/index.m3u8
-#EXTINF:-1 group-title="Deportes",Espn 2 Op 28
+#EXTINF:-1 group-title="Deportes",Espn 2 Op 26
 http://200.59.191.177:8000/play/a0o1/index.m3u8
-#EXTINF:-1 group-title="Deportes",Espn 2 Op 29
+#EXTINF:-1 group-title="Deportes",Espn 2 Op 27
 http://181.78.21.38:8000/play/a0ck/index.m3u8
-#EXTINF:-1 group-title="Deportes",Espn 2 Op 30
+#EXTINF:-1 group-title="Deportes",Espn 2 Op 28
 http://190.60.60.114:8000/play/a048/index.m3u8
-#EXTINF:-1 group-title="Deportes",Espn 2 Op 31
+#EXTINF:-1 group-title="Deportes",Espn 2 Op 29
 http://152.231.29.139:8000/play/a09t/index.m3u8
-#EXTINF:-1 group-title="Deportes",Espn 2 Op 32
+#EXTINF:-1 group-title="Deportes",Espn 2 Op 30
 http://190.119.168.226:4000/play/a0e6/index.m3u8
-#EXTINF:-1 group-title="Deportes",Espn 2 Op 33
+#EXTINF:-1 group-title="Deportes",Espn 2 Op 31
 http://177.53.153.21:8000/play/a146/index.m3u8
-#EXTINF:-1 group-title="Deportes",Espn 2 Op 34
+#EXTINF:-1 group-title="Deportes",Espn 2 Op 32
 http://45.5.118.152:8000/play/a04k/index.m3u8
-#EXTINF:-1 group-title="Deportes",Espn 2 Op 35
+#EXTINF:-1 group-title="Deportes",Espn 2 Op 33
 http://38.19.41.143:8000/play/a0dj/index.m3u8
-#EXTINF:-1 group-title="Deportes",Espn 2 Op 36
-http://181.66.253.160:8000/play/a0ic/index.m3u8
-#EXTINF:-1 group-title="Deportes",Espn 2 Op 37
+#EXTINF:-1 group-title="Deportes",Espn 2 Op 34
 http://38.134.250.110:8000/play/a00r/index.m3u8
-#EXTINF:-1 group-title="Deportes",Espn 2 Op 38
-http://38.56.111.14:8000/play/a01c/index.m3u8
-#EXTINF:-1 group-title="Deportes",Espn 2 Op 39
+#EXTINF:-1 group-title="Deportes",Espn 2 Op 35
 http://190.108.83.69:8000/play/a0an/index.m3u8
-#EXTINF:-1 group-title="Deportes",Espn 2 Op 40
+#EXTINF:-1 group-title="Deportes",Espn 2 Op 36
 http://45.188.229.33:8000/play/a1ay/index.m3u8
-#EXTINF:-1 group-title="Deportes",Espn 2 Op 41
+#EXTINF:-1 group-title="Deportes",Espn 2 Op 37
 http://45.188.229.33:8000/play/a1jq/index.m3u8
-#EXTINF:-1 group-title="Deportes",Espn 2 Op 42
+#EXTINF:-1 group-title="Deportes",Espn 2 Op 38
 http://38.210.105.10:8000/play/a09g/index.m3u8
-#EXTINF:-1 group-title="Deportes",Espn 2 Op 43
+#EXTINF:-1 group-title="Deportes",Espn 2 Op 39
 http://45.188.229.33:8000/play/a138/index.m3u8
-#EXTINF:-1 group-title="Deportes",Espn 2 Op 44
+#EXTINF:-1 group-title="Deportes",Espn 2 Op 40
 http://45.5.117.57:8200/play/a04h/index.m3u8
-#EXTINF:-1 group-title="Deportes",Espn 2 Op 45
-http://177.53.153.207:8000/play/a00i/index.m3u8
-#EXTINF:-1 group-title="Deportes",Espn 2 Op 46
+#EXTINF:-1 group-title="Deportes",Espn 2 Op 41
 http://38.156.13.106:8888/play/a04s/index.m3u8
-#EXTINF:-1 group-title="Deportes",Espn 2 Op 47
+#EXTINF:-1 group-title="Deportes",Espn 2 Op 42
 http://45.188.229.33:8000/play/a1ko/index.m3u8
-#EXTINF:-1 group-title="Deportes",Espn 2 Op 48
+#EXTINF:-1 group-title="Deportes",Espn 2 Op 43
 http://45.188.229.33:8000/play/a18r/index.m3u8
-#EXTINF:-1 group-title="Deportes",Espn 2 Op 49
+#EXTINF:-1 group-title="Deportes",Espn 2 Op 44
 http://45.188.229.33:8000/play/a1ke/index.m3u8
-#EXTINF:-1 group-title="Deportes",Espn 2 Op 50
+#EXTINF:-1 group-title="Deportes",Espn 2 Op 45
 http://45.5.117.57:8200/play/a032/index.m3u8
-#EXTINF:-1 group-title="Deportes",Espn 2 Op 51
-http://45.188.229.33:8000/play/a1ab/index.m3u8
-#EXTINF:-1 group-title="Deportes",Espn 2 Op 52
+#EXTINF:-1 group-title="Deportes",Espn 2 Op 46
 http://190.61.101.11:7050/play/a05c/index.m3u8?hls
-#EXTINF:-1 group-title="Deportes",Espn 2 Op 53
-http://wispcinema2.sytes.net:25461/play/JayomOVSAUQ-NK0hQUhQMSpHcgp25AAZl-iU1H4M38s/ts
-#EXTINF:-1 group-title="Deportes",Espn 2 Op 54
+#EXTINF:-1 group-title="Deportes",Espn 2 Op 47
 http://181.225.96.99:8000/play/a06l/index.m3u8
-#EXTINF:-1 group-title="Deportes",Espn 2 Op 55
+#EXTINF:-1 group-title="Deportes",Espn 2 Op 48
 http://181.225.96.100:8000/play/a06l/index.m3u8
-#EXTINF:-1 group-title="Deportes",Espn 2 Op 56
+#EXTINF:-1 group-title="Deportes",Espn 2 Op 49
 http://181.225.96.98:8000/play/a06l/index.m3u8
-#EXTINF:-1 group-title="Deportes",Espn 2 Op 57
+#EXTINF:-1 group-title="Deportes",Espn 2 Op 50
 http://181.225.96.101:8000/play/a06l/index.m3u8
-#EXTINF:-1 group-title="Deportes",Espn 2 Op 58
+#EXTINF:-1 group-title="Deportes",Espn 2 Op 51
 http://181.225.96.102:8000/play/a06l/index.m3u8
-#EXTINF:-1 group-title="Deportes",Espn 2 Op 59
+#EXTINF:-1 group-title="Deportes",Espn 2 Op 52
 http://201.240.104.137:8000/play/a07z/index.m3u8
 #EXTINF:-1 group-title="Deportes",Espn 3 (feed) Op 1
 http://45.182.22.53:8000/play/a0cl/index.m3u8
 #EXTINF:-1 group-title="Deportes",Espn 3 (feed) Op 2
-http://45.182.22.53:8000/play/a09y/index.m3u8
-#EXTINF:-1 group-title="Deportes",Espn 3 (feed) Op 3
 http://181.119.177.253:8000/play/a0cm/index.m3u8
 #EXTINF:-1 group-title="Deportes",Espn 3 old
 http://181.66.249.246:8000/play/a01s/index.m3u8
 #EXTINF:-1 group-title="Deportes",Espn 3 Op 1
-http://181.225.190.242:8000/play/a01n
-#EXTINF:-1 group-title="Deportes",Espn 3 Op 2
 http://190.61.42.218:9000/play/a061/index.m3u8
-#EXTINF:-1 group-title="Deportes",Espn 3 Op 3
+#EXTINF:-1 group-title="Deportes",Espn 3 Op 2
 http://181.78.8.199:8000/play/a0b3/index.m3u8
-#EXTINF:-1 group-title="Deportes",Espn 3 Op 4
-http://45.130.161.15:8000/play/a01d/index.m3u8
-#EXTINF:-1 group-title="Deportes",Espn 3 Op 5
-http://177.53.152.117:8000/play/a04m/index.m3u8
-#EXTINF:-1 group-title="Deportes",Espn 3 Op 6
+#EXTINF:-1 group-title="Deportes",Espn 3 Op 3
 http://192.141.98.91:8000/play/a1ox/index.m3u8
-#EXTINF:-1 group-title="Deportes",Espn 3 Op 7
+#EXTINF:-1 group-title="Deportes",Espn 3 Op 4
 http://45.186.254.75:8000/play/a0aj/index.m3u8
-#EXTINF:-1 group-title="Deportes",Espn 3 Op 8
+#EXTINF:-1 group-title="Deportes",Espn 3 Op 5
 http://209.14.108.65:8000/play/a03v/index.m3u8
-#EXTINF:-1 group-title="Deportes",Espn 3 Op 9
+#EXTINF:-1 group-title="Deportes",Espn 3 Op 6
 http://201.240.104.137:8000/play/a08a/index.m3u8
-#EXTINF:-1 group-title="Deportes",Espn 3 Op 10
+#EXTINF:-1 group-title="Deportes",Espn 3 Op 7
 http://45.191.100.217:9800/play/a0bh/index.m3u8
-#EXTINF:-1 group-title="Deportes",Espn 3 Op 11
+#EXTINF:-1 group-title="Deportes",Espn 3 Op 8
 http://181.78.88.113:9800/play/a0bh/index.m3u8
-#EXTINF:-1 group-title="Deportes",Espn 3 Op 12
+#EXTINF:-1 group-title="Deportes",Espn 3 Op 9
 http://201.186.41.99:8001/play/a08r/index.m3u8
-#EXTINF:-1 group-title="Deportes",Espn 3 Op 13
-http://186.33.57.100:8000/play/a1ks/index.m3u8
-#EXTINF:-1 group-title="Deportes",Espn 3 Op 14
-http://186.33.57.100:8000/play/a1s5/index.m3u8
-#EXTINF:-1 group-title="Deportes",Espn 3 Op 15
-http://45.130.161.15:8000/play/a02y/index.m3u8
-#EXTINF:-1 group-title="Deportes",Espn 3 Op 16
+#EXTINF:-1 group-title="Deportes",Espn 3 Op 10
 http://38.224.231.176:8000/play/a02k/index.m3u8
-#EXTINF:-1 group-title="Deportes",Espn 3 Op 17
+#EXTINF:-1 group-title="Deportes",Espn 3 Op 11
 http://181.66.249.246:8000/play/a0f5/index.m3u8
-#EXTINF:-1 group-title="Deportes",Espn 3 Op 18
+#EXTINF:-1 group-title="Deportes",Espn 3 Op 12
 http://190.119.112.28:8000/play/a05r/index.m3u8
-#EXTINF:-1 group-title="Deportes",Espn 3 Op 19
+#EXTINF:-1 group-title="Deportes",Espn 3 Op 13
 http://181.78.21.38:8000/play/a05h/index.m3u8
-#EXTINF:-1 group-title="Deportes",Espn 3 Op 20
+#EXTINF:-1 group-title="Deportes",Espn 3 Op 14
 http://190.119.143.218:8000/play/a0i1/index.m3u8
-#EXTINF:-1 group-title="Deportes",Espn 3 Op 21
+#EXTINF:-1 group-title="Deportes",Espn 3 Op 15
 http://181.66.253.160:8000/play/a0m6/index.m3u8
-#EXTINF:-1 group-title="Deportes",Espn 3 Op 22
+#EXTINF:-1 group-title="Deportes",Espn 3 Op 16
 http://170.247.204.9:8000/play/a0cl/index.m3u8
-#EXTINF:-1 group-title="Deportes",Espn 3 Op 23
+#EXTINF:-1 group-title="Deportes",Espn 3 Op 17
 http://170.247.204.9:8000/play/a0ag/index.m3u8
-#EXTINF:-1 group-title="Deportes",Espn 3 Op 24
+#EXTINF:-1 group-title="Deportes",Espn 3 Op 18
 http://152.231.29.139:8000/play/a0de/index.m3u8
-#EXTINF:-1 group-title="Deportes",Espn 3 Op 25
+#EXTINF:-1 group-title="Deportes",Espn 3 Op 19
 http://38.224.48.4:8000/play/a0im/index.m3u8
-#EXTINF:-1 group-title="Deportes",Espn 3 Op 26
+#EXTINF:-1 group-title="Deportes",Espn 3 Op 20
 http://45.5.118.152:8000/play/a009/index.m3u8
-#EXTINF:-1 group-title="Deportes",Espn 3 Op 27
-http://190.60.60.114:8000/play/a04g/index.m3u8
-#EXTINF:-1 group-title="Deportes",Espn 3 Op 28
+#EXTINF:-1 group-title="Deportes",Espn 3 Op 21
 http://177.53.153.21:8000/play/a16q/index.m3u8
-#EXTINF:-1 group-title="Deportes",Espn 3 Op 29
+#EXTINF:-1 group-title="Deportes",Espn 3 Op 22
 http://190.119.168.226:4000/play/a0ed/index.m3u8
-#EXTINF:-1 group-title="Deportes",Espn 3 Op 30
+#EXTINF:-1 group-title="Deportes",Espn 3 Op 23
 http://177.53.153.21:8000/play/a13d/index.m3u8
-#EXTINF:-1 group-title="Deportes",Espn 3 Op 31
+#EXTINF:-1 group-title="Deportes",Espn 3 Op 24
 http://190.60.60.114:8000/play/a03w/index.m3u8
-#EXTINF:-1 group-title="Deportes",Espn 3 Op 32
+#EXTINF:-1 group-title="Deportes",Espn 3 Op 25
 http://200.59.191.177:8000/play/a0oh/index.m3u8
-#EXTINF:-1 group-title="Deportes",Espn 3 Op 33
+#EXTINF:-1 group-title="Deportes",Espn 3 Op 26
 http://181.66.253.160:8000/play/a0he/index.m3u8
-#EXTINF:-1 group-title="Deportes",Espn 3 Op 34
+#EXTINF:-1 group-title="Deportes",Espn 3 Op 27
 http://38.19.41.143:8000/play/a07t/index.m3u8
-#EXTINF:-1 group-title="Deportes",Espn 3 Op 35
+#EXTINF:-1 group-title="Deportes",Espn 3 Op 28
 http://38.134.250.110:8000/play/a015/index.m3u8
-#EXTINF:-1 group-title="Deportes",Espn 3 Op 36
+#EXTINF:-1 group-title="Deportes",Espn 3 Op 29
 http://181.232.188.21:8282/play/a05w/index.m3u8
-#EXTINF:-1 group-title="Deportes",Espn 3 Op 37
+#EXTINF:-1 group-title="Deportes",Espn 3 Op 30
 http://38.56.111.14:8000/play/a029/index.m3u8
-#EXTINF:-1 group-title="Deportes",Espn 3 Op 38
-http://190.108.83.69:8000/play/a039/index.m3u8
-#EXTINF:-1 group-title="Deportes",Espn 3 Op 39
+#EXTINF:-1 group-title="Deportes",Espn 3 Op 31
 http://38.210.105.10:8000/play/a0ex/index.m3u8
-#EXTINF:-1 group-title="Deportes",Espn 3 Op 40
+#EXTINF:-1 group-title="Deportes",Espn 3 Op 32
 http://38.199.5.160:8000/play/a0a4/index.m3u8
-#EXTINF:-1 group-title="Deportes",Espn 3 Op 41
-http://45.188.229.33:8000/play/a1b0/index.m3u8
-#EXTINF:-1 group-title="Deportes",Espn 3 Op 42
+#EXTINF:-1 group-title="Deportes",Espn 3 Op 33
 http://45.188.229.33:8000/play/a12v/index.m3u8
-#EXTINF:-1 group-title="Deportes",Espn 3 Op 43
-http://45.5.117.57:8200/play/a04i/index.m3u8
-#EXTINF:-1 group-title="Deportes",Espn 3 Op 44
-http://177.53.153.207:8000/play/a00k/index.m3u8
-#EXTINF:-1 group-title="Deportes",Espn 3 Op 45
+#EXTINF:-1 group-title="Deportes",Espn 3 Op 34
 http://38.156.13.106:8888/play/a04k/index.m3u8
-#EXTINF:-1 group-title="Deportes",Espn 3 Op 46
-http://38.156.13.106:8888/play/a08g/index.m3u8
-#EXTINF:-1 group-title="Deportes",Espn 3 Op 47
-http://45.188.229.33:8000/play/a1ad/index.m3u8
-#EXTINF:-1 group-title="Deportes",Espn 3 Op 48
+#EXTINF:-1 group-title="Deportes",Espn 3 Op 35
 http://45.188.229.33:8000/play/a0wf/index.m3u8
-#EXTINF:-1 group-title="Deportes",Espn 3 Op 49
-http://45.5.117.57:8200/play/a02b/index.m3u8
-#EXTINF:-1 group-title="Deportes",Espn 3 Op 50
+#EXTINF:-1 group-title="Deportes",Espn 3 Op 36
 http://45.170.130.224:8000/play/a03s/index.m3u8
-#EXTINF:-1 group-title="Deportes",Espn 3 Op 51
-http://190.61.101.11:7050/play/a05d/index.m3u8?hls
-#EXTINF:-1 group-title="Deportes",Espn 3 Op 52
-http://wispcinema2.sytes.net:25461/play/JayomOVSAUQ-NK0hQUhQMXjZzU-BN6NONgmOOvn-_9Q/ts
-#EXTINF:-1 group-title="Deportes",Espn 3 Op 53
+#EXTINF:-1 group-title="Deportes",Espn 3 Op 37
 http://181.225.96.99:8000/play/a06e/index.m3u8
-#EXTINF:-1 group-title="Deportes",Espn 3 Op 54
+#EXTINF:-1 group-title="Deportes",Espn 3 Op 38
 http://181.225.96.100:8000/play/a06e/index.m3u8
-#EXTINF:-1 group-title="Deportes",Espn 3 Op 55
+#EXTINF:-1 group-title="Deportes",Espn 3 Op 39
 http://181.225.96.101:8000/play/a06e/index.m3u8
-#EXTINF:-1 group-title="Deportes",Espn 3 Op 56
+#EXTINF:-1 group-title="Deportes",Espn 3 Op 40
 http://181.225.96.102:8000/play/a06e/index.m3u8
-#EXTINF:-1 group-title="Deportes",Espn 4 (feed) Op 1
-http://45.182.22.53:8000/play/a08p/index.m3u8
-#EXTINF:-1 group-title="Deportes",Espn 4 (feed) Op 2
-http://45.182.22.53:8000/play/a09z/index.m3u8
-#EXTINF:-1 group-title="Deportes",Espn 4 (feed) Op 3
-http://181.119.177.253:8000/play/a022/index.m3u8
 #EXTINF:-1 group-title="Deportes",Espn 4 Op 1
 http://190.61.42.218:9000/play/a07f/index.m3u8
 #EXTINF:-1 group-title="Deportes",Espn 4 Op 2
@@ -2102,86 +1952,58 @@ http://38.52.200.209:8000/play/a05t/index.m3u8
 #EXTINF:-1 group-title="Deportes",Espn 4 Op 3
 http://181.78.8.199:8000/play/a0kf/index.m3u8
 #EXTINF:-1 group-title="Deportes",Espn 4 Op 4
-http://45.130.161.15:8000/play/a01e/index.m3u8
-#EXTINF:-1 group-title="Deportes",Espn 4 Op 5
 http://181.66.249.246:8000/play/a024/index.m3u8
-#EXTINF:-1 group-title="Deportes",Espn 4 Op 6
+#EXTINF:-1 group-title="Deportes",Espn 4 Op 5
 http://192.141.98.91:8000/play/a0z4/index.m3u8
-#EXTINF:-1 group-title="Deportes",Espn 4 Op 7
-http://177.53.153.21:8000/play/a168/index.m3u8
-#EXTINF:-1 group-title="Deportes",Espn 4 Op 8
+#EXTINF:-1 group-title="Deportes",Espn 4 Op 6
 http://170.247.204.9:8000/play/a021/index.m3u8
-#EXTINF:-1 group-title="Deportes",Espn 4 Op 9
-http://45.191.100.217:9800/play/a0gc/index.m3u8
-#EXTINF:-1 group-title="Deportes",Espn 4 Op 10
-http://181.78.88.113:9800/play/a0gc/index.m3u8
-#EXTINF:-1 group-title="Deportes",Espn 4 Op 11
-http://201.186.41.99:8001/play/a088/index.m3u8
-#EXTINF:-1 group-title="Deportes",Espn 4 Op 12
+#EXTINF:-1 group-title="Deportes",Espn 4 Op 7
 http://205.235.6.29:8000/play/a11h/index.m3u8
-#EXTINF:-1 group-title="Deportes",Espn 4 Op 13
-http://45.130.161.15:8000/play/a02f/index.m3u8
-#EXTINF:-1 group-title="Deportes",Espn 4 Op 14
+#EXTINF:-1 group-title="Deportes",Espn 4 Op 8
 http://181.66.249.246:8000/play/a0g4/index.m3u8
-#EXTINF:-1 group-title="Deportes",Espn 4 Op 15
+#EXTINF:-1 group-title="Deportes",Espn 4 Op 9
 http://190.119.112.28:8000/play/a06n/index.m3u8
-#EXTINF:-1 group-title="Deportes",Espn 4 Op 16
+#EXTINF:-1 group-title="Deportes",Espn 4 Op 10
 http://38.224.48.4:8000/play/a0ov/index.m3u8
-#EXTINF:-1 group-title="Deportes",Espn 4 Op 17
-http://186.33.57.100:8000/play/a15w/index.m3u8
-#EXTINF:-1 group-title="Deportes",Espn 4 Op 18
+#EXTINF:-1 group-title="Deportes",Espn 4 Op 11
 http://190.119.143.218:8000/play/a0ii/index.m3u8
-#EXTINF:-1 group-title="Deportes",Espn 4 Op 19
+#EXTINF:-1 group-title="Deportes",Espn 4 Op 12
 http://190.119.168.226:4000/play/a0dz/index.m3u8
-#EXTINF:-1 group-title="Deportes",Espn 4 Op 20
+#EXTINF:-1 group-title="Deportes",Espn 4 Op 13
 http://45.5.118.152:8000/play/a004/index.m3u8
-#EXTINF:-1 group-title="Deportes",Espn 4 Op 21
+#EXTINF:-1 group-title="Deportes",Espn 4 Op 14
 http://38.224.231.176:8000/play/a03q/index.m3u8
-#EXTINF:-1 group-title="Deportes",Espn 4 Op 22
+#EXTINF:-1 group-title="Deportes",Espn 4 Op 15
 http://190.60.60.114:8000/play/a02w/index.m3u8
-#EXTINF:-1 group-title="Deportes",Espn 4 Op 23
+#EXTINF:-1 group-title="Deportes",Espn 4 Op 16
 http://181.78.21.38:8000/play/a04p/index.m3u8
-#EXTINF:-1 group-title="Deportes",Espn 4 Op 24
+#EXTINF:-1 group-title="Deportes",Espn 4 Op 17
 http://200.59.191.177:8000/play/a0pz/index.m3u8
-#EXTINF:-1 group-title="Deportes",Espn 4 Op 25
+#EXTINF:-1 group-title="Deportes",Espn 4 Op 18
 http://177.53.153.21:8000/play/a16r/index.m3u8
-#EXTINF:-1 group-title="Deportes",Espn 4 Op 26
-http://177.53.153.21:8000/play/a13e/index.m3u8
-#EXTINF:-1 group-title="Deportes",Espn 4 Op 27
-http://181.78.8.199:8000/play/a0do/index.m3u8
-#EXTINF:-1 group-title="Deportes",Espn 4 Op 28
+#EXTINF:-1 group-title="Deportes",Espn 4 Op 19
 http://38.56.111.14:8000/play/a00h/index.m3u8
-#EXTINF:-1 group-title="Deportes",Espn 4 Op 29
-http://45.5.117.57:8200/play/a01g/index.m3u8
-#EXTINF:-1 group-title="Deportes",Espn 4 Op 30
-http://45.5.117.57:8200/play/a02c/index.m3u8
-#EXTINF:-1 group-title="Deportes",Espn 4 Op 31
+#EXTINF:-1 group-title="Deportes",Espn 4 Op 20
 http://38.210.105.10:8000/play/a0fd/index.m3u8
-#EXTINF:-1 group-title="Deportes",Espn 4 Op 32
+#EXTINF:-1 group-title="Deportes",Espn 4 Op 21
 http://38.199.5.160:8000/play/a0em/index.m3u8
-#EXTINF:-1 group-title="Deportes",Espn 4 Op 33
+#EXTINF:-1 group-title="Deportes",Espn 4 Op 22
 http://45.188.229.33:8000/play/a1dg/index.m3u8
-#EXTINF:-1 group-title="Deportes",Espn 4 Op 34
+#EXTINF:-1 group-title="Deportes",Espn 4 Op 23
 http://45.188.229.33:8000/play/a10g/index.m3u8
-#EXTINF:-1 group-title="Deportes",Espn 4 Op 35
+#EXTINF:-1 group-title="Deportes",Espn 4 Op 24
 http://38.156.13.106:8888/play/a02h/index.m3u8
-#EXTINF:-1 group-title="Deportes",Espn 4 Op 36
-http://45.170.130.224:8000/play/a02k/index.m3u8
-#EXTINF:-1 group-title="Deportes",Espn 4 Op 37
-http://190.61.101.11:7050/play/a08p/index.m3u8?hls
-#EXTINF:-1 group-title="Deportes",Espn 4 Op 38
-http://200.59.191.177:8000/play/a0pz/index.m3u8?hls
-#EXTINF:-1 group-title="Deportes",Espn 4 Op 39
+#EXTINF:-1 group-title="Deportes",Espn 4 Op 25
 http://wispcinema2.sytes.net:25461/play/JayomOVSAUQ-NK0hQUhQMT0QLFB10swvviuVI3yJzpI/ts
-#EXTINF:-1 group-title="Deportes",Espn 4 Op 40
+#EXTINF:-1 group-title="Deportes",Espn 4 Op 26
 http://181.225.96.99:8000/play/a075/index.m3u8
-#EXTINF:-1 group-title="Deportes",Espn 4 Op 41
+#EXTINF:-1 group-title="Deportes",Espn 4 Op 27
 http://181.225.96.100:8000/play/a075/index.m3u8
-#EXTINF:-1 group-title="Deportes",Espn 4 Op 42
+#EXTINF:-1 group-title="Deportes",Espn 4 Op 28
 http://181.225.96.101:8000/play/a075/index.m3u8
-#EXTINF:-1 group-title="Deportes",Espn 4 Op 43
+#EXTINF:-1 group-title="Deportes",Espn 4 Op 29
 http://181.225.96.102:8000/play/a075/index.m3u8
-#EXTINF:-1 group-title="Deportes",Espn 4 Op 44
+#EXTINF:-1 group-title="Deportes",Espn 4 Op 30
 http://201.240.104.137:8000/play/a089/index.m3u8
 #EXTINF:-1 group-title="Deportes",Espn 4hd Op 1
 http://152.231.29.139:8000/play/a0dd/index.m3u8
@@ -2189,10 +2011,6 @@ http://152.231.29.139:8000/play/a0dd/index.m3u8
 http://186.33.57.100:8000/play/a1rn/index.m3u8
 #EXTINF:-1 group-title="Deportes",Espn 4hd Op 3
 http://181.78.8.199:8000/play/a09b/index.m3u8
-#EXTINF:-1 group-title="Deportes",Espn 4hd Op 4
-http://181.66.253.160:8000/play/a0mp/index.m3u8
-#EXTINF:-1 group-title="Deportes",Espn 4hd Op 5
-http://190.108.83.69:8000/play/a04h/index.m3u8
 #EXTINF:-1 group-title="Deportes",Espn 5 (feed) Op 1
 http://45.182.22.53:8000/play/a0ch/index.m3u8
 #EXTINF:-1 group-title="Deportes",Espn 5 (feed) Op 2
@@ -2202,90 +2020,94 @@ http://181.119.177.253:8000/play/a04y/index.m3u8
 #EXTINF:-1 group-title="Deportes",Espn 5 (sudamerica)
 http://45.191.100.217:9800/play/a0bs/index.m3u8
 #EXTINF:-1 group-title="Deportes",Espn 5 Op 1
-http://181.225.190.242:8000/play/a01p
+http://181.78.8.199:8000/play/a0do/index.m3u8
 #EXTINF:-1 group-title="Deportes",Espn 5 Op 2
-http://190.61.42.218:9000/play/a082/index.m3u8
+http://45.170.130.224:8000/play/a02k/index.m3u8
 #EXTINF:-1 group-title="Deportes",Espn 5 Op 3
-http://177.53.153.21:8000/play/a14w/index.m3u8
+http://181.225.190.242:8000/play/a01p
 #EXTINF:-1 group-title="Deportes",Espn 5 Op 4
-http://192.141.98.91:8000/play/a1z1/index.m3u8
+http://190.61.42.218:9000/play/a082/index.m3u8
 #EXTINF:-1 group-title="Deportes",Espn 5 Op 5
-http://192.141.98.91:8000/play/a1yo/index.m3u8
+http://177.53.153.21:8000/play/a14w/index.m3u8
 #EXTINF:-1 group-title="Deportes",Espn 5 Op 6
-http://192.141.98.91:8000/play/a1om/index.m3u8
+http://192.141.98.91:8000/play/a1z1/index.m3u8
 #EXTINF:-1 group-title="Deportes",Espn 5 Op 7
-http://209.14.108.65:8000/play/a01u/index.m3u8
+http://192.141.98.91:8000/play/a1yo/index.m3u8
 #EXTINF:-1 group-title="Deportes",Espn 5 Op 8
-http://181.232.188.21:8282/play/321/index.m3u8
+http://192.141.98.91:8000/play/a1om/index.m3u8
 #EXTINF:-1 group-title="Deportes",Espn 5 Op 9
-http://158.172.217.18:8000/play/a01h/index.m3u8
+http://209.14.108.65:8000/play/a01u/index.m3u8
 #EXTINF:-1 group-title="Deportes",Espn 5 Op 10
-http://170.247.204.9:8000/play/a0a8/index.m3u8
+http://181.232.188.21:8282/play/321/index.m3u8
 #EXTINF:-1 group-title="Deportes",Espn 5 Op 11
-http://181.78.88.113:9800/play/a0bs/index.m3u8
+http://158.172.217.18:8000/play/a01h/index.m3u8
 #EXTINF:-1 group-title="Deportes",Espn 5 Op 12
-http://186.33.57.100:8000/play/a1vh/index.m3u8
+http://170.247.204.9:8000/play/a0a8/index.m3u8
 #EXTINF:-1 group-title="Deportes",Espn 5 Op 13
-http://45.130.161.15:8000/play/a04m/index.m3u8
+http://181.78.88.113:9800/play/a0bs/index.m3u8
 #EXTINF:-1 group-title="Deportes",Espn 5 Op 14
-http://177.53.152.117:8000/play/a049/index.m3u8
+http://186.33.57.100:8000/play/a1vh/index.m3u8
 #EXTINF:-1 group-title="Deportes",Espn 5 Op 15
-http://38.224.231.176:8000/play/a02b/index.m3u8
+http://45.130.161.15:8000/play/a04m/index.m3u8
 #EXTINF:-1 group-title="Deportes",Espn 5 Op 16
-http://190.119.112.28:8000/play/a05n/index.m3u8
+http://177.53.152.117:8000/play/a049/index.m3u8
 #EXTINF:-1 group-title="Deportes",Espn 5 Op 17
-http://38.224.48.4:8000/play/a0xz/index.m3u8
+http://38.224.231.176:8000/play/a02b/index.m3u8
 #EXTINF:-1 group-title="Deportes",Espn 5 Op 18
-http://38.224.48.4:8000/play/a0ig/index.m3u8
+http://190.119.112.28:8000/play/a05n/index.m3u8
 #EXTINF:-1 group-title="Deportes",Espn 5 Op 19
-http://152.231.29.139:8000/play/a0ec/index.m3u8
+http://38.224.48.4:8000/play/a0xz/index.m3u8
 #EXTINF:-1 group-title="Deportes",Espn 5 Op 20
-http://181.66.249.246:8000/play/a0ey/index.m3u8
+http://38.224.48.4:8000/play/a0ig/index.m3u8
 #EXTINF:-1 group-title="Deportes",Espn 5 Op 21
-http://190.119.168.226:4000/play/a0f9/index.m3u8
+http://152.231.29.139:8000/play/a0ec/index.m3u8
 #EXTINF:-1 group-title="Deportes",Espn 5 Op 22
-http://190.119.168.226:4000/play/a0eq/index.m3u8
+http://181.66.249.246:8000/play/a0ey/index.m3u8
 #EXTINF:-1 group-title="Deportes",Espn 5 Op 23
-http://190.60.60.114:8000/play/a049/index.m3u8
+http://190.119.168.226:4000/play/a0f9/index.m3u8
 #EXTINF:-1 group-title="Deportes",Espn 5 Op 24
-http://190.119.143.218:8000/play/a0hs/index.m3u8
+http://190.119.168.226:4000/play/a0eq/index.m3u8
 #EXTINF:-1 group-title="Deportes",Espn 5 Op 25
-http://38.224.231.176:8000/play/a01h/index.m3u8
+http://190.60.60.114:8000/play/a049/index.m3u8
 #EXTINF:-1 group-title="Deportes",Espn 5 Op 26
-http://200.59.191.177:8000/play/a0p1/index.m3u8
+http://190.119.143.218:8000/play/a0hs/index.m3u8
 #EXTINF:-1 group-title="Deportes",Espn 5 Op 27
-http://38.56.111.14:8000/play/a021/index.m3u8
+http://38.224.231.176:8000/play/a01h/index.m3u8
 #EXTINF:-1 group-title="Deportes",Espn 5 Op 28
-http://45.5.117.57:8200/play/a04f/index.m3u8
+http://200.59.191.177:8000/play/a0p1/index.m3u8
 #EXTINF:-1 group-title="Deportes",Espn 5 Op 29
-http://45.5.117.57:8200/play/a0fw/index.m3u8
+http://38.56.111.14:8000/play/a021/index.m3u8
 #EXTINF:-1 group-title="Deportes",Espn 5 Op 30
-http://45.188.229.33:8000/play/a12n/index.m3u8
+http://45.5.117.57:8200/play/a04f/index.m3u8
 #EXTINF:-1 group-title="Deportes",Espn 5 Op 31
-http://38.156.13.106:8888/play/a04f/index.m3u8
+http://45.5.117.57:8200/play/a0fw/index.m3u8
 #EXTINF:-1 group-title="Deportes",Espn 5 Op 32
-http://45.188.229.33:8000/play/a1jy/index.m3u8
+http://45.188.229.33:8000/play/a12n/index.m3u8
 #EXTINF:-1 group-title="Deportes",Espn 5 Op 33
-http://45.188.229.33:8000/play/a1kz/index.m3u8
+http://38.156.13.106:8888/play/a04f/index.m3u8
 #EXTINF:-1 group-title="Deportes",Espn 5 Op 34
-http://38.156.13.106:8888/play/a052/index.m3u8
+http://45.188.229.33:8000/play/a1jy/index.m3u8
 #EXTINF:-1 group-title="Deportes",Espn 5 Op 35
-http://45.188.229.33:8000/play/a1k9/index.m3u8
+http://45.188.229.33:8000/play/a1kz/index.m3u8
 #EXTINF:-1 group-title="Deportes",Espn 5 Op 36
-http://190.61.101.11:7050/play/a06j/index.m3u8?hls
+http://38.156.13.106:8888/play/a052/index.m3u8
 #EXTINF:-1 group-title="Deportes",Espn 5 Op 37
-http://wispcinema2.sytes.net:25461/play/JayomOVSAUQ-NK0hQUhQMZdk9rmhWGINtXR8MlDjPI8/ts
+http://45.188.229.33:8000/play/a1k9/index.m3u8
 #EXTINF:-1 group-title="Deportes",Espn 5 Op 38
-http://181.225.96.99:8000/play/a069/index.m3u8
+http://190.61.101.11:7050/play/a06j/index.m3u8?hls
 #EXTINF:-1 group-title="Deportes",Espn 5 Op 39
-http://181.225.96.100:8000/play/a069/index.m3u8
+http://wispcinema2.sytes.net:25461/play/JayomOVSAUQ-NK0hQUhQMZdk9rmhWGINtXR8MlDjPI8/ts
 #EXTINF:-1 group-title="Deportes",Espn 5 Op 40
-http://181.225.96.98:8000/play/a069/index.m3u8
+http://181.225.96.99:8000/play/a069/index.m3u8
 #EXTINF:-1 group-title="Deportes",Espn 5 Op 41
-http://181.225.96.101:8000/play/a069/index.m3u8
+http://181.225.96.100:8000/play/a069/index.m3u8
 #EXTINF:-1 group-title="Deportes",Espn 5 Op 42
-http://181.225.96.102:8000/play/a069/index.m3u8
+http://181.225.96.98:8000/play/a069/index.m3u8
 #EXTINF:-1 group-title="Deportes",Espn 5 Op 43
+http://181.225.96.101:8000/play/a069/index.m3u8
+#EXTINF:-1 group-title="Deportes",Espn 5 Op 44
+http://181.225.96.102:8000/play/a069/index.m3u8
+#EXTINF:-1 group-title="Deportes",Espn 5 Op 45
 http://201.240.104.137:8000/play/a07w/index.m3u8
 #EXTINF:-1 group-title="Deportes",Espn 5hd Op 1
 http://45.186.254.75:8000/play/a07z/index.m3u8
@@ -2507,187 +2329,169 @@ http://181.225.96.98:8000/play/a06z/index.m3u8
 http://181.225.96.101:8000/play/a06z/index.m3u8
 #EXTINF:-1 group-title="Deportes",Espn 7 Op 44
 http://181.225.96.102:8000/play/a06z/index.m3u8
-#EXTINF:-1 group-title="Deportes",Espn 7hd Op 1
+#EXTINF:-1 group-title="Deportes",Espn 7 Op 45
 http://181.66.253.160:8000/play/a0mh/index.m3u8
-#EXTINF:-1 group-title="Deportes",Espn 7hd Op 2
+#EXTINF:-1 group-title="Deportes",Espn 7 Op 46
 http://190.108.83.69:8000/play/a049/index.m3u8
-#EXTINF:-1 group-title="Deportes",Espn 7hd Op 3
+#EXTINF:-1 group-title="Deportes",Espn 7 Op 47
 http://38.210.105.10:8000/play/a042/index.m3u8
-#EXTINF:-1 group-title="Deportes",Espn 7hd Op 4
+#EXTINF:-1 group-title="Deportes",Espn 7 Op 48
 http://38.199.5.160:8000/play/a07w/index.m3u8
-#EXTINF:-1 group-title="Deportes",Espn (feed) Op 1
-http://45.182.22.53:8000/play/a0ay/index.m3u8
-#EXTINF:-1 group-title="Deportes",Espn (feed) Op 2
-http://45.182.22.53:8000/play/a0cj/index.m3u8
-#EXTINF:-1 group-title="Deportes",Espn (peru)
-http://181.224.255.210:8001/play/a0sa/index.m3u8?hls
-#EXTINF:-1 group-title="Deportes",Espn (peru) Op 1
-http://181.224.255.210:8001/play/a0sa/index.m3u8
-#EXTINF:-1 group-title="Deportes",Espn co Op 1
-http://45.170.130.224:8000/play/a034/index.m3u8
-#EXTINF:-1 group-title="Deportes",Espn co Op 2
-http://181.78.21.38:8000/play/a0cp/index.m3u8
-#EXTINF:-1 group-title="Deportes",Espn co Op 3
-http://158.172.217.18:8000/play/a023/index.m3u8
-#EXTINF:-1 group-title="Deportes",Espn co Op 4
-http://38.19.41.143:8000/play/a05v/index.m3u8
-#EXTINF:-1 group-title="Deportes",Espn deportes
-http://154.12.107.98:8000/play/a08s
-#EXTINF:-1 group-title="Deportes",Espn extra
-http://38.65.175.84:8000/play/a0kf/index.m3u8
-#EXTINF:-1 group-title="Deportes",Espn iptv
-http://45.5.117.57:8200/play/a0gv/index.m3u8
-#EXTINF:-1 group-title="Deportes",Espn latin america colombia
-http://181.78.211.244:8005/play/a08q/index.m3u8
-#EXTINF:-1 group-title="Deportes",Espn latin america mexico
-http://168.228.44.241:9997/play/a06p/index.m3u8
 #EXTINF:-1 group-title="Deportes",Espn Op 1
-http://190.61.42.218:9000/play/a05t/index.m3u8
+http://38.65.175.84:8000/play/a0kf/index.m3u8
 #EXTINF:-1 group-title="Deportes",Espn Op 2
-http://170.247.204.9:8000/play/a04p/index.m3u8
+http://45.5.117.57:8200/play/a0gv/index.m3u8
 #EXTINF:-1 group-title="Deportes",Espn Op 3
-http://181.78.8.199:8000/play/a0b1/index.m3u8
+http://181.78.211.244:8005/play/a08q/index.m3u8
 #EXTINF:-1 group-title="Deportes",Espn Op 4
-http://181.205.205.170:8001/play/a0ua/index.m3u8
+http://168.228.44.241:9997/play/a06p/index.m3u8
 #EXTINF:-1 group-title="Deportes",Espn Op 5
-http://181.205.205.170:8001/play/a0tg/index.m3u8
+http://190.61.42.218:9000/play/a05t/index.m3u8
 #EXTINF:-1 group-title="Deportes",Espn Op 6
-http://181.119.177.253:8000/play/a0ck/index.m3u8
+http://170.247.204.9:8000/play/a04p/index.m3u8
 #EXTINF:-1 group-title="Deportes",Espn Op 7
-http://38.224.231.176:8000/play/a0e6/index.m3u8
+http://181.78.8.199:8000/play/a0b1/index.m3u8
 #EXTINF:-1 group-title="Deportes",Espn Op 8
-http://181.66.249.246:8000/play/a016/index.m3u8
+http://181.205.205.170:8001/play/a0ua/index.m3u8
 #EXTINF:-1 group-title="Deportes",Espn Op 9
-http://192.141.98.91:8000/play/a1qe/index.m3u8
+http://181.205.205.170:8001/play/a0tg/index.m3u8
 #EXTINF:-1 group-title="Deportes",Espn Op 10
-http://192.141.98.91:8000/play/a1z3/index.m3u8
+http://181.119.177.253:8000/play/a0ck/index.m3u8
 #EXTINF:-1 group-title="Deportes",Espn Op 11
-http://45.186.254.75:8000/play/a07x/index.m3u8
+http://38.224.231.176:8000/play/a0e6/index.m3u8
 #EXTINF:-1 group-title="Deportes",Espn Op 12
-http://192.141.98.91:8000/play/a1ly/index.m3u8
+http://181.66.249.246:8000/play/a016/index.m3u8
 #EXTINF:-1 group-title="Deportes",Espn Op 13
-http://209.14.108.65:8000/play/a01a/index.m3u8
+http://192.141.98.91:8000/play/a1qe/index.m3u8
 #EXTINF:-1 group-title="Deportes",Espn Op 14
-http://45.191.100.217:9800/play/a0h3/index.m3u8
+http://192.141.98.91:8000/play/a1z3/index.m3u8
 #EXTINF:-1 group-title="Deportes",Espn Op 15
-http://45.191.100.217:9800/play/a0bl/index.m3u8
+http://45.186.254.75:8000/play/a07x/index.m3u8
 #EXTINF:-1 group-title="Deportes",Espn Op 16
-http://181.78.88.113:9800/play/a0bl/index.m3u8
+http://192.141.98.91:8000/play/a1ly/index.m3u8
 #EXTINF:-1 group-title="Deportes",Espn Op 17
-http://181.78.88.113:9800/play/a0h3/index.m3u8
+http://209.14.108.65:8000/play/a01a/index.m3u8
 #EXTINF:-1 group-title="Deportes",Espn Op 18
-http://201.186.41.99:8001/play/a07i/index.m3u8
+http://45.191.100.217:9800/play/a0h3/index.m3u8
 #EXTINF:-1 group-title="Deportes",Espn Op 19
-http://181.78.8.199:8000/play/a08y/index.m3u8
+http://45.191.100.217:9800/play/a0bl/index.m3u8
 #EXTINF:-1 group-title="Deportes",Espn Op 20
-http://45.130.161.15:8000/play/a02w/index.m3u8
+http://181.78.88.113:9800/play/a0bl/index.m3u8
 #EXTINF:-1 group-title="Deportes",Espn Op 21
-http://38.224.231.176:8000/play/a032/index.m3u8
+http://181.78.88.113:9800/play/a0h3/index.m3u8
 #EXTINF:-1 group-title="Deportes",Espn Op 22
-http://181.66.249.246:8000/play/a0j5/index.m3u8
+http://201.186.41.99:8001/play/a07i/index.m3u8
 #EXTINF:-1 group-title="Deportes",Espn Op 23
-http://181.66.249.246:8000/play/a0g3/index.m3u8
+http://181.78.8.199:8000/play/a08y/index.m3u8
 #EXTINF:-1 group-title="Deportes",Espn Op 24
-http://190.119.112.28:8000/play/a065/index.m3u8
+http://45.130.161.15:8000/play/a02w/index.m3u8
 #EXTINF:-1 group-title="Deportes",Espn Op 25
-http://38.224.48.4:8000/play/a0x4/index.m3u8
+http://38.224.231.176:8000/play/a032/index.m3u8
 #EXTINF:-1 group-title="Deportes",Espn Op 26
-http://190.119.143.218:8000/play/a0lr/index.m3u8
+http://181.66.249.246:8000/play/a0j5/index.m3u8
 #EXTINF:-1 group-title="Deportes",Espn Op 27
-http://190.60.60.114:8000/play/a039/index.m3u8
+http://181.66.249.246:8000/play/a0g3/index.m3u8
 #EXTINF:-1 group-title="Deportes",Espn Op 28
-http://190.60.60.114:8000/play/a04p/index.m3u8
+http://190.119.112.28:8000/play/a065/index.m3u8
 #EXTINF:-1 group-title="Deportes",Espn Op 29
-http://200.59.191.177:8000/play/a0o2/index.m3u8
+http://38.224.48.4:8000/play/a0x4/index.m3u8
 #EXTINF:-1 group-title="Deportes",Espn Op 30
-http://190.119.168.226:4000/play/a04n/index.m3u8
+http://190.119.143.218:8000/play/a0lr/index.m3u8
 #EXTINF:-1 group-title="Deportes",Espn Op 31
-http://45.170.130.224:8000/play/a04l/index.m3u8
+http://190.60.60.114:8000/play/a039/index.m3u8
 #EXTINF:-1 group-title="Deportes",Espn Op 32
-http://38.52.200.209:8000/play/a06w/index.m3u8
+http://190.60.60.114:8000/play/a04p/index.m3u8
 #EXTINF:-1 group-title="Deportes",Espn Op 33
-http://205.235.6.29:8000/play/a0zf/index.m3u8
+http://200.59.191.177:8000/play/a0o2/index.m3u8
 #EXTINF:-1 group-title="Deportes",Espn Op 34
-http://177.53.153.21:8000/play/a16p/index.m3u8
+http://190.119.168.226:4000/play/a04n/index.m3u8
 #EXTINF:-1 group-title="Deportes",Espn Op 35
-http://190.119.143.218:8000/play/a0gk/index.m3u8
+http://45.170.130.224:8000/play/a04l/index.m3u8
 #EXTINF:-1 group-title="Deportes",Espn Op 36
-http://181.78.21.38:8000/play/a04o/index.m3u8
+http://38.52.200.209:8000/play/a06w/index.m3u8
 #EXTINF:-1 group-title="Deportes",Espn Op 37
-http://186.33.57.100:8000/play/a1kq/index.m3u8
+http://205.235.6.29:8000/play/a0zf/index.m3u8
 #EXTINF:-1 group-title="Deportes",Espn Op 38
-http://186.33.57.100:8000/play/a2fg/index.m3u8
+http://177.53.153.21:8000/play/a16p/index.m3u8
 #EXTINF:-1 group-title="Deportes",Espn Op 39
-http://152.231.29.139:8000/play/a0e7/index.m3u8
+http://190.119.143.218:8000/play/a0gk/index.m3u8
 #EXTINF:-1 group-title="Deportes",Espn Op 40
-http://m3u.tvcluboficial.com/free/ReachBot/Kip/1111.m3u8
+http://181.78.21.38:8000/play/a04o/index.m3u8
 #EXTINF:-1 group-title="Deportes",Espn Op 41
-http://177.53.153.21:8000/play/a145/index.m3u8
+http://186.33.57.100:8000/play/a1kq/index.m3u8
 #EXTINF:-1 group-title="Deportes",Espn Op 42
-http://38.19.41.143:8000/play/a0dk/index.m3u8
+http://186.33.57.100:8000/play/a2fg/index.m3u8
 #EXTINF:-1 group-title="Deportes",Espn Op 43
-http://38.19.41.143:8000/play/a04r/index.m3u8
+http://152.231.29.139:8000/play/a0e7/index.m3u8
 #EXTINF:-1 group-title="Deportes",Espn Op 44
-http://152.231.29.139:8000/play/a0g3/index.m3u8
+http://m3u.tvcluboficial.com/free/ReachBot/Kip/1111.m3u8
 #EXTINF:-1 group-title="Deportes",Espn Op 45
-http://181.66.253.160:8000/play/a0id/index.m3u8
+http://177.53.153.21:8000/play/a145/index.m3u8
 #EXTINF:-1 group-title="Deportes",Espn Op 46
-http://38.134.250.110:8000/play/a00q/index.m3u8
+http://38.19.41.143:8000/play/a0dk/index.m3u8
 #EXTINF:-1 group-title="Deportes",Espn Op 47
-http://38.56.111.14:8000/play/a03m/index.m3u8
+http://38.19.41.143:8000/play/a04r/index.m3u8
 #EXTINF:-1 group-title="Deportes",Espn Op 48
-http://38.56.111.14:8000/play/a01j/index.m3u8
+http://152.231.29.139:8000/play/a0g3/index.m3u8
 #EXTINF:-1 group-title="Deportes",Espn Op 49
-http://45.188.229.33:8000/play/a1az/index.m3u8
+http://181.66.253.160:8000/play/a0id/index.m3u8
 #EXTINF:-1 group-title="Deportes",Espn Op 50
-http://190.108.83.69:8000/play/a03s/index.m3u8
+http://38.134.250.110:8000/play/a00q/index.m3u8
 #EXTINF:-1 group-title="Deportes",Espn Op 51
-http://181.224.255.210:8001/play/a0sd/index.m3u8
+http://38.56.111.14:8000/play/a03m/index.m3u8
 #EXTINF:-1 group-title="Deportes",Espn Op 52
-http://38.199.5.160:8000/play/a0g6/index.m3u8
+http://38.56.111.14:8000/play/a01j/index.m3u8
 #EXTINF:-1 group-title="Deportes",Espn Op 53
-http://45.188.229.33:8000/play/a13h/index.m3u8
+http://45.188.229.33:8000/play/a1az/index.m3u8
 #EXTINF:-1 group-title="Deportes",Espn Op 54
-http://45.5.117.57:8200/play/a04g/index.m3u8
+http://190.108.83.69:8000/play/a03s/index.m3u8
 #EXTINF:-1 group-title="Deportes",Espn Op 55
-http://177.53.153.207:8000/play/a00j/index.m3u8
+http://181.224.255.210:8001/play/a0sd/index.m3u8
 #EXTINF:-1 group-title="Deportes",Espn Op 56
-http://186.33.57.100:8000/play/a2fe/index.m3u8
+http://38.199.5.160:8000/play/a0g6/index.m3u8
 #EXTINF:-1 group-title="Deportes",Espn Op 57
-http://45.188.229.33:8000/play/a1jz/index.m3u8
+http://45.188.229.33:8000/play/a13h/index.m3u8
 #EXTINF:-1 group-title="Deportes",Espn Op 58
-http://45.188.229.33:8000/play/a18s/index.m3u8
+http://45.5.117.57:8200/play/a04g/index.m3u8
 #EXTINF:-1 group-title="Deportes",Espn Op 59
-http://45.188.229.33:8000/play/a1ac/index.m3u8
+http://177.53.153.207:8000/play/a00j/index.m3u8
 #EXTINF:-1 group-title="Deportes",Espn Op 60
-http://45.188.229.33:8000/play/a0vp/index.m3u8
+http://186.33.57.100:8000/play/a2fe/index.m3u8
 #EXTINF:-1 group-title="Deportes",Espn Op 61
-http://45.188.229.33:8000/play/a1jj/index.m3u8
+http://45.188.229.33:8000/play/a1jz/index.m3u8
 #EXTINF:-1 group-title="Deportes",Espn Op 62
-http://45.5.117.57:8200/play/a031/index.m3u8
+http://45.188.229.33:8000/play/a18s/index.m3u8
 #EXTINF:-1 group-title="Deportes",Espn Op 63
-http://45.170.130.224:8000/play/a01y/index.m3u8
+http://45.188.229.33:8000/play/a1ac/index.m3u8
 #EXTINF:-1 group-title="Deportes",Espn Op 64
-http://38.156.13.106:8888/play/a053/index.m3u8
+http://45.188.229.33:8000/play/a0vp/index.m3u8
 #EXTINF:-1 group-title="Deportes",Espn Op 65
-http://38.156.13.106:8888/play/a019/index.m3u8
+http://45.188.229.33:8000/play/a1jj/index.m3u8
 #EXTINF:-1 group-title="Deportes",Espn Op 66
-http://190.61.101.11:7050/play/a09k/index.m3u8?hls
+http://45.5.117.57:8200/play/a031/index.m3u8
 #EXTINF:-1 group-title="Deportes",Espn Op 67
-http://181.224.255.210:8001/play/a0sd/index.m3u8?hls
+http://45.170.130.224:8000/play/a01y/index.m3u8
 #EXTINF:-1 group-title="Deportes",Espn Op 68
-http://wispcinema2.sytes.net:25461/play/JayomOVSAUQ-NK0hQUhQMVtxz2z8zoUNaCtwxaZST0o/ts
+http://38.156.13.106:8888/play/a053/index.m3u8
 #EXTINF:-1 group-title="Deportes",Espn Op 69
-http://wispcinema2.sytes.net:25461/play/JayomOVSAUQ-NK0hQUhQMTvdOsL1qYBJL0_bz5cZNcs/ts
+http://38.156.13.106:8888/play/a019/index.m3u8
 #EXTINF:-1 group-title="Deportes",Espn Op 70
-http://181.225.96.99:8000/play/a06g/index.m3u8
+http://190.61.101.11:7050/play/a09k/index.m3u8?hls
 #EXTINF:-1 group-title="Deportes",Espn Op 71
-http://181.225.96.100:8000/play/a06g/index.m3u8
+http://181.224.255.210:8001/play/a0sd/index.m3u8?hls
 #EXTINF:-1 group-title="Deportes",Espn Op 72
-http://181.225.96.98:8000/play/a06g/index.m3u8
+http://wispcinema2.sytes.net:25461/play/JayomOVSAUQ-NK0hQUhQMVtxz2z8zoUNaCtwxaZST0o/ts
 #EXTINF:-1 group-title="Deportes",Espn Op 73
-http://181.225.96.101:8000/play/a06g/index.m3u8
+http://wispcinema2.sytes.net:25461/play/JayomOVSAUQ-NK0hQUhQMTvdOsL1qYBJL0_bz5cZNcs/ts
 #EXTINF:-1 group-title="Deportes",Espn Op 74
+http://181.225.96.99:8000/play/a06g/index.m3u8
+#EXTINF:-1 group-title="Deportes",Espn Op 75
+http://181.225.96.100:8000/play/a06g/index.m3u8
+#EXTINF:-1 group-title="Deportes",Espn Op 76
+http://181.225.96.98:8000/play/a06g/index.m3u8
+#EXTINF:-1 group-title="Deportes",Espn Op 77
+http://181.225.96.101:8000/play/a06g/index.m3u8
+#EXTINF:-1 group-title="Deportes",Espn Op 78
 http://181.225.96.102:8000/play/a06g/index.m3u8
 #EXTINF:-1 group-title="Deportes",Espn premium Op 1
 http://181.232.188.21:8282/play/a05e/index.m3u8
@@ -2951,16 +2755,6 @@ https://d1rqgw5gocwo9i.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae04
 https://d1rqgw5gocwo9i.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-nbcu-stitched/6a4c908e-7980-4fcb-93e3-584472a5f9a3/3.m3u8
 #EXTINF:-1 group-title="Deportes",Telemundo deportes ahora (internacional) Op 3
 https://d1rqgw5gocwo9i.cloudfront.net/10009/99951459/hls/master.m3u8?ads.xumo_channelId=99951459
-#EXTINF:-1 group-title="Deportes",Tennis + (ee.uu.)
-https://amg01935-amg01935c1-amgplt0165.playout.now3.amagi.tv/playlist/amg01935-amg01935c1-amgplt0165/playlist.m3u8
-#EXTINF:-1 group-title="Deportes",Tennis channel 2 Op 1
-https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8
-#EXTINF:-1 group-title="Deportes",Tennis channel +2
-https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8
-#EXTINF:-1 group-title="Deportes",Tennis channel Op 1
-https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischannelnl-samsungnl/playlist.m3u8
-#EXTINF:-1 group-title="Deportes",Tennis channel Op 2
-http://23.237.104.106:8080/USA_TENNIS/index.m3u8
 #EXTINF:-1 group-title="Deportes",Tigo sports 2
 http://186.33.57.100:8000/play/a27r/index.m3u8
 #EXTINF:-1 group-title="Deportes",Tigo sports 3
@@ -3157,6 +2951,8 @@ http://138.121.15.230:9002/A&E/index.m3u8
 http://200.115.120.1:8000/play/a016/index.m3u8
 #EXTINF:-1 group-title="Documentales y cultura",Animal planet Op 1
 http://181.225.190.242:8000/play/a003
+#EXTINF:-1 group-title="Documentales y cultura",animal planet Op 1
+http://45.5.118.152:8000/play/a09l/index.m3u8
 #EXTINF:-1 group-title="Documentales y cultura",Animal planet Op 2
 http://45.130.161.15:8000/play/a02i/index.m3u8
 #EXTINF:-1 group-title="Documentales y cultura",Animal planet Op 3
@@ -3239,14 +3035,6 @@ http://181.225.96.102:8000/play/a06t/index.m3u8
 https://9e754fa707344ccca6d84955c8fcaf36.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RlaxxTV-eu_AutenticHistory/playlist.m3u8
 #EXTINF:-1 group-title="Documentales y cultura",Batv educational channel
 https://livestream.telvue.com/billerica2/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
-#EXTINF:-1 group-title="Documentales y cultura",Canal 52 animal planet
-http://45.5.118.152:8000/play/a09l/index.m3u8
-#EXTINF:-1 group-title="Documentales y cultura",Canal 53 discovery turbo
-http://45.5.118.152:8000/play/a05j/index.m3u8
-#EXTINF:-1 group-title="Documentales y cultura",Canal 54 national geographic
-http://45.5.118.152:8000/play/a01w/index.m3u8
-#EXTINF:-1 group-title="Documentales y cultura",Canal 56 history channel
-http://45.5.118.152:8000/play/a04h/index.m3u8
 #EXTINF:-1 group-title="Documentales y cultura",Canal universidad
 https://videostream.shockmedia.com.ar/hls/canaluniversidadmdp/canaluniversidadmdp.m3u8
 #EXTINF:-1 group-title="Documentales y cultura",Crimen & historia
@@ -3532,96 +3320,98 @@ http://45.5.117.57:8200/play/a03d/index.m3u8
 #EXTINF:-1 group-title="Documentales y cultura",Discovery turbo latin america
 http://38.134.250.110:8000/play/a01y/index.m3u8
 #EXTINF:-1 group-title="Documentales y cultura",Discovery turbo Op 1
-http://181.225.190.242:8000/play/a01d
+http://45.5.118.152:8000/play/a05j/index.m3u8
 #EXTINF:-1 group-title="Documentales y cultura",Discovery turbo Op 2
-http://45.130.161.15:8000/play/a047/index.m3u8
+http://181.225.190.242:8000/play/a01d
 #EXTINF:-1 group-title="Documentales y cultura",Discovery turbo Op 3
-http://45.186.254.75:8000/play/a0a4/index.m3u8
+http://45.130.161.15:8000/play/a047/index.m3u8
 #EXTINF:-1 group-title="Documentales y cultura",Discovery turbo Op 4
-http://181.78.21.38:8000/play/a09w/index.m3u8
+http://45.186.254.75:8000/play/a0a4/index.m3u8
 #EXTINF:-1 group-title="Documentales y cultura",Discovery turbo Op 5
-http://181.119.177.253:8000/play/a04k/index.m3u8
+http://181.78.21.38:8000/play/a09w/index.m3u8
 #EXTINF:-1 group-title="Documentales y cultura",Discovery turbo Op 6
-http://181.66.249.246:8000/play/a01q/index.m3u8
+http://181.119.177.253:8000/play/a04k/index.m3u8
 #EXTINF:-1 group-title="Documentales y cultura",Discovery turbo Op 7
-http://45.182.22.53:8000/play/a0by/index.m3u8
+http://181.66.249.246:8000/play/a01q/index.m3u8
 #EXTINF:-1 group-title="Documentales y cultura",Discovery turbo Op 8
-http://190.60.60.114:8000/play/a051/index.m3u8
+http://45.182.22.53:8000/play/a0by/index.m3u8
 #EXTINF:-1 group-title="Documentales y cultura",Discovery turbo Op 9
-http://190.60.60.114:8000/play/a00t/index.m3u8
+http://190.60.60.114:8000/play/a051/index.m3u8
 #EXTINF:-1 group-title="Documentales y cultura",Discovery turbo Op 10
-http://200.59.191.177:8000/play/a0qs/index.m3u8
+http://190.60.60.114:8000/play/a00t/index.m3u8
 #EXTINF:-1 group-title="Documentales y cultura",Discovery turbo Op 11
-http://187.245.231.227:8000/play/a0u4/index.m3u8
+http://200.59.191.177:8000/play/a0qs/index.m3u8
 #EXTINF:-1 group-title="Documentales y cultura",Discovery turbo Op 12
-http://201.186.41.99:8001/play/a07x/index.m3u8
+http://187.245.231.227:8000/play/a0u4/index.m3u8
 #EXTINF:-1 group-title="Documentales y cultura",Discovery turbo Op 13
-http://38.224.231.176:8000/play/a01p/index.m3u8
+http://201.186.41.99:8001/play/a07x/index.m3u8
 #EXTINF:-1 group-title="Documentales y cultura",Discovery turbo Op 14
-http://190.119.168.226:4000/play/a0ch/index.m3u8
+http://38.224.231.176:8000/play/a01p/index.m3u8
 #EXTINF:-1 group-title="Documentales y cultura",Discovery turbo Op 15
-http://190.119.112.28:8000/play/a08p/index.m3u8
+http://190.119.168.226:4000/play/a0ch/index.m3u8
 #EXTINF:-1 group-title="Documentales y cultura",Discovery turbo Op 16
-http://181.66.253.160:8000/play/a0hd/index.m3u8
+http://190.119.112.28:8000/play/a08p/index.m3u8
 #EXTINF:-1 group-title="Documentales y cultura",Discovery turbo Op 17
-http://38.19.41.143:8000/play/a0dl/index.m3u8
+http://181.66.253.160:8000/play/a0hd/index.m3u8
 #EXTINF:-1 group-title="Documentales y cultura",Discovery turbo Op 18
-http://201.240.104.137:8000/play/tubex/index.m3u8
+http://38.19.41.143:8000/play/a0dl/index.m3u8
 #EXTINF:-1 group-title="Documentales y cultura",Discovery turbo Op 19
-http://177.53.153.21:8000/play/a14k/index.m3u8
+http://201.240.104.137:8000/play/tubex/index.m3u8
 #EXTINF:-1 group-title="Documentales y cultura",Discovery turbo Op 20
-http://186.33.57.100:8000/play/a20f/index.m3u8
+http://177.53.153.21:8000/play/a14k/index.m3u8
 #EXTINF:-1 group-title="Documentales y cultura",Discovery turbo Op 21
-http://152.231.29.139:8000/play/a0bf/index.m3u8
+http://186.33.57.100:8000/play/a20f/index.m3u8
 #EXTINF:-1 group-title="Documentales y cultura",Discovery turbo Op 22
-http://209.14.108.65:8000/play/a025/index.m3u8
+http://152.231.29.139:8000/play/a0bf/index.m3u8
 #EXTINF:-1 group-title="Documentales y cultura",Discovery turbo Op 23
-http://38.224.48.4:8000/play/a0pr/index.m3u8
+http://209.14.108.65:8000/play/a025/index.m3u8
 #EXTINF:-1 group-title="Documentales y cultura",Discovery turbo Op 24
-http://38.224.48.4:8000/play/a0r0/index.m3u8
+http://38.224.48.4:8000/play/a0pr/index.m3u8
 #EXTINF:-1 group-title="Documentales y cultura",Discovery turbo Op 25
-http://192.141.98.91:8000/play/a1qr/index.m3u8
+http://38.224.48.4:8000/play/a0r0/index.m3u8
 #EXTINF:-1 group-title="Documentales y cultura",Discovery turbo Op 26
-http://190.61.42.218:9000/play/a01v/index.m3u8
+http://192.141.98.91:8000/play/a1qr/index.m3u8
 #EXTINF:-1 group-title="Documentales y cultura",Discovery turbo Op 27
-http://38.56.111.14:8000/play/a00q/index.m3u8
+http://190.61.42.218:9000/play/a01v/index.m3u8
 #EXTINF:-1 group-title="Documentales y cultura",Discovery turbo Op 28
-http://190.108.83.69:8000/play/a026/index.m3u8
+http://38.56.111.14:8000/play/a00q/index.m3u8
 #EXTINF:-1 group-title="Documentales y cultura",Discovery turbo Op 29
-http://181.224.255.210:8001/play/a0q2/index.m3u8
+http://190.108.83.69:8000/play/a026/index.m3u8
 #EXTINF:-1 group-title="Documentales y cultura",Discovery turbo Op 30
-http://38.210.105.10:8000/play/a07z/index.m3u8
+http://181.224.255.210:8001/play/a0q2/index.m3u8
 #EXTINF:-1 group-title="Documentales y cultura",Discovery turbo Op 31
-http://38.199.5.160:8000/play/a093/index.m3u8
+http://38.210.105.10:8000/play/a07z/index.m3u8
 #EXTINF:-1 group-title="Documentales y cultura",Discovery turbo Op 32
-http://45.188.229.33:8000/play/a0wd/index.m3u8
+http://38.199.5.160:8000/play/a093/index.m3u8
 #EXTINF:-1 group-title="Documentales y cultura",Discovery turbo Op 33
-http://45.188.229.33:8000/play/a11j/index.m3u8
+http://45.188.229.33:8000/play/a0wd/index.m3u8
 #EXTINF:-1 group-title="Documentales y cultura",Discovery turbo Op 34
-http://45.5.117.57:8200/play/a03w/index.m3u8
+http://45.188.229.33:8000/play/a11j/index.m3u8
 #EXTINF:-1 group-title="Documentales y cultura",Discovery turbo Op 35
-http://38.65.175.84:8000/play/a0c4/index.m3u8
+http://45.5.117.57:8200/play/a03w/index.m3u8
 #EXTINF:-1 group-title="Documentales y cultura",Discovery turbo Op 36
-http://38.156.13.106:8888/play/a05n/index.m3u8
+http://38.65.175.84:8000/play/a0c4/index.m3u8
 #EXTINF:-1 group-title="Documentales y cultura",Discovery turbo Op 37
-http://38.156.13.106:8888/play/a03w/index.m3u8
+http://38.156.13.106:8888/play/a05n/index.m3u8
 #EXTINF:-1 group-title="Documentales y cultura",Discovery turbo Op 38
-http://38.156.13.106:8888/play/a033/index.m3u8
+http://38.156.13.106:8888/play/a03w/index.m3u8
 #EXTINF:-1 group-title="Documentales y cultura",Discovery turbo Op 39
-http://186.148.175.138:8000/play/a05l
+http://38.156.13.106:8888/play/a033/index.m3u8
 #EXTINF:-1 group-title="Documentales y cultura",Discovery turbo Op 40
-http://186.148.196.100:8000/play/a00r
+http://186.148.175.138:8000/play/a05l
 #EXTINF:-1 group-title="Documentales y cultura",Discovery turbo Op 41
-http://wispcinema2.sytes.net:25461/play/JayomOVSAUQ-NK0hQUhQMTzUUmF6hO7Jf7geaDKyJtw/ts
+http://186.148.196.100:8000/play/a00r
 #EXTINF:-1 group-title="Documentales y cultura",Discovery turbo Op 42
-http://181.225.96.99:8000/play/a05q/index.m3u8
+http://wispcinema2.sytes.net:25461/play/JayomOVSAUQ-NK0hQUhQMTzUUmF6hO7Jf7geaDKyJtw/ts
 #EXTINF:-1 group-title="Documentales y cultura",Discovery turbo Op 43
-http://181.225.96.100:8000/play/a05q/index.m3u8
+http://181.225.96.99:8000/play/a05q/index.m3u8
 #EXTINF:-1 group-title="Documentales y cultura",Discovery turbo Op 44
-http://181.225.96.98:8000/play/a05q/index.m3u8
+http://181.225.96.100:8000/play/a05q/index.m3u8
 #EXTINF:-1 group-title="Documentales y cultura",Discovery turbo Op 45
-http://181.225.96.101:8000/play/a05q/index.m3u8
+http://181.225.96.98:8000/play/a05q/index.m3u8
 #EXTINF:-1 group-title="Documentales y cultura",Discovery turbo Op 46
+http://181.225.96.101:8000/play/a05q/index.m3u8
+#EXTINF:-1 group-title="Documentales y cultura",Discovery turbo Op 47
 http://181.225.96.102:8000/play/a05q/index.m3u8
 #EXTINF:-1 group-title="Documentales y cultura",Discovery turbo+
 http://200.115.120.1:8000/play/ca117/index.m3u8
@@ -3774,102 +3564,104 @@ http://181.225.96.101:8000/play/a07h/index.m3u8
 #EXTINF:-1 group-title="Documentales y cultura",History chanel
 http://38.52.200.209:8000/play/a089/index.m3u8
 #EXTINF:-1 group-title="Documentales y cultura",History channel Op 1
-http://38.134.250.110:8000/play/a00d/index.m3u8
+http://45.5.118.152:8000/play/a04h/index.m3u8
 #EXTINF:-1 group-title="Documentales y cultura",History channel Op 2
-http://181.78.61.202:8000/play/a01o
+http://38.134.250.110:8000/play/a00d/index.m3u8
 #EXTINF:-1 group-title="Documentales y cultura",History channel Op 3
-http://152.231.29.139:8000/play/a0dh/index.m3u8
+http://181.78.61.202:8000/play/a01o
 #EXTINF:-1 group-title="Documentales y cultura",History channel Op 4
-http://45.191.100.217:9800/play/a09v/index.m3u8
+http://152.231.29.139:8000/play/a0dh/index.m3u8
 #EXTINF:-1 group-title="Documentales y cultura",History channel Op 5
-http://45.182.22.53:8000/play/a08o/index.m3u8
+http://45.191.100.217:9800/play/a09v/index.m3u8
 #EXTINF:-1 group-title="Documentales y cultura",History channel Op 6
-http://181.119.177.253:8000/play/a020/index.m3u8
+http://45.182.22.53:8000/play/a08o/index.m3u8
 #EXTINF:-1 group-title="Documentales y cultura",History channel Op 7
-http://177.53.153.21:8000/play/a167/index.m3u8
+http://181.119.177.253:8000/play/a020/index.m3u8
 #EXTINF:-1 group-title="Documentales y cultura",History channel Op 8
-http://38.224.231.176:8000/play/d03e/index.m3u8
+http://177.53.153.21:8000/play/a167/index.m3u8
 #EXTINF:-1 group-title="Documentales y cultura",History channel Op 9
-http://181.66.249.246:8000/play/a0fs/index.m3u8
+http://38.224.231.176:8000/play/d03e/index.m3u8
 #EXTINF:-1 group-title="Documentales y cultura",History channel Op 10
-http://190.119.143.218:8000/play/a0i6/index.m3u8
+http://181.66.249.246:8000/play/a0fs/index.m3u8
 #EXTINF:-1 group-title="Documentales y cultura",History channel Op 11
-http://181.66.253.160:8000/play/a0md/index.m3u8
+http://190.119.143.218:8000/play/a0i6/index.m3u8
 #EXTINF:-1 group-title="Documentales y cultura",History channel Op 12
-http://181.78.88.113:9800/play/a09v/index.m3u8
+http://181.66.253.160:8000/play/a0md/index.m3u8
 #EXTINF:-1 group-title="Documentales y cultura",History channel Op 13
-http://190.60.60.114:8000/play/a02l/index.m3u8
+http://181.78.88.113:9800/play/a09v/index.m3u8
 #EXTINF:-1 group-title="Documentales y cultura",History channel Op 14
-http://190.119.112.28:8000/play/a06c/index.m3u8
+http://190.60.60.114:8000/play/a02l/index.m3u8
 #EXTINF:-1 group-title="Documentales y cultura",History channel Op 15
-http://190.119.168.226:4000/play/a07o/index.m3u8
+http://190.119.112.28:8000/play/a06c/index.m3u8
 #EXTINF:-1 group-title="Documentales y cultura",History channel Op 16
-http://201.240.104.137:8000/play/a0f9/index.m3u8
+http://190.119.168.226:4000/play/a07o/index.m3u8
 #EXTINF:-1 group-title="Documentales y cultura",History channel Op 17
-http://38.224.48.4:8000/play/a0oj/index.m3u8
+http://201.240.104.137:8000/play/a0f9/index.m3u8
 #EXTINF:-1 group-title="Documentales y cultura",History channel Op 18
-http://186.33.57.100:8000/play/a2k9/index.m3u8
+http://38.224.48.4:8000/play/a0oj/index.m3u8
 #EXTINF:-1 group-title="Documentales y cultura",History channel Op 19
-http://181.78.8.199:8000/play/a0cv/index.m3u8
+http://186.33.57.100:8000/play/a2k9/index.m3u8
 #EXTINF:-1 group-title="Documentales y cultura",History channel Op 20
-http://181.205.130.194:4000/play/a0fb
+http://181.78.8.199:8000/play/a0cv/index.m3u8
 #EXTINF:-1 group-title="Documentales y cultura",History channel Op 21
-http://192.141.98.91:8000/play/a1md/index.m3u8
+http://181.205.130.194:4000/play/a0fb
 #EXTINF:-1 group-title="Documentales y cultura",History channel Op 22
-http://45.186.254.75:8000/play/a070/index.m3u8
+http://192.141.98.91:8000/play/a1md/index.m3u8
 #EXTINF:-1 group-title="Documentales y cultura",History channel Op 23
-http://192.141.98.91:8000/play/a1s2/index.m3u8
+http://45.186.254.75:8000/play/a070/index.m3u8
 #EXTINF:-1 group-title="Documentales y cultura",History channel Op 24
-http://181.78.8.199:8000/play/a0k3/index.m3u8
+http://192.141.98.91:8000/play/a1s2/index.m3u8
 #EXTINF:-1 group-title="Documentales y cultura",History channel Op 25
-http://158.172.217.18:8000/play/a0ng/index.m3u8
+http://181.78.8.199:8000/play/a0k3/index.m3u8
 #EXTINF:-1 group-title="Documentales y cultura",History channel Op 26
-http://209.14.108.65:8000/play/a09b/index.m3u8
+http://158.172.217.18:8000/play/a0ng/index.m3u8
 #EXTINF:-1 group-title="Documentales y cultura",History channel Op 27
-http://181.66.253.160:8000/play/a0j9/index.m3u8
+http://209.14.108.65:8000/play/a09b/index.m3u8
 #EXTINF:-1 group-title="Documentales y cultura",History channel Op 28
-http://38.7.197.119:4000/play/a00t/index.m3u8
+http://181.66.253.160:8000/play/a0j9/index.m3u8
 #EXTINF:-1 group-title="Documentales y cultura",History channel Op 29
-http://181.66.249.246:8000/play/a0cs/index.m3u8
+http://38.7.197.119:4000/play/a00t/index.m3u8
 #EXTINF:-1 group-title="Documentales y cultura",History channel Op 30
-http://45.182.22.53:8000/play/a0aw/index.m3u8
+http://181.66.249.246:8000/play/a0cs/index.m3u8
 #EXTINF:-1 group-title="Documentales y cultura",History channel Op 31
-http://45.186.254.75:8000/play/a0cy/index.m3u8
+http://45.182.22.53:8000/play/a0aw/index.m3u8
 #EXTINF:-1 group-title="Documentales y cultura",History channel Op 32
-http://38.19.41.143:8000/play/a0ec/index.m3u8
+http://45.186.254.75:8000/play/a0cy/index.m3u8
 #EXTINF:-1 group-title="Documentales y cultura",History channel Op 33
-http://190.61.42.218:9000/play/a05b/index.m3u8
+http://38.19.41.143:8000/play/a0ec/index.m3u8
 #EXTINF:-1 group-title="Documentales y cultura",History channel Op 34
-http://38.56.111.14:8000/play/a005/index.m3u8
+http://190.61.42.218:9000/play/a05b/index.m3u8
 #EXTINF:-1 group-title="Documentales y cultura",History channel Op 35
-http://45.188.229.33:8000/play/a104/index.m3u8
+http://38.56.111.14:8000/play/a005/index.m3u8
 #EXTINF:-1 group-title="Documentales y cultura",History channel Op 36
-http://190.108.83.69:8000/play/a045/index.m3u8
+http://45.188.229.33:8000/play/a104/index.m3u8
 #EXTINF:-1 group-title="Documentales y cultura",History channel Op 37
-http://181.224.255.210:8001/play/a0m1/index.m3u8
+http://190.108.83.69:8000/play/a045/index.m3u8
 #EXTINF:-1 group-title="Documentales y cultura",History channel Op 38
-http://190.108.80.138:8000/play/a0l1/index.m3u8
+http://181.224.255.210:8001/play/a0m1/index.m3u8
 #EXTINF:-1 group-title="Documentales y cultura",History channel Op 39
-http://38.210.105.10:8000/play/a033/index.m3u8
+http://190.108.80.138:8000/play/a0l1/index.m3u8
 #EXTINF:-1 group-title="Documentales y cultura",History channel Op 40
-http://38.199.5.160:8000/play/a0ap/index.m3u8
+http://38.210.105.10:8000/play/a033/index.m3u8
 #EXTINF:-1 group-title="Documentales y cultura",History channel Op 41
-http://38.156.13.106:8888/play/a025/index.m3u8
+http://38.199.5.160:8000/play/a0ap/index.m3u8
 #EXTINF:-1 group-title="Documentales y cultura",History channel Op 42
-http://45.188.229.33:8000/play/a1aq/index.m3u8
+http://38.156.13.106:8888/play/a025/index.m3u8
 #EXTINF:-1 group-title="Documentales y cultura",History channel Op 43
-http://45.5.117.57:8200/play/a02z/index.m3u8
+http://45.188.229.33:8000/play/a1aq/index.m3u8
 #EXTINF:-1 group-title="Documentales y cultura",History channel Op 44
-http://38.65.175.84:8000/play/a0ap/index.m3u8
+http://45.5.117.57:8200/play/a02z/index.m3u8
 #EXTINF:-1 group-title="Documentales y cultura",History channel Op 45
-http://186.33.47.113:8000/play/a08d/index.m3u8
+http://38.65.175.84:8000/play/a0ap/index.m3u8
 #EXTINF:-1 group-title="Documentales y cultura",History channel Op 46
-http://201.174.175.3:8000/play/a0ra/index.m3u8?hls
+http://186.33.47.113:8000/play/a08d/index.m3u8
 #EXTINF:-1 group-title="Documentales y cultura",History channel Op 47
-http://181.225.96.100:8000/play/a06v/index.m3u8
+http://201.174.175.3:8000/play/a0ra/index.m3u8?hls
 #EXTINF:-1 group-title="Documentales y cultura",History channel Op 48
-http://181.225.96.98:8000/play/a06v/index.m3u8
+http://181.225.96.100:8000/play/a06v/index.m3u8
 #EXTINF:-1 group-title="Documentales y cultura",History channel Op 49
+http://181.225.96.98:8000/play/a06v/index.m3u8
+#EXTINF:-1 group-title="Documentales y cultura",History channel Op 50
 http://181.225.96.102:8000/play/a06v/index.m3u8
 #EXTINF:-1 group-title="Documentales y cultura",History latin america south
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/37.m3u8
@@ -3984,78 +3776,80 @@ https://livestream.telvue.com/natickpegasus1/f7b44cfafd5c52223d5498196c8a2e7b.sd
 #EXTINF:-1 group-title="Documentales y cultura",National geographic (mexico)
 http://138.121.15.230:9002/NAT-GEO/index.m3u8
 #EXTINF:-1 group-title="Documentales y cultura",National geographic Op 1
-http://181.78.21.38:8000/play/a0ag/index.m3u8
+http://45.5.118.152:8000/play/a01w/index.m3u8
 #EXTINF:-1 group-title="Documentales y cultura",National geographic Op 2
-http://181.78.61.202:8000/play/a01t
+http://181.78.21.38:8000/play/a0ag/index.m3u8
 #EXTINF:-1 group-title="Documentales y cultura",National geographic Op 3
-http://45.130.161.15:8000/play/a021/index.m3u8
+http://181.78.61.202:8000/play/a01t
 #EXTINF:-1 group-title="Documentales y cultura",National geographic Op 4
-http://45.191.100.217:9800/play/a09z/index.m3u8
+http://45.130.161.15:8000/play/a021/index.m3u8
 #EXTINF:-1 group-title="Documentales y cultura",National geographic Op 5
-http://181.78.88.113:9800/play/a09z/index.m3u8
+http://45.191.100.217:9800/play/a09z/index.m3u8
 #EXTINF:-1 group-title="Documentales y cultura",National geographic Op 6
-http://190.60.60.114:8000/play/a02m/index.m3u8
+http://181.78.88.113:9800/play/a09z/index.m3u8
 #EXTINF:-1 group-title="Documentales y cultura",National geographic Op 7
-http://190.119.168.226:4000/play/a07p/index.m3u8
+http://190.60.60.114:8000/play/a02m/index.m3u8
 #EXTINF:-1 group-title="Documentales y cultura",National geographic Op 8
-http://200.59.191.177:8000/play/a0jf/index.m3u8
+http://190.119.168.226:4000/play/a07p/index.m3u8
 #EXTINF:-1 group-title="Documentales y cultura",National geographic Op 9
-http://38.224.48.4:8000/play/a0hs/index.m3u8
+http://200.59.191.177:8000/play/a0jf/index.m3u8
 #EXTINF:-1 group-title="Documentales y cultura",National geographic Op 10
-http://38.224.48.4:8000/play/a0ok/index.m3u8
+http://38.224.48.4:8000/play/a0hs/index.m3u8
 #EXTINF:-1 group-title="Documentales y cultura",National geographic Op 11
-http://186.33.57.100:8000/play/a2nk/index.m3u8
+http://38.224.48.4:8000/play/a0ok/index.m3u8
 #EXTINF:-1 group-title="Documentales y cultura",National geographic Op 12
-http://181.78.8.199:8000/play/a093/index.m3u8
+http://186.33.57.100:8000/play/a2nk/index.m3u8
 #EXTINF:-1 group-title="Documentales y cultura",National geographic Op 13
-http://181.66.253.160:8000/play/a0me/index.m3u8
+http://181.78.8.199:8000/play/a093/index.m3u8
 #EXTINF:-1 group-title="Documentales y cultura",National geographic Op 14
-http://190.119.143.218:8000/play/a0i7/index.m3u8
+http://181.66.253.160:8000/play/a0me/index.m3u8
 #EXTINF:-1 group-title="Documentales y cultura",National geographic Op 15
-http://181.119.177.253:8000/play/a0co/index.m3u8
+http://190.119.143.218:8000/play/a0i7/index.m3u8
 #EXTINF:-1 group-title="Documentales y cultura",National geographic Op 16
-http://38.224.231.176:8000/play/a03f/index.m3u8
+http://181.119.177.253:8000/play/a0co/index.m3u8
 #EXTINF:-1 group-title="Documentales y cultura",National geographic Op 17
-http://181.66.249.246:8000/play/a0ft/index.m3u8
+http://38.224.231.176:8000/play/a03f/index.m3u8
 #EXTINF:-1 group-title="Documentales y cultura",National geographic Op 18
-http://45.182.22.53:8000/play/a0cn/index.m3u8
+http://181.66.249.246:8000/play/a0ft/index.m3u8
 #EXTINF:-1 group-title="Documentales y cultura",National geographic Op 19
-http://152.231.29.139:8000/play/a0di/index.m3u8
+http://45.182.22.53:8000/play/a0cn/index.m3u8
 #EXTINF:-1 group-title="Documentales y cultura",National geographic Op 20
-http://170.247.204.9:8000/play/a01q/index.m3u8
+http://152.231.29.139:8000/play/a0di/index.m3u8
 #EXTINF:-1 group-title="Documentales y cultura",National geographic Op 21
-http://38.134.250.110:8000/play/a00m/index.m3u8
+http://170.247.204.9:8000/play/a01q/index.m3u8
 #EXTINF:-1 group-title="Documentales y cultura",National geographic Op 22
-http://201.240.104.137:8000/play/a0ac/index.m3u8
+http://38.134.250.110:8000/play/a00m/index.m3u8
 #EXTINF:-1 group-title="Documentales y cultura",National geographic Op 23
-http://38.52.200.209:8000/play/a06d/index.m3u8
+http://201.240.104.137:8000/play/a0ac/index.m3u8
 #EXTINF:-1 group-title="Documentales y cultura",National geographic Op 24
-http://181.78.8.199:8000/play/a0kc/index.m3u8
+http://38.52.200.209:8000/play/a06d/index.m3u8
 #EXTINF:-1 group-title="Documentales y cultura",National geographic Op 25
-http://45.4.3.177:9999/play/a0gv
+http://181.78.8.199:8000/play/a0kc/index.m3u8
 #EXTINF:-1 group-title="Documentales y cultura",National geographic Op 26
-http://45.5.57.58:8000/play/a07c/index.m3u8
+http://45.4.3.177:9999/play/a0gv
 #EXTINF:-1 group-title="Documentales y cultura",National geographic Op 27
-http://45.182.22.53:8000/play/a08c/index.m3u8
+http://45.5.57.58:8000/play/a07c/index.m3u8
 #EXTINF:-1 group-title="Documentales y cultura",National geographic Op 28
-http://177.53.153.21:8000/play/a15x/index.m3u8
+http://45.182.22.53:8000/play/a08c/index.m3u8
 #EXTINF:-1 group-title="Documentales y cultura",National geographic Op 29
-http://38.19.41.143:8000/play/a0eg/index.m3u8
+http://177.53.153.21:8000/play/a15x/index.m3u8
 #EXTINF:-1 group-title="Documentales y cultura",National geographic Op 30
-http://45.186.254.75:8000/play/a071/index.m3u8
+http://38.19.41.143:8000/play/a0eg/index.m3u8
 #EXTINF:-1 group-title="Documentales y cultura",National geographic Op 31
-http://192.141.98.91:8000/play/a0yt/index.m3u8
+http://45.186.254.75:8000/play/a071/index.m3u8
 #EXTINF:-1 group-title="Documentales y cultura",National geographic Op 32
-http://190.119.112.28:8000/play/a08w/index.m3u8
+http://192.141.98.91:8000/play/a0yt/index.m3u8
 #EXTINF:-1 group-title="Documentales y cultura",National geographic Op 33
-http://45.179.152.42:8000/play/a00j
+http://190.119.112.28:8000/play/a08w/index.m3u8
 #EXTINF:-1 group-title="Documentales y cultura",National geographic Op 34
-http://181.232.188.21:8282/play/a01i/index.m3u8
+http://45.179.152.42:8000/play/a00j
 #EXTINF:-1 group-title="Documentales y cultura",National geographic Op 35
-http://23.237.104.106:8080/USA_NAT_GEO/index.m3u8?takodachi
+http://181.232.188.21:8282/play/a01i/index.m3u8
 #EXTINF:-1 group-title="Documentales y cultura",National geographic Op 36
-http://45.5.117.57:8200/play/a011/index.m3u8
+http://23.237.104.106:8080/USA_NAT_GEO/index.m3u8?takodachi
 #EXTINF:-1 group-title="Documentales y cultura",National geographic Op 37
+http://45.5.117.57:8200/play/a011/index.m3u8
+#EXTINF:-1 group-title="Documentales y cultura",National geographic Op 38
 http://wispcinema2.sytes.net:25461/play/JayomOVSAUQ-NK0hQUhQMQZlkv9rpbQieh2lHvXmGfA/ts
 #EXTINF:-1 group-title="Documentales y cultura",Odisea tv
 https://v2.tustreaming.cl/odiseatv/index.m3u8
@@ -4275,8 +4069,6 @@ http://38.65.175.84:8000/play/a0cq/index.m3u8
 https://tv.arkeo.cl:1936/kymczwbrge/kymczwbrge/playlist.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Canal 5 Op 1
 http://38.65.175.87:8000/play/a0ll/index.m3u8u?hls
-#EXTINF:-1 group-title="Entretenimiento",Canal del sol
-https://stream.canaldelsol.com/sol26/live_1080.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Canal diocesano
 https://nlb2-live.emitstream.com/hls/5i3pxfuz4az356yu22ij/master.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Canal diplomatico
@@ -10589,8 +10381,6 @@ http://200.59.191.177:8000/play/a0le/index.m3u8
 https://cdn.streamhispanatv.net:3819/live/tvflorecialive.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Tv getsemani
 https://serversv.com:8080/hls/tvgetsemani.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Tv golfo uraba
-https://stmv7.voxtvhd.com.br/golfo/golfo/playlist.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Tv higuey digital
 https://host.streamingnation.live/p/3467/live/tvhigueylive.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Tv hispanic
