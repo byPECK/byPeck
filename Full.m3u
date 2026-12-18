@@ -97,7 +97,7 @@ http://187.245.231.227:8000/play/a0ux/index.m3u8
 https://amg00793-amg00793c40-rakuten-es-5444.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 group-title="Cine y series",Canal d drama
 https://jmp2.uk/plu-639751f81a36b400072b8f5a.m3u8
-#EXTINF:-1 group-title="Cine y series",CGTN Español
+#EXTINF:-1 group-title="Noticias",CGTN Español
 http://190.119.168.226:4000/play/a0a8/index.m3u8
 #EXTINF:-1 group-title="Cine y series",Cine adrenalina
 https://jmp2.uk/plu-5d8d164d92e97a5e107638d2.m3u8
@@ -3055,31 +3055,31 @@ http://187.245.231.227:8000/play/a0uu/index.m3u8
 http://187.245.231.227:8000/play/a0uz/index.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Canal vix
 https://jmp2.uk/rok-e3823bb513585861904499a21a736c4f.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Canela pasion latina
+#EXTINF:-1 group-title="Telenovelas",Canela pasion latina
 https://amg00658-amg00658c99-canelatv-international-7218.playouts.now.amagi.tv/playlist/amg00658-canelamediafast-pasionlatina-canelatvinternational/playlist.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Canela pasion turca
+#EXTINF:-1 group-title="Telenovelas",Canela pasion turca
 https://amg00658-amg00658c100-canelatv-international-7939.playouts.now.amagi.tv/playlist/amg00658-canelamediafast-pasionturca-canelatvinternational/playlist.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Canela secretos
+#EXTINF:-1 group-title="Telenovelas",Canela secretos
 https://amg00658-amg00658c117-canelatv-us-11650.playouts.now.amagi.tv/ts-us-e2-n1/playlist/amg00658-canelamediafast-channele-canelatvus/playlist.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Catfish
 http://181.225.190.242:8000/play/a02h
 #EXTINF:-1 group-title="Entretenimiento",Coreano
 https://jmp2.uk/stvp-ES1700003C6
-#EXTINF:-1 group-title="Entretenimiento",Disc theather Op 1
+#EXTINF:-1 group-title="Documentales y cultura",Disc theather Op 1
 http://45.130.161.15:8000/play/a03b/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Disc theather Op 2
+#EXTINF:-1 group-title="Documentales y cultura",Disc theather Op 2
 http://45.182.22.53:8000/play/a0b9/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Disc theather Op 3
+#EXTINF:-1 group-title="Documentales y cultura",Disc theather Op 3
 http://181.119.177.253:8000/play/a0d0/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Disc theather Op 4
+#EXTINF:-1 group-title="Documentales y cultura",Disc theather Op 4
 http://181.66.249.246:8000/play/a0ds/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Disc theather Op 5
+#EXTINF:-1 group-title="Documentales y cultura",Disc theather Op 5
 http://200.59.191.177:8000/play/a0p6/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Dreamswork Op 1
+#EXTINF:-1 group-title="Infantil",Dreamswork Op 1
 http://186.148.175.138:8000/play/a08e
-#EXTINF:-1 group-title="Entretenimiento",Dreamswork Op 2
+#EXTINF:-1 group-title="Infantil",Dreamswork Op 2
 http://181.225.190.242:8000/play/a01h
-#EXTINF:-1 group-title="Entretenimiento",Dreamwork
+#EXTINF:-1 group-title="Infantil",Dreamwork
 http://200.115.120.1:8000/play/ca005/index.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Ent channel Op 1
 https://cdn.40mediagroup.com/live/c7eds/ENT_Channel/SA_LIVE_hls_enc/master.m3u8
@@ -3197,9 +3197,9 @@ http://45.186.106.207:8000/play/a00y/index.m3u8
 http://wispcinema2.sytes.net:25461/play/JayomOVSAUQ-NK0hQUhQMQPpKvh9K_sR1WTLq1bjBb4/ts
 #EXTINF:-1 group-title="Entretenimiento",H2 Op 1
 http://181.78.8.199:8000/play/a0ag/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",H&h
+#EXTINF:-1 group-title="Estilo de vida",H&h
 http://38.65.175.84:8000/play/a0bw/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",H&h+++
+#EXTINF:-1 group-title="Estilo de vida",H&h+++
 http://200.115.120.1:8000/play/ca057/index.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Hola! tv Op 1
 http://45.182.22.53:8000/play/a07f/index.m3u8
@@ -3377,13 +3377,13 @@ http://181.225.96.101:8000/play/a05w/index.m3u8
 http://181.225.96.102:8000/play/a05w/index.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Lifetime Op 23
 http://181.224.255.210:8001/play/a0q6/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Maxcine
+#EXTINF:-1 group-title="Cine y series",Maxcine
 https://183.giatvcdn.com/giatvplayout7/giatv-208138/playlist.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Maxcine 2
+#EXTINF:-1 group-title="Cine y series",Maxcine 2
 https://183.giatvcdn.com/giatvplayout7/giatv-209163/playlist.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Maxcine comedy
+#EXTINF:-1 group-title="Cine y series",Maxcine comedy
 https://183.giatvcdn.com/giatvplayout7/giatv-208730/playlist.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Maxcine family
+#EXTINF:-1 group-title="Cine y series",Maxcine family
 https://183.giatvcdn.com/giatvplayout7/giatv-208817/playlist.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Monstruos de rio
 https://jmp2.uk/plu-66a92375cd0d31000847b219.m3u8
@@ -3407,17 +3407,17 @@ http://200.115.120.1:8000/play/ca120/index.m3u8
 http://38.210.105.10:8000/play/a0j2/index.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Rakuten viki
 https://b8ee598f.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWVzX1Jha3V0ZW5WaWtpX0hMUw/manifest.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Real madrid tv
+#EXTINF:-1 group-title="Deportes",Real madrid tv
 http://90.163.85.113:8093/stream/26/index.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Rebelde
 https://jmp2.uk/stvp-ES3600001Y7
-#EXTINF:-1 group-title="Entretenimiento",Red bull Op 1
+#EXTINF:-1 group-title="Deportes",Red bull Op 1
 https://73554b8d.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWVzX1JlZEJ1bGxUVl9ITFM/playlist.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Red bull Op 2
+#EXTINF:-1 group-title="Deportes",Red bull Op 2
 https://jmp2.uk/plu-67813f893886aa863497733d.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Red bull Op 3
+#EXTINF:-1 group-title="Deportes",Red bull Op 3
 https://886bd3fbc782459f8de7555d32d7e9ce.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-957-WORBLATAMESFAST-WHALETVPLUS/957/whaletvplus/hls/master/playlist.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Red bull Op 4
+#EXTINF:-1 group-title="Deportes",Red bull Op 4
 https://0b73ace69ebb45eaa249bb87837cb958.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-644-WORBUSENFAST-LG_US/644/lgtv/hls/master/playlist.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Repretel Op 1
 http://45.182.22.53:8000/play/a09n/index.m3u8
@@ -3445,9 +3445,9 @@ https://video03.logicahost.com.br/retroclub02/retroclub02/playlist.m3u8
 https://linear-899.frequency.stream/dist/cineverse/899/hls/master/playlist.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Retrox mic
 http://38.210.105.10:8000/play/CVSDCV/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Reuters 60
+#EXTINF:-1 group-title="Noticias",Reuters 60
 https://dbrb49pjoymg4.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-ams-aws/e4161629-c2c1-465c-bce8-b59e4885e7fd/3.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Reuters tv
+#EXTINF:-1 group-title="Noticias",Reuters tv
 https://amg00453-reuters-amg00453c1-rakuten-uk-2110.playouts.now.amagi.tv/playlist/amg00453-reuters-reuters-rakutenuk/playlist.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Rev and roll
 https://d39nqr4d4h6cv6.cloudfront.net/master.m3u8
@@ -3471,15 +3471,11 @@ http://200.115.120.1:8000/play/ca94/index.m3u8
 http://45.5.117.57:8200/play/a04c/index.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Rhema tv Op 4
 http://45.166.93.156:9999/play/a0ff/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Rht guadeloupe
-https://edge12.vedge.infomaniak.com/livecast/ik:livehautetension/manifest.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Ribera tv
 https://common01.todostreaming.es/live/ribera-livestream.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Ribera tv valencia (alzira - valencia)
-https://video3.lhdserver.es/teleribera/live.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Ridiculousness
 https://jmp2.uk/plu-6996296087742204bff43147.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Rifftrax
+#EXTINF:-1 group-title="Cine y series",Rifftrax
 https://wurlrifftrax.global.transmit.live/hls/68222b9cbe836edbe6f39e74/playlist.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Right now tv
 https://a-cdn.klowdtv.com/live2/rightnowtv_720p/playlist.m3u8
@@ -3499,80 +3495,66 @@ http://181.119.177.253:8000/play/a00m/index.m3u8
 https://fast-channels.sinclairstoryline.com/TBD/index.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Roar kcwx
 http://65.36.6.216:1935/live/kcwx.smil/playlist.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Roar wtvf
-https://amg01438-amg01438c25-vizio-us-10911.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Rocco tv
 https://5ff3d9babae13.streamlock.net/wympnqeqts/wympnqeqts/playlist.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Romana tv canal 42
 https://videoserver.tmcreativos.com:19360/cvmhbyrcat/cvmhbyrcat.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Rookie blue: policias novatos
+#EXTINF:-1 group-title="Cine y series",Rookie blue: policias novatos
 https://jmp2.uk/plu-64ff270f30ab3300084e259c.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Rotv valencia
-https://rotv.romediavalencia.com:3839/live/rotvlive.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Rpp lima
+#EXTINF:-1 group-title="Noticias",Rpp lima
 http://38.224.48.4:8000/play/a0eg/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Rpp Op 1
+#EXTINF:-1 group-title="Noticias",Rpp Op 1
 http://45.5.57.58:8000/play/a03m/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Rpp Op 2
+#EXTINF:-1 group-title="Noticias",Rpp Op 2
 http://45.186.254.75:8000/play/a0ca/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Rpp Op 3
+#EXTINF:-1 group-title="Noticias",Rpp Op 3
 http://181.66.249.246:8000/play/a0h9/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Rpp Op 4
+#EXTINF:-1 group-title="Noticias",Rpp Op 4
 http://38.52.200.209:8000/play/a05o/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Rpp Op 5
+#EXTINF:-1 group-title="Noticias",Rpp Op 5
 http://177.53.153.21:8000/play/a0rw/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Rpp Op 6
+#EXTINF:-1 group-title="Noticias",Rpp Op 6
 http://190.119.168.226:4000/play/a0bh/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Rpp Op 7
+#EXTINF:-1 group-title="Noticias",Rpp Op 7
 http://190.119.112.28:8000/play/a04u/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Rpp Op 8
+#EXTINF:-1 group-title="Noticias",Rpp Op 8
 http://190.119.143.218:8000/play/a0k7/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Rpp Op 9
+#EXTINF:-1 group-title="Noticias",Rpp Op 9
 http://201.240.104.137:8000/play/a074/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Rpp Op 10
+#EXTINF:-1 group-title="Noticias",Rpp Op 10
 http://38.224.48.4:8000/play/a0mc/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Rpp Op 11
+#EXTINF:-1 group-title="Noticias",Rpp Op 11
 http://38.224.48.4:8000/play/a0su/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Rpp Op 12
+#EXTINF:-1 group-title="Noticias",Rpp Op 12
 http://38.224.231.176:8000/play/a018/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Rpp Op 13
+#EXTINF:-1 group-title="Noticias",Rpp Op 13
 http://45.186.254.75:8000/play/a0bg/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Rpp Op 14
+#EXTINF:-1 group-title="Noticias",Rpp Op 14
 http://45.186.254.75:8000/play/a09z/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Rpp Op 15
+#EXTINF:-1 group-title="Noticias",Rpp Op 15
 http://192.141.98.91:8000/play/a1td/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Rpp Op 16
+#EXTINF:-1 group-title="Noticias",Rpp Op 16
 http://38.56.111.14:8000/play/a03a/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Rpp Op 17
+#EXTINF:-1 group-title="Noticias",Rpp Op 17
 http://45.188.229.33:8000/play/a1e8/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Rpp Op 18
+#EXTINF:-1 group-title="Noticias",Rpp Op 18
 http://190.108.83.69:8000/play/a01a/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Rpp Op 19
+#EXTINF:-1 group-title="Noticias",Rpp Op 19
 http://45.188.229.33:8000/play/a0x0/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Rpp Op 20
+#EXTINF:-1 group-title="Noticias",Rpp Op 20
 http://190.93.224.42/RPP/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Rpp Op 21
+#EXTINF:-1 group-title="Noticias",Rpp Op 21
 http://38.56.111.14:8000/play/a043/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Rpp Op 22
+#EXTINF:-1 group-title="Noticias",Rpp Op 22
 http://181.224.255.210:8001/play/a0r8/index.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Rselvatv
 https://live-evg11.tv360.bitel.com.pe/bitel/selvaticaSRT/playlist.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Rselvatv (peru - pucallpa - ucayali)
-https://live.obslivestream.com/selvatv/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Rsv honduras
-https://stmv2.srvif.com/rsvhonduras/rsvhonduras/playlist.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Rtc television
 https://scl.edge.grupoz.cl/rtcstreaming/live/playlist.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Rth-tv1
 https://2-fss-2.streamhoster.com/pl_120/amlst:206708-4203440/playlist.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Rtn (neuquen)
-https://media.neuquen.gov.ar/rtn/television/media.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Rtp
 http://190.181.61.93:8000/play/a00n/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Rtp (la paz / bolivia)
-https://rtp.noxun.net/hls/stream.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Rtp (peru)
-https://live-evg7.tv360.bitel.com.pe/bitel/rtp/playlist.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Rtq queretaro
 https://59d39900ebfb8.streamlock.net/rytqrolive/rytqrolive/chunklist.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Rtrtv
@@ -3599,37 +3581,35 @@ http://45.188.229.33:8000/play/a1kh/index.m3u8
 http://45.188.229.33:8000/play/a0y9/index.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Rtu Op 5
 http://38.224.231.176:8000/play/a07j/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Rtv (ecuador)
-https://sv72.ecuaradiotv.net/rtvhd/live/manifest.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Rtv nuble
 https://tv.arkeo.cl:1936/canalrtv/canalrtv/playlist.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Rtvi us
 https://amg17233-amg17233c1-wisptv-us-6409.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Rugrats
+#EXTINF:-1 group-title="Infantil",Rugrats
 https://jmp2.uk/plu-5ea7215005d66d0007e8128a.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Rumba tv Op 1
+#EXTINF:-1 group-title="Musica",Rumba tv Op 1
 http://181.225.190.242:8000/play/a02r
-#EXTINF:-1 group-title="Entretenimiento",Rumba tv Op 2
+#EXTINF:-1 group-title="Musica",Rumba tv Op 2
 http://181.78.8.199:8000/play/a0ec/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Rumba tv Op 3
+#EXTINF:-1 group-title="Musica",Rumba tv Op 3
 http://38.134.250.110:8000/play/a01p/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Rumba tv Op 4
+#EXTINF:-1 group-title="Musica",Rumba tv Op 4
 http://190.108.90.142:8000/play/a008/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Rumba tv Op 5
+#EXTINF:-1 group-title="Musica",Rumba tv Op 5
 http://181.66.249.246:8000/play/a0kd/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Rumba tv Op 6
+#EXTINF:-1 group-title="Musica",Rumba tv Op 6
 http://38.156.13.106:8888/play/a060/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Rumba tv Op 7
+#EXTINF:-1 group-title="Musica",Rumba tv Op 7
 http://181.225.96.99:8000/play/a03u/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Rumba tv Op 8
+#EXTINF:-1 group-title="Musica",Rumba tv Op 8
 http://181.225.96.100:8000/play/a03u/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Rumba tv Op 9
+#EXTINF:-1 group-title="Musica",Rumba tv Op 9
 http://181.225.96.98:8000/play/a03u/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Rumba tv Op 10
+#EXTINF:-1 group-title="Musica",Rumba tv Op 10
 http://181.225.96.101:8000/play/a03u/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Rumba tv Op 11
+#EXTINF:-1 group-title="Musica",Rumba tv Op 11
 http://181.225.96.102:8000/play/a03u/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Rumbamix tv
+#EXTINF:-1 group-title="Musica",Rumbamix tv
 https://live-evg5.tv360.bitel.com.pe/bitel/mixtvSRT/playlist.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Run:time accion
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=12858
@@ -3649,9 +3629,9 @@ https://run-rt-uh-roku.otteravision.com/run/rt_uh/rt_uh.m3u8
 https://jmp2.uk/plu-6086d3f420fc8500075f8dbf.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Runtime Op 2
 https://jmp2.uk/plu-62c5d80dc6de440007e033eb.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Russia today
+#EXTINF:-1 group-title="Noticias",Russia today
 http://45.5.117.57:8200/play/a0g2/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Russia today int
+#EXTINF:-1 group-title="Noticias",Russia today int
 http://45.5.117.57:8200/play/a0hh/index.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Rvtv
 https://rvtv-on-freecast.b-cdn.net/RVTV-on-Freecast/index.m3u8
@@ -3663,7 +3643,7 @@ https://livestream.telvue.com/roguevalleycmttv4/f7b44cfafd5c52223d5498196c8a2e7b
 https://livestream.telvue.com/roguevalleycmttv1/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Rvtv voices
 https://livestream.telvue.com/roguevalleycmttv3/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Ryan and friends
+#EXTINF:-1 group-title="Infantil",Ryan and friends
 https://ryanandfriends-samsungau.amagi.tv/playlist.m3u8
 #EXTINF:-1 group-title="Entretenimiento",S--tr-m Op 1
 http://38.3.176.165:15002/play/a0i6
@@ -3695,30 +3675,14 @@ https://v1.tustreaming.cl/sabortv/index.m3u8
 http://186.33.57.100:8000/play/a2li/index.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Salvacion tv
 https://stream.eleden.com/livesalvatv/ngrp:livesalvatv_all/playlist.m3u8
-#EXTINF:-1 group-title="Entretenimiento",San isidro tv
-https://5790d294af2dc.streamlock.net/expresooriental/expresooriental/playlist.m3u8
-#EXTINF:-1 group-title="Entretenimiento",San jose tv
-https://rtmp.info/sanjosetv/envivo/playlist.m3u8
-#EXTINF:-1 group-title="Entretenimiento",San nicolas tv
-https://v4.tustreaming.cl/sannicolastv/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",San pedro tv Op 1
-http://181.225.190.242:8000/play/a02s
 #EXTINF:-1 group-title="Entretenimiento",San vito television
 https://stream.lamegatv.com/hls/sanvitotelevision/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Sanjuaneratv
-https://live.obslivestream.com/sanjuanera/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Santa cruz pgm
-http://190.181.61.93:8000/play/1909/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Santa cruz tv
-https://host.streamingnation.live/p/3345/hybrid/play.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Santa maria television Op 1
 https://streaming.telered.com.ar/santa-maria/streaming/mystream.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Santa maria television Op 2
 https://pantera1-100gb-cl-movistar.dps.live/smtv/smtv.smil/playlist.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Santel tv
 https://tv3.bitstreaming.net:3540/live/santeltvlive.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Santiago tv
-https://edge.essastream.com/telemilenio/playlist.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Sarapiqui tv
 http://tiquiciatv.com:1935/stv/web/playlist.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Sas tv
@@ -3729,7 +3693,7 @@ https://watch.sardius.media/channels/Ea867F3e1F56B06/site_c5402f016A/live.m3u8
 https://watch.sardius.media/channels/Ea867F3e1F56B06/site_8D363D13Eb/live.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Sbn tv international
 https://watch.sardius.media/channels/Ea867F3e1F56B06/site_09a4778E89/live.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Scares by shudder
+#EXTINF:-1 group-title="Cine y series",Scares by shudder
 https://aka-live1050.delivery.roku.com/bf4fff9b-e81f-4dcb-baaf-71b75e091599/t2-origin/out/v1/live.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Scientology network
 https://stream6.scientology.org/master.m3u8
@@ -3737,8 +3701,6 @@ https://stream6.scientology.org/master.m3u8
 https://stream-losangeles.scientology.org/master.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Scientology network wftt-tv
 https://stream-tampa.scientology.org/master.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Scottsdale channel 11
-https://cdn3.wowza.com/5/RXJNMFI3VlVkOEFP/scottsdale/G0040_007/chunklist.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Screen dreams
 https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=2240
 #EXTINF:-1 group-title="Entretenimiento",Scvtv
@@ -3765,8 +3727,6 @@ https://cdn-canalextremadura.watchity.net/fast3/master.m3u8
 https://vid.hls.protv.ro/liveibu6/liveibu6_highw/index.m3u8?1
 #EXTINF:-1 group-title="Entretenimiento",Senal digital tv
 https://soportedvb.click:3494/live/senaldigitaltvlive.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Senal peru tv
-https://livestream.perucast.com/hls/stream.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Senales tv
 https://live.dionelysterrero.com/senalestv/stream.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Senillosa tv
@@ -3807,7 +3767,7 @@ http://181.225.96.101:8000/play/a080/index.m3u8
 http://181.225.96.102:8000/play/a080/index.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Sfgovtv2
 https://cdn3.wowza.com/5/ZFdxUW9BQWt2UWRL/sanfrancisco/G0051_050/playlist.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Sft combat
+#EXTINF:-1 group-title="Deportes",Sft combat
 https://hrm-sftc.otteravision.com/hrm/sftc/sftc.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Shabakeh 7
 https://sh7hls.wns.live/hls/stream.m3u8
@@ -3819,15 +3779,11 @@ https://cdnbarinas.tvzamora.com/showven/index.m3u8
 https://vivo.solumedia.com:19360/sicarditv/sicarditv.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Sicom television xhpbzc-tdt
 https://5d0d1d7a6be9e.streamlock.net/sicom/canal1/playlist.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Siembra tv (dominican republic)
-https://streamunoapp.com:3809/live/siembratvlive.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Siembra tv (venezuela)
-https://cloud2.streaminglivehd.com:1936/siembratv/siembratv/playlist.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Sil tv
 https://183.giatvcdn.com/giatv/giatv-SilTvOnline/SilTvOnline/playlist.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Sin nombre Op 1
 http://38.134.250.110:8000/play/a026/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Sin tetas no hay paraiso
+#EXTINF:-1 group-title="Telenovelas",Sin tetas no hay paraiso
 https://jmp2.uk/plu-604bdf4e6d0abc0007ba77ad.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Sinart
 http://45.130.161.15:8000/play/a00q/index.m3u8
@@ -3839,7 +3795,7 @@ https://webprod.sipse.com.mx:8080/show/tvcun.m3u8
 https://video2.lhdserver.es/siscomtv/live.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Sistema michoacano de tv
 https://s5.mexside.net:1936/enlinea/enlinea/playlist.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Sitcom legends
+#EXTINF:-1 group-title="Cine y series",Sitcom legends
 https://jmp2.uk/plu-633354b63df9700007f6a1b7.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Sitv
 http://190.122.104.210:5080/LiveApp/streams/sitv2.m3u8
@@ -3847,17 +3803,15 @@ http://190.122.104.210:5080/LiveApp/streams/sitv2.m3u8
 https://jmp2.uk/plu-67882c1c7b11714b795c2008.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Skwad play
 https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=71
-#EXTINF:-1 group-title="Entretenimiento",Slo county channel 21
-https://agp-nimble.streamguys1.com/SLOC/SLOC/playlist.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Slopes tv
+#EXTINF:-1 group-title="Deportes",Slopes tv
 https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=2241
 #EXTINF:-1 group-title="Entretenimiento",Smctv channel 24
 https://livestream.telvue.com/santamariactv2/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Smctv channel 25
 https://livestream.telvue.com/santamariactv3/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Smurf tv
+#EXTINF:-1 group-title="Infantil",Smurf tv
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=4065
-#EXTINF:-1 group-title="Entretenimiento",Snl vault
+#EXTINF:-1 group-title="Cine y series",Snl vault
 https://d4whmvwm0rdvi.cloudfront.net/10007/99993017/hls/master.m3u8?ads.xumo_channelId=99993017
 #EXTINF:-1 group-title="Entretenimiento",Snt Op 1
 http://181.232.188.21:8282/play/a04n/index.m3u8
@@ -3873,16 +3827,12 @@ http://181.232.188.21:8282/play/a02n/index.m3u8
 http://45.179.152.42:8000/play/a043
 #EXTINF:-1 group-title="Entretenimiento",Snt Op 7
 http://181.232.188.21:8282/play/a04n
-#EXTINF:-1 group-title="Entretenimiento",Sol tv (guatemala)
-https://cdn.streamhispanatv.net:3409/live/soltvlive.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Solar television
 https://live-evg11.tv360.bitel.com.pe/bitel/solartvSRT/playlist.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Solive tv
 https://stmv6.voxtvhd.com.br/solivetv/solivetv/playlist.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Solo tv
 https://sproxy.solotv.cl/hls/live/fhd.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Soltv (el salvador)
-https://videostream.shockmedia.com.ar/hls/canalsoltv/canalsoltv.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Somos tv
 https://vcp3.myplaytv.com/somostv/somostv/playlist.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Sonic tv
@@ -4005,23 +3955,23 @@ http://181.225.96.102:8000/play/a070/index.m3u8
 https://vs20.live.opencaster.com/soonatv_a1a564a9/index.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Sophia tv español
 https://bild-und-ton.stream/sophiatv-es/smil:sophia-tv-es.smil/playlist.m3u8
-#EXTINF:-1 group-title="Entretenimiento",South park version original
+#EXTINF:-1 group-title="Cine y series",South park version original
 https://jmp2.uk/plu-63d7a8e5a9957100086bfc23.m3u8
-#EXTINF:-1 group-title="Entretenimiento",South park: colecao cartman
+#EXTINF:-1 group-title="Cine y series",South park: colecao cartman
 https://jmp2.uk/plu-65df71008b24c80008f04281.m3u8
-#EXTINF:-1 group-title="Entretenimiento",South park: colecao kenny
+#EXTINF:-1 group-title="Cine y series",South park: colecao kenny
 https://jmp2.uk/plu-65df704366eec8000898e32f.m3u8
-#EXTINF:-1 group-title="Entretenimiento",South park: colecao kyle
+#EXTINF:-1 group-title="Cine y series",South park: colecao kyle
 https://jmp2.uk/plu-65df713dec9fda0008b7a81d.m3u8
-#EXTINF:-1 group-title="Entretenimiento",South park: colecao stan
+#EXTINF:-1 group-title="Cine y series",South park: colecao stan
 https://jmp2.uk/plu-65df70b0f7f0af0008c3b316.m3u8
-#EXTINF:-1 group-title="Entretenimiento",South park: coleccion cartman
+#EXTINF:-1 group-title="Cine y series",South park: coleccion cartman
 https://jmp2.uk/plu-65df731cec9fda0008b7aa8d.m3u8
-#EXTINF:-1 group-title="Entretenimiento",South park: coleccion kenny
+#EXTINF:-1 group-title="Cine y series",South park: coleccion kenny
 https://jmp2.uk/plu-65df7272ec9fda0008b7a970.m3u8
-#EXTINF:-1 group-title="Entretenimiento",South park: coleccion kyle
+#EXTINF:-1 group-title="Cine y series",South park: coleccion kyle
 https://jmp2.uk/plu-65df73520d4561000817c29b.m3u8
-#EXTINF:-1 group-title="Entretenimiento",South park: coleccion stan
+#EXTINF:-1 group-title="Cine y series",South park: coleccion stan
 https://jmp2.uk/plu-65df72db18036500081a8292.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Soy plancha tv
 https://59ef525c24caa.streamlock.net/vmtv/soyplancha/playlist.m3u8
@@ -4037,9 +3987,9 @@ https://cloudvideo.servers10.com:8081/8026/tracks-v1a1/index.m3u8
 https://cdnlive.myspirit.tv/LS-ATL-43240-2/index.m3u8
 #EXTINF:-1 group-title="Entretenimiento",St lucie public schools
 https://reflect-stlucie-ps-fl.cablecast.tv/live-1/live/stream-1/WIFI-1896k-720p.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Stadium
+#EXTINF:-1 group-title="Deportes",Stadium
 https://wurl120sports.global.transmit.live/hls/6865b0ce3b41686108809e5a/v1/stadium_gracenote/vizio_us/latest/main/hls/playlist.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Star action
+#EXTINF:-1 group-title="Cine y series",Star action
 http://85.237.89.159:3342/ar-s/STAR-Action-HD/index.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Star Channel
 http://45.5.118.152:8000/play/a04m/index.m3u8
@@ -4163,13 +4113,13 @@ http://181.225.96.101:8000/play/a077/index.m3u8
 http://181.225.96.102:8000/play/a077/index.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Star channel Op 56
 http://201.240.104.137:8000/play/a07s/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Star trek
+#EXTINF:-1 group-title="Cine y series",Star trek
 https://jmp2.uk/plu-5f99ac4fded33000078f29ab.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Star trek us
+#EXTINF:-1 group-title="Cine y series",Star trek us
 https://jmp2.uk/plu-5efbd39f8c4ce900075d7698.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Star trek: the next generation
+#EXTINF:-1 group-title="Cine y series",Star trek: the next generation
 https://jmp2.uk/plu-695c32e61ca20bb8ca802eb9.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Star trek: voyager
+#EXTINF:-1 group-title="Cine y series",Star trek: voyager
 https://jmp2.uk/plu-634dacf51d90320007fcd5fa.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Star tve Op 1
 http://45.5.117.57:8200/play/a01u/index.m3u8
@@ -4195,7 +4145,7 @@ https://sistemastr.tropicalmoonmedia.com/live/9E495C5FDA503D7F71037F2D2C5D3FA3/1
 https://live-evg7.tv360.bitel.com.pe/bitel/studiopasco/playlist.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Studio tv
 https://vd01.streaminghd.net.ar:3113/hybrid/play.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Studiouniversal
+#EXTINF:-1 group-title="Cine y series",Studiouniversal
 http://181.78.8.199:8000/play/a0cf/index.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Stve telebasica
 https://streamingcws30.com/suyapa/videosuyapa/playlist.m3u8
@@ -4203,8 +4153,6 @@ https://streamingcws30.com/suyapa/videosuyapa/playlist.m3u8
 https://live.enhdtv.com:8081/8060/index.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Sula tv
 https://restreamer.multicable.hn/memfs/8a0f3d8a-0475-4169-89f2-f8facf11b723.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Sullana tv
-https://mundial.cpustream.com:8081/sullanatv/video.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Sumac
 http://181.224.255.210:8001/play/a0rs/index.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Sun channel Op 1
@@ -4253,30 +4201,12 @@ http://168.196.127.137:6001/play/a06p/index.m3u8
 https://stream.haislin.com/super7fm/index.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Super cable
 http://191.102.39.254:5000/live/5up3r5/playlist.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Super canal (peru)
-https://live-evg7.tv360.bitel.com.pe/bitel/supercanalSRT/playlist.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Super canal yurimaguas
-https://live.obslivestream.com/supercanal/index.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Super digital tv
 https://cdn.streamrd.cloud/live/ch_kb5qe1zr.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Super q panama
-https://vcp8.myplaytv.com:1936/superq/superq/playlist.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Super simple songs
+#EXTINF:-1 group-title="Infantil",Super simple songs
 https://janson-supersimplesongs-1-us.roku.wurl.tv/playlist.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Superyacht tv
 https://sy.wns.live/hls/stream.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Sur tv itapua
-http://45.170.130.224:8000/play/a036/index.m3u8?hls
-#EXTINF:-1 group-title="Entretenimiento",Sur tv Op 1
-https://streamtvs.tvcanalsur.com.do/hls/stream.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Sur tv Op 2
-https://surtv-2.mddsoluciones.cl/play/ZZZ-WEB-001:ULpj2JxXM9/live/surtvweb/playlist.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Sur tv Op 3
-https://ss2.tvrdomi.com:1936/eradiofonicas/eradiofonicas/playlist.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Sur tv Op 4
-http://181.232.188.21:8282/play/a02e/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Sur tv Op 5
-http://45.179.152.42:8000/play/a046
 #EXTINF:-1 group-title="Entretenimiento",Suram Op 1
 https://us.streaminghd.cl/suramtv/index.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Surena tv
@@ -4309,7 +4239,7 @@ http://177.53.153.21:8000/play/a132/index.m3u8
 http://45.130.161.15:8000/play/a013/index.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Swamiji tv american
 https://stream.swamiji.tv/YogaIPTV/smil:YogaStreamUS.smil/playlist.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Swerve combat
+#EXTINF:-1 group-title="Deportes",Swerve combat
 https://linear-253.frequency.stream/mt/roku/253/hls/master/playlist.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Syfy Op 1
 http://181.78.21.38:8000/play/a00x/index.m3u8
@@ -4397,7 +4327,7 @@ http://186.33.57.100:8000/play/a18p/index.m3u8
 https://castv10.plugstreaming.com:19360/tdntv/tdntv.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Tdtv
 https://cloudvideo.servers10.com:8081/8230/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Teen mom
+#EXTINF:-1 group-title="Cine y series",Teen mom
 https://jmp2.uk/plu-6127e12ed140e900077e7b6f.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Tef (españa)
 https://tef.servertv.online:3268/live/teflive.m3u8
@@ -4407,20 +4337,12 @@ http://45.182.22.53:8000/play/a07u/index.m3u8
 http://181.119.177.253:8000/play/a015/index.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Tele azul
 https://cdn.streamingcpanel.com:3327/live/teleazullive.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Tele boston
-https://tv2.fastcast4u.com:3238/live/radiotelebostonlive.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Tele dajabon tv
 https://5790d294af2dc.streamlock.net/dajabon/dajabon/playlist.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Tele dominicana tv
-https://vdopanel.jlahozconsulting.com/p/3417/hybrid/play.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Tele elx
 https://tvdirecto.teleelx.es/stream/teleelx.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Tele lima
-http://181.224.255.210:8001/play/a0rp/index.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Tele louange
 https://5790d294af2dc.streamlock.net/8124/8124/playlist.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Tele mocoa canal 10
-https://live.amelbatv.co:81/telemocoalive/index.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Tele norte
 https://627bb251f23c7.streamlock.net:444/TopRadioTV/TopRadioTV/playlist.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Tele nostalgia Op 1
@@ -4437,14 +4359,10 @@ http://181.225.96.101:8000/play/a03s/index.m3u8
 http://181.225.96.102:8000/play/a03s/index.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Tele ola 44
 https://teleola.ddns.net/hls/stream.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Tele peyi
-https://edge20.vedge.infomaniak.com/livecast/ik:33dm06/manifest.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Tele poder tv
 https://cdn.telepoder.online:3229/dash/stream.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Tele proyecto tv
 https://5790d294af2dc.streamlock.net/Teleproyecto/Teleproyecto/playlist.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Tele safor (c. valenciana)
-https://video.telesafor.com/hls/video.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Tele sucre
 http://181.78.21.38:8000/play/a0dg/index.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Tele vid Op 1
@@ -4453,68 +4371,12 @@ http://wispcinema2.sytes.net:25461/play/JayomOVSAUQ-NK0hQUhQMecTcl72bjbsq2VWtKd_
 https://5ca3e84a76d30.streamlock.net/teleyucatan/videoteleyucatan/playlist.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Tele zoukla
 https://vdo.pro-fhi.net:3228/stream/play.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Teleamazonas Op 1
-http://192.141.98.91:8000/play/a1nh/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Teleamazonas Op 2
-http://152.231.29.139:8000/play/a0fo/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Teleamazonas Op 3
-http://45.186.254.75:8000/play/a0gq/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Teleamazonas Op 4
-http://38.52.200.209:8000/play/a09s/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Teleamazonas Op 5
-http://190.60.60.114:8000/play/a009/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Teleamazonas Op 6
-http://205.235.6.29:8000/play/a0yd/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Teleamazonas Op 7
-http://190.60.60.114:8000/play/a04u/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Teleamazonas Op 8
-http://181.79.87.132:8000/play/a0bw/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Teleamazonas Op 9
-http://186.5.77.99:8000/play/a0am/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Teleamazonas Op 10
-http://45.188.229.33:8000/play/a0vk/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Teleamazonas Op 11
-http://45.188.229.33:8000/play/a1gk/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Teleamazonas Op 12
-http://38.199.5.160:8000/play/a0d9/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Teleamazonas Op 13
-http://38.156.13.106:8888/play/a02o/index.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Teleamiga
 http://181.225.190.242:8000/play/a030
 #EXTINF:-1 group-title="Entretenimiento",Teleangol
 https://pantera1-100gb-cl-movistar.dps.live/teleangol/teleangol.smil/playlist.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Teleantillas
 http://200.59.191.177:8000/play/a0mi/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Teleantioquia go
-http://181.225.190.242:8000/play/a031
-#EXTINF:-1 group-title="Entretenimiento",Teleantioquia Op 1
-http://38.224.231.176:8000/play/a07r/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Teleantioquia Op 2
-http://190.60.60.114:8000/play/a00o/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Teleantioquia Op 3
-http://190.61.42.218:9000/play/a06g/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Teleantioquia Op 4
-http://181.225.190.242:8000/play/a032
-#EXTINF:-1 group-title="Entretenimiento",Teleantioquia Op 5
-http://45.188.229.33:8000/play/a1ll/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Teleantioquia Op 6
-http://45.188.229.33:8000/play/a0w5/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Teleantioquia Op 7
-http://38.156.13.106:8888/play/a03s/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Teleantioquia Op 8
-http://138.121.15.230:9002/TELEANTIOQUIA/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Teleantioquia Op 9
-http://wispcinema2.sytes.net:25461/play/JayomOVSAUQ-NK0hQUhQMdNyjSb5Vsg_PnanHrPLwcg/ts
-#EXTINF:-1 group-title="Entretenimiento",Teleantioquia Op 10
-http://181.225.96.99:8000/play/a087/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Teleantioquia Op 11
-http://181.225.96.100:8000/play/a087/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Teleantioquia Op 12
-http://181.225.96.98:8000/play/a087/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Teleantioquia Op 13
-http://181.225.96.101:8000/play/a087/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Teleantioquia Op 14
-http://181.225.96.102:8000/play/a087/index.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Telearagua Op 1
 http://200.59.191.177:8000/play/a003/index.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Telearagua Op 2
@@ -4525,8 +4387,6 @@ https://ss2.tvrdomi.com:1936/telebendicion/telebendicion/playlist.m3u8
 http://177.53.153.21:8000/play/a14f/index.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Telecadena Op 2
 http://45.182.22.53:8000/play/a0br/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Telecafe (colombia)
-http://138.121.15.230:9002/TELECAFE/index.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Telecafe e-analogo
 http://38.156.13.106:8888/play/a03y/index.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Telecafe Op 1
@@ -4549,12 +4409,6 @@ http://181.225.96.98:8000/play/a08d/index.m3u8
 http://181.225.96.101:8000/play/a08d/index.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Telecafe Op 10
 http://181.225.96.102:8000/play/a08d/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Telecanal 12
-https://edge.essastream.com/telecanal12/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Telecanal 28
-https://edge.essastream.com/telecanal28/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Telecanal Op 1
-https://tr.live.clarovtrcdn.vtrplay.com/telecanalsdchi/vxfmt=dp/playlist.m3u8?device_profile=STB_HLS_VCAS_LIVE_HD
 #EXTINF:-1 group-title="Entretenimiento",Telecaribe Op 1
 http://181.225.190.242:8000/play/a034
 #EXTINF:-1 group-title="Entretenimiento",Telecaribe Op 2
@@ -4595,16 +4449,10 @@ http://45.182.22.53:8000/play/a09k/index.m3u8
 https://edge.essastream.com/telecibaotv/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Telecolor
 http://45.5.57.58:8000/play/a034/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Telecolor (venezuela)
-https://cloud.livescast.com:19360/telecolor/telecolor.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Telecolor yurimaguas
-https://live.obslivestream.com/telecolormux/index.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Telecomercio tv
 https://streaming.grupomediosdelnorte.com:19360/telecomerciotv/telecomerciotv.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Telecontacto
 https://streaming.grupomediosdelnorte.com:19360/telecontacto/telecontacto.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Telecosta (guatemala)
-https://tv91.hostingnuclear.com:19360/telecosta/telecosta.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Telefe internacional Op 1
 https://tvzweb.tvzamora.com/telefe/index.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Telefe internacional Op 2
@@ -4639,8 +4487,6 @@ http://38.224.231.176:8000/play/a07u/index.m3u8
 http://181.224.255.210:8001/play/a0q5/index.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Telefe Op 14
 http://38.199.5.160:8000/play/a0cr/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Telefe salta
-https://canal11saltatv.unpocodeawita.workers.dev/
 #EXTINF:-1 group-title="Entretenimiento",Teleformula Op 1
 https://jmp2.uk/plu-63d2c140c111bc0008cb890b.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Teleformula Op 2
@@ -4659,8 +4505,6 @@ http://45.179.152.42:8000/play/a02g
 http://45.170.130.224:8000/play/a014/index.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Teleganes
 https://nlb2-live.emitstream.com/hls/5z6oj7ziwxzfnj78vg2m/master.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Telegranada
-https://telegranada.es/hls/stream.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Teleimpacto
 https://vpss2003.streamprolive.com/hls/live.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Teleislas Op 1
@@ -4677,34 +4521,22 @@ http://181.225.96.99:8000/play/a083/index.m3u8
 http://181.225.96.100:8000/play/a083/index.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Teleislas Op 7
 http://181.225.96.101:8000/play/a083/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Telelima Op 1
-http://45.5.57.58:8000/play/a037/index.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Telemadrid
 https://live.telemadrid.cross-media.es/6389770581112/eu-central-1/6416060453001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoiajI5YjgyLmVncmVzcy5haGc3NmwiLCJhY2NvdW50X2lkIjoiNjQxNjA2MDQ1MzAwMSIsImVobiI6ImxpdmUudGVsZW1hZHJpZC5jcm9zcy1tZWRpYS5lcyIsImlzcyI6ImJsaXZlLXBsYXliYWNrLXNvdXJjZS1hcGkiLCJzdWIiOiJwYXRobWFwdG9rZW4iLCJhdWQiOlsiNjQxNjA2MDQ1MzAwMSJdLCJqdGkiOiI2Mzg5NzcwNTgxMTEyIn0.kqriAMUkHT6m0V6wkCHJum_EUyL4PAi1zJMKlfmYHEU/playlist-hls.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Telemar
-https://cloudpro.servidoresdestream.com:8081/8020/index.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Telemas Op 1
 https://acceso.mediosdecostarica.com:3192/hybrid/play.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Telemas Op 2
 https://s.emisoras.tv:8081/telemas/index.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Telemax
 https://stream-gtlc.telecentro.net.ar/hls/telemaxhls/main.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Telemax (dominican republic)
-https://edge.essastream.com/telemax/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Telemax (mexico) xewh-tdt
 https://s5.mexside.net:1936/telemax/telemax/playlist.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Telemedellin Op 1
-http://181.225.190.242:8000/play/a038
-#EXTINF:-1 group-title="Entretenimiento",Telemedellin Op 2
-http://wispcinema2.sytes.net:25461/play/JayomOVSAUQ-NK0hQUhQMfBmOMj9kZfLCJ1Ab3wXyzQ/ts
 #EXTINF:-1 group-title="Entretenimiento",Telemetro Op 1
 https://streamunoapp.com:3366/live/telemetrolive.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Telemetro Op 2
 http://38.134.250.110:8000/play/a01m/index.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Telemetro Op 3
 http://181.78.121.15:8000/play/a001/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Telemicro - rd
-http://45.5.117.57:8200/play/a02p/index.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Telemicro internacional
 http://45.228.234.60:8880/play/a05f/index.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Telemicro Op 1
@@ -4717,8 +4549,6 @@ http://181.119.177.253:8000/play/a06i/index.m3u8
 http://45.182.22.53:8000/play/a0aj/index.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Telemicro Op 5
 http://200.115.120.1:8000/play/ca085/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Telemiño (galicia)
-https://laregionlive.flumotion.cloud/laregionlive/smil:channel1.smil/playlist.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Telemundo (clone)
 http://38.56.111.14:8000/play/a00v/index.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Telemundo accion
@@ -4801,10 +4631,6 @@ http://205.235.6.29:8000/play/a106/index.m3u8?hls
 http://wispcinema2.sytes.net:25461/play/JayomOVSAUQ-NK0hQUhQMaxhG5Lf39z-qrHuB9vYQ1c/ts
 #EXTINF:-1 group-title="Entretenimiento",Telemundo internacional Op 36
 http://138.121.15.230:9002/TELEMUNDO/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Telemundo miami Op 1
-http://45.5.117.57:8200/play/a05b/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Telemundo miami Op 2
-http://45.228.234.62:8000/play/a01s/index.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Telemundo Op 1
 http://181.225.190.242:8000/play/a039
 #EXTINF:-1 group-title="Entretenimiento",Telemundo Op 2
@@ -4849,8 +4675,6 @@ http://181.225.96.98:8000/play/a05t/index.m3u8
 http://181.225.96.101:8000/play/a05t/index.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Telemundo Op 22
 http://181.225.96.102:8000/play/a05t/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Telemundo puerto rico
-https://nbculocallive.akamaized.net/hls/live/2037499/puertorico/stream1/master_540.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Telemundo usa Op 1
 http://45.5.117.188:8000/play/a077/index.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Telemundo usa Op 2
@@ -4859,16 +4683,8 @@ http://45.5.117.187:8000/play/a077/index.m3u8
 https://d368vp0qqzvkid.cloudfront.net/11603/88889705/hls/master.m3u8?ads.xumo_channelId=88889705a&ads.xumo_ifaType=&ads.xumo_providerId=3819&ads.xumo_providerName=NBCNPHI
 #EXTINF:-1 group-title="Entretenimiento",Telemundo west
 http://45.5.117.57:8900/play/a058/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Telemundo wscv 51 miami
-http://168.228.44.241:9997/play/a07c
 #EXTINF:-1 group-title="Entretenimiento",Telemundo wtmo-cd
 https://d368vp0qqzvkid.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_nbc-direct/adcee832-5511-4ed1-bcef-58616c0f530f/4.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Telenord 8
-https://fox.hostlagarto.com:8081/telenord8/playlist.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Telenord 10
-https://fox.hostlagarto.com:8081/telenord10/playlist.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Telenord 12
-https://fox.hostlagarto.com:8081/telenord12/playlist.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Telenostalgia Op 1
 http://181.225.190.242:8000/play/a03a
 #EXTINF:-1 group-title="Entretenimiento",Telenostalgia Op 2
@@ -4879,8 +4695,6 @@ http://38.156.13.106:8888/play/a05z/index.m3u8
 https://fox.hostlagarto.com:8081/telenonisa43/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Teleonce
 https://live.11-cdn.com/TeleOnce/3fc63fe00050c646635f16b071cd33e2.sdp/playlist.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Teleonuba huelva (huelva)
-https://5f71743aa95e4.streamlock.net:1936/Teleonuba/_definst_/endirecto/playlist.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Telepacifico Op 1
 http://181.225.190.242:8000/play/a03b
 #EXTINF:-1 group-title="Entretenimiento",Telepacifico Op 2
@@ -4919,8 +4733,6 @@ https://k20.usastreams.com:8081/telered/index.m3u8
 https://mdstrm.com/live-stream-playlist/57b4dc126338448314449d0c.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Teleselva
 https://live-evg7.tv360.bitel.com.pe/bitel/teleselva/playlist.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Teleselva (peru - satipo - junin)
-https://7.innovatestream.pe:19360/tvnoticiassatipo/tvnoticiassatipo.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Telesiglo
 https://cnn.hostlagarto.com/telesiglo/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Telesistema 11
@@ -4935,8 +4747,6 @@ https://live-evg5.tv360.bitel.com.pe/bitel/telesystemSRT/playlist.m3u8
 http://181.119.177.253:8000/play/a0da
 #EXTINF:-1 group-title="Entretenimiento",Teletrak
 http://38.7.197.119:4000/play/a01w/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Teletrak tv (chile)
-https://unlimited6-cl.dps.live/sportinghd/sportinghd.smil/playlist.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Teletur
 https://fox.hostlagarto.com:8081/teleturtv/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Teleunion Op 1
@@ -4985,16 +4795,10 @@ http://181.225.96.98:8000/play/a09l/index.m3u8
 http://181.225.96.101:8000/play/a09l/index.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Televid Op 6
 http://181.225.96.102:8000/play/a09l/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Televida (chile)
-https://tls-cl.cdnz.cl/televida/live/playlist.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Televida (dominican republic)
-https://cnn.hostlagarto.com/televida/playlist.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Televida Op 1
 http://181.119.177.253:8000/play/a00l/index.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Televida religioso
 http://177.53.153.21:8000/play/a113/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Televigo galicia (vigo - pontevedra)
-https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=12687
 #EXTINF:-1 group-title="Entretenimiento",Televisa 1
 http://181.78.8.199:8000/play/a0ak/index.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Televisa con entreteiment
@@ -5005,8 +4809,6 @@ http://181.78.8.199:8000/play/a0at/index.m3u8
 https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=13354&live=1
 #EXTINF:-1 group-title="Entretenimiento",Television aranda Op 1
 https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=12686&live=1
-#EXTINF:-1 group-title="Entretenimiento",Television canaria
-https://rtvclive.flumotion.cloud/rtvc1live/smil:channel1PRG.smil/playlist.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Television caribe
 https://televisioncaribe.com/index.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Television chichicasteca
@@ -5021,24 +4823,12 @@ https://5e85d90130e77.streamlock.net/6028/6028/playlist.m3u8
 https://5e85d90130e77.streamlock.net/6014/6014/playlist.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Television olanchana
 https://viewhn.com/canal30/live/playlist.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Television tarapoto
-http://45.5.57.58:8000/play/a038/index.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Televisora de oriente
 https://cloud.fastchannel.es/manifiest/hls/prog9/tvo.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Temecula tv
-https://reflect-temecula.cablecast.tv/live-2/live/stream-1/live.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Tempe 11
-https://cdn3.wowza.com/5/cFh0V0QwUVc4SDl2/tempe/G0355_003/chunklist.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Tenarenses tv
 https://edge.essastream.com/tenarensestvrd/playlist.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Tendencias prime
 https://v4.tustreaming.cl/tendenciastv/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Tenerife plus tv
-https://k20.usastreams.com:8081/tenerifeplus/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Tevecolombia
-https://cloud6.livescast.com:3900/live/tevecolombialive.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Tevesur
-https://live-evg11.tv360.bitel.com.pe/bitel/tevesurSRT/playlist.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Tevex Op 1
 https://v2.tustreaming.cl/tevex/index.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Tevex Op 2
@@ -5051,33 +4841,33 @@ http://45.191.100.217:9800/play/a0as/index.m3u8
 http://45.239.31.254:8000/play/a01y/index.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Tg7 (andalucia)
 https://flu-01.hucame.es/TG7/index.fmp4.m3u8
-#EXTINF:-1 group-title="Entretenimiento",The addams family
+#EXTINF:-1 group-title="Cine y series",The addams family
 https://jmp2.uk/plu-5d81607ab737153ea3c1c80e.m3u8
 #EXTINF:-1 group-title="Entretenimiento",The amazing race
 https://jmp2.uk/plu-5f21e8a6e2f12b000755afdb.m3u8
-#EXTINF:-1 group-title="Entretenimiento",The andy griffith show
+#EXTINF:-1 group-title="Cine y series",The andy griffith show
 https://jmp2.uk/plu-60f75178e7f8aa0007e9c259.m3u8
 #EXTINF:-1 group-title="Entretenimiento",The archive
 https://linear-1080.frequency.stream/dist/cineverse/1080/hls/master/playlist.m3u8
-#EXTINF:-1 group-title="Entretenimiento",The bob ross channel
+#EXTINF:-1 group-title="Estilo de vida",The bob ross channel
 https://wurlcineverse.global.transmit.live/hls/678863ef58870f59fceabf94/v1/cinedigm_entertainment_corp_thebobrosschannel_1/vizio_us/latest/main/hls/playlist.m3u8
-#EXTINF:-1 group-title="Entretenimiento",The carol burnett show
+#EXTINF:-1 group-title="Cine y series",The carol burnett show
 https://vizioaaaa-carol-burnett-vizio-xam92.amagi.tv/playlist/vizioAAAA-carol-burnett-vizio/playlist.m3u8
 #EXTINF:-1 group-title="Entretenimiento",The challenge
 https://jmp2.uk/plu-5d48685da7e9f476aa8a1888.m3u8
-#EXTINF:-1 group-title="Entretenimiento",The conners
+#EXTINF:-1 group-title="Cine y series",The conners
 https://jmp2.uk/plu-66e2a94d167a8b000813485d.m3u8
 #EXTINF:-1 group-title="Entretenimiento",The cw ktnv-tv
 https://amg01438-amg01438c18-vizio-us-10901.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1 group-title="Entretenimiento",The design network
+#EXTINF:-1 group-title="Estilo de vida",The design network
 https://amg00441-amg00441c1-rakuten-us-6050.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 group-title="Entretenimiento",The hill tv
 https://linear-1178.frequency.stream/mt/vizio/1178/hls/master/playlist.m3u8
-#EXTINF:-1 group-title="Entretenimiento",The jamie oliver channel
+#EXTINF:-1 group-title="Estilo de vida",The jamie oliver channel
 https://d3i68hpvh19xjd.cloudfront.net/JamieOliver_GB.m3u8
 #EXTINF:-1 group-title="Entretenimiento",The judge judy channel
 https://jmp2.uk/plu-6283d51144ad8f0007fa382d.m3u8
-#EXTINF:-1 group-title="Entretenimiento",The love boat
+#EXTINF:-1 group-title="Cine y series",The love boat
 https://jmp2.uk/plu-5f7794a788d29000079d2f07.m3u8
 #EXTINF:-1 group-title="Entretenimiento",The nest
 https://fast-channels.sinclairstoryline.com/THENEST/index.m3u8
@@ -5085,25 +4875,25 @@ https://fast-channels.sinclairstoryline.com/THENEST/index.m3u8
 https://jmp2.uk/plu-5aea40b35126c2157123aa64.m3u8
 #EXTINF:-1 group-title="Entretenimiento",The new detectives Op 2
 https://jmp2.uk/plu-5ea71d48af1d0b0007d837f4.m3u8
-#EXTINF:-1 group-title="Entretenimiento",The pet collective mexico
+#EXTINF:-1 group-title="Estilo de vida",The pet collective mexico
 https://the-pet-collective-international-mx.samsung.wurl.tv/playlist.m3u8
-#EXTINF:-1 group-title="Entretenimiento",The pet collective Op 1
+#EXTINF:-1 group-title="Estilo de vida",The pet collective Op 1
 https://the-pet-collective-international-dk.samsung.wurl.tv/playlist.m3u8
-#EXTINF:-1 group-title="Entretenimiento",The pet collective Op 2
+#EXTINF:-1 group-title="Estilo de vida",The pet collective Op 2
 https://jmp2.uk/plu-5ebacbcae43a6d000787b88e.m3u8
-#EXTINF:-1 group-title="Entretenimiento",The pet collective spain
+#EXTINF:-1 group-title="Estilo de vida",The pet collective spain
 https://the-pet-collective-international-es.samsung.wurl.tv/playlist.m3u8
 #EXTINF:-1 group-title="Entretenimiento",The price is right
 https://jmp2.uk/plu-643f035d5a0cd50008361534.m3u8
 #EXTINF:-1 group-title="Entretenimiento",The price is right: the barker era
 https://jmp2.uk/plu-64c220e15dc1660008a79c96.m3u8
-#EXTINF:-1 group-title="Entretenimiento",The rifleman
+#EXTINF:-1 group-title="Cine y series",The rifleman
 https://jmp2.uk/plu-5e825550e758c700077b0aef.m3u8
-#EXTINF:-1 group-title="Entretenimiento",The spa
+#EXTINF:-1 group-title="Estilo de vida",The spa
 https://lotus.stingray.com/manifest/ose-122ads-montreal/samsungtvplus/master.m3u8
 #EXTINF:-1 group-title="Entretenimiento",The walk tv
 https://wggstv16.ddns.net:9953/hls/walk1.m3u8
-#EXTINF:-1 group-title="Entretenimiento",The wild wild west
+#EXTINF:-1 group-title="Cine y series",The wild wild west
 https://jmp2.uk/plu-664e640a0120f40008be4582.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Thegrio tv
 https://a-cdn.klowdtv.com/live2/thegrio_720p/playlist.m3u8
@@ -5111,9 +4901,9 @@ https://a-cdn.klowdtv.com/live2/thegrio_720p/playlist.m3u8
 https://blacknewschannel-xumo-us.amagi.tv/playlist.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Thema television
 https://unlimited1-us.dps.live/thema/thema.smil/playlist.m3u8
-#EXTINF:-1 group-title="Entretenimiento",This old house
+#EXTINF:-1 group-title="Estilo de vida",This old house
 https://thisoldhouse-2-us.roku.wurl.tv/playlist.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Three's company
+#EXTINF:-1 group-title="Cine y series",Three's company
 https://jmp2.uk/plu-5ef3977e5d773400077de284.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Ticavision
 https://5eac7b031d945.streamlock.net/TICAVISION/TICAVISION/playlist.m3u8
@@ -5123,7 +4913,7 @@ https://ss2.tvrdomi.com:1936/tigueritostv/tigueritostv/playlist.m3u8
 https://timelesstv1.b-cdn.net/hls/TimelessTV.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Tin tv
 https://tulixcdn.akamaized.net/tintv6/tintv/tintv/playlist.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Tiny house nation
+#EXTINF:-1 group-title="Estilo de vida",Tiny house nation
 https://42bea5f2.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fVGlueUhvdXNlTmF0aW9uX0hMUw/playlist.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Tito tv
 https://cloud.tvomix.com/TITOTV/index.m3u8
@@ -5137,11 +4927,11 @@ http://38.65.175.84:8000/play/a0em/index.m3u8
 http://200.59.191.177:8000/play/a0ll/index.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Tma
 http://hls.tmacaraibes.com/live/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Tn8
+#EXTINF:-1 group-title="Noticias",Tn8
 https://streamingcws30.com/tn8/videotn8/playlist.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Tn23 Op 1
+#EXTINF:-1 group-title="Noticias",Tn23 Op 1
 http://200.115.120.1:8000/play/ca104/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Tn23 Op 2
+#EXTINF:-1 group-title="Noticias",Tn23 Op 2
 http://45.5.117.57:8200/play/a05f/index.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Tne
 https://v2.tustreaming.cl/tnetv/index.m3u8
@@ -5275,19 +5065,19 @@ http://181.225.96.98:8000/play/a06x/index.m3u8
 http://181.225.96.101:8000/play/a06x/index.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Tnt Op 64
 http://181.225.96.102:8000/play/a06x/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Todo pasion
+#EXTINF:-1 group-title="Telenovelas",Todo pasion
 https://d3ng12uij4vzn7.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-zxw9tagebrg7m/TodoPasion_ES.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Tokusato Op 1
 https://jmp2.uk/plu-5ff608e60e2996000768c366.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Tokusato Op 2
 https://jmp2.uk/plu-5ff609de50ab210008025c1b.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Tom and jerry
+#EXTINF:-1 group-title="Infantil",Tom and jerry
 https://183.giatvcdn.com/giatvplayout7/giatv-208314/playlist.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Toongoggles
+#EXTINF:-1 group-title="Infantil",Toongoggles
 https://amg01329-otterainc-toongoggles-samsungau-ad-4c.amagi.tv/playlist/amg01329-otterainc-toongoggles-samsungau/playlist.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Top barca Op 1
+#EXTINF:-1 group-title="Deportes",Top barca Op 1
 https://amg17560-fcb-amg17560c2-rakuten-es-4889.playouts.now.amagi.tv/playlist/amg17560-fcbarcelona-topbarcaspanish-rakutenes/playlist.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Top barca Op 2
+#EXTINF:-1 group-title="Deportes",Top barca Op 2
 https://amg17560-fcb-amg17560c1-rakuten-uk-4891.playouts.now.amagi.tv/playlist/amg17560-fcbarcelona-topbarcaenglish-rakutenuk/playlist.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Top tv
 https://tvdatta.com:3084/live/toptvaguaytialive.m3u8
@@ -5295,20 +5085,16 @@ https://tvdatta.com:3084/live/toptvaguaytialive.m3u8
 https://sistemastr.tropicalmoonmedia.com/live/56BE17DB16EB76C9F2DDB8346F4DFA4E/30.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Torremolinos tv
 https://cdnlivevlc.codev8.net/canaltorremolinoslive/smil:channel1.smil/playlist.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Tosh.0
+#EXTINF:-1 group-title="Cine y series",Tosh.0
 https://jmp2.uk/plu-5dae084727c8af0009fe40a4.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Totally turtles
 https://jmp2.uk/plu-5d0c16d686454ead733d08f8.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Tough jobs
 https://jmp2.uk/plu-65c69bf23ef47d0008583967.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Tour spot tv
+#EXTINF:-1 group-title="Estilo de vida",Tour spot tv
 https://fox.hostlagarto.com:8081/toursporttv/playlist.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Trc tv
 https://5fe2654d6127d.streamlock.net/trc/videotrc/playlist.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Trece (colombia)
-http://190.60.46.228:8888/play/a030/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Trece (paraguay)
-http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/82.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Trece (spain)
 https://play.cdn.enetres.net/091DB7AFBD77442B9BA2F141DCC182F5021/live.smil/playlist.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Trece Op 1
@@ -5393,23 +5179,21 @@ http://181.225.96.102:8000/play/a082/index.m3u8
 https://sistemastr.tropicalmoonmedia.com/live/D8E123ACA054EF85B153C354A481A406/4.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Tropical tv
 http://45.5.57.58:8000/play/a031/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Trt (venezuela)
-https://vcp12.myplaytv.com/trt/trt/playlist.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Tsn 1
+#EXTINF:-1 group-title="Deportes",Tsn 1
 https://tvsen5.aynaott.com/tsn1/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Tsn 2
+#EXTINF:-1 group-title="Deportes",Tsn 2
 https://tvsen5.aynaott.com/tsn2/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Tsn 3
+#EXTINF:-1 group-title="Deportes",Tsn 3
 https://tvsen5.aynaott.com/tsn3/index.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Tu tv
 https://astl-mainstr.qvixsolutions.com/asltvtu_ext/index.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Tu universo tv
 https://5bf8041cb3fed.streamlock.net/TUUNIVERSOTV/TUUNIVERSOTV/playlist.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Turf movil
+#EXTINF:-1 group-title="Deportes",Turf movil
 https://tvturf4.janus.cl/playlist/stream.m3u8?d=w&id=
-#EXTINF:-1 group-title="Entretenimiento",Turf movil (chile)
+#EXTINF:-1 group-title="Deportes",Turf movil (chile)
 https://tvturf4.janus.cl/playlist/stream.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Turistik tv
+#EXTINF:-1 group-title="Estilo de vida",Turistik tv
 https://cdn1.cef-technology.com/stream_web/turistik/playlist.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Turno
 https://redirector.dps.live/hls/turno/playlist.m3u8
@@ -5421,8 +5205,6 @@ http://200.59.191.177:8000/play/a0lb/index.m3u8
 https://live.amelbatv.co:81/teleopita/index.fmp4.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Tv5 linares
 https://v1.tustreaming.cl/tv5linares/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Tv 10 san juan
-https://59d39900ebfb8.streamlock.net/tv10sanjuan/tv10sanjuan/playlist.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Tv agro Op 1
 http://181.225.190.242:8000/play/a03l
 #EXTINF:-1 group-title="Entretenimiento",Tv agro Op 2
@@ -5445,18 +5227,10 @@ http://181.225.96.98:8000/play/a02m/index.m3u8
 http://181.225.96.101:8000/play/a02m/index.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Tv agro Op 11
 http://181.225.96.102:8000/play/a02m/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Tv almassora (c. valenciana)
-https://play.turesportmedia.com/hls/abr_tvalmassora/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Tv bella asuncion
-https://s2.tvdatta.com:3687/hybrid/play.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Tv bozsike hamburg
-https://rtmp.radiobozsike.com/hls/stream1.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Tv brics spanish
 https://espbrics.mediacdn.ru/cdn/brics/spanish/playlist.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Tv buap
 https://tvenvivo.buap.mx/livestream/stream/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Tv camara (paraguay)
-http://45.170.130.224:8000/play/a03x/index.m3u8?hls
 #EXTINF:-1 group-title="Entretenimiento",Tv camara Op 1
 http://181.232.188.21:8282/play/a03j/index.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Tv camara Op 2
@@ -5465,20 +5239,10 @@ http://38.224.231.176:8000/play/a07z/index.m3u8
 http://45.170.130.224:8000/play/a03x/index.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Tv canal 72
 https://stmv1.voxtvhd.com.br/canal72tv2/canal72tv2/playlist.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Tv canaria (rtvc) Op 1
-https://d1oyt3v08gcy18.cloudfront.net/index-events.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Tv canaria (rtvc) Op 2
-https://d2q93scm3qt8zp.cloudfront.net/index-events.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Tv canindeyu
-https://video.hostingcaaguazu.com:19360/tvcanindeyu/tvcanindeyu.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Tv carigso
 https://183.giatvcdn.com/ssh101/ssh101/carigsotv2026/playlist.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Tv centro 27.2
 https://cloud2.streaminglivehd.com:1936/8004/8004/playlist.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Tv chile Op 1
-http://45.182.22.53:8000/play/a07c/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Tv chile Op 2
-http://45.239.31.254:8000/play/a021
 #EXTINF:-1 group-title="Entretenimiento",Tv color canal 36
 https://video.compuwebecuador.com:3067/live/tvcolorlive.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Tv copan
@@ -5491,16 +5255,12 @@ https://radiocret.net:8082/hls/tvcret.m3u8
 https://streaming.grupomediosdelnorte.com:19360/tvexitos/tvexitos.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Tv fanb
 http://200.59.191.177:8000/play/a0le/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Tv florencia
-https://cdn.streamhispanatv.net:3819/live/tvflorecialive.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Tv getsemani
 https://serversv.com:8080/hls/tvgetsemani.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Tv higuey digital
 https://host.streamingnation.live/p/3467/live/tvhigueylive.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Tv hispanic
 https://livetv.305streamhd.com:3504/live/tvhispaniclive.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Tv huacho
-https://live-evg10.tv360.bitel.com.pe/bitel/36tvSRT/playlist.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Tv largato
 http://187.245.231.227:8000/play/a0v3/index.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Tv legislativa
@@ -5535,8 +5295,6 @@ https://5ca9af4645e15.streamlock.net/mayas/videomayas/playlist.m3u8
 https://s5.mexside.net:1936/tvmigrante/tvmigrante/playlist.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Tv montana canal 10
 https://183.giatvcdn.com/ssh101/ssh101/tvmontana10tv/playlist.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Tv norte chiclayo
-https://live-evg5.tv360.bitel.com.pe/bitel/tvnorte/playlist.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Tv oasis monay
 https://live.teve.pro/live/tvoasis/index.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Tv oriente Op 1
@@ -5547,64 +5305,12 @@ http://45.182.22.53:8000/play/a0bk/index.m3u8
 http://187.245.231.227:8000/play/a0tr/index.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Tv panou
 http://tvpanoucom.srfms.com:1935/tvpanoucom/livestream/playlist.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Tv peru lima
-http://38.224.48.4:8000/play/a0ei/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Tv peru Op 1
-http://45.5.57.58:8000/play/a055/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Tv peru Op 2
-http://190.119.168.226:4000/play/a0fw/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Tv peru Op 3
-http://181.224.255.210:8001/play/a0ss/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Tv peru Op 4
-http://45.186.254.75:8000/play/a0eu/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Tv peru Op 5
-http://38.199.5.160:8000/play/a0cb/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Tv peru Op 6
-http://38.52.200.209:8000/play/a02c/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Tv peru Op 7
-http://192.141.98.91:8000/play/a1sq/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Tv peru Op 8
-http://181.66.253.160:8000/play/a0i4/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Tv peru Op 9
-http://192.141.98.91:8000/play/a1yp/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Tv peru Op 10
-http://190.119.143.218:8000/play/a0jr/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Tv peru Op 11
-http://190.119.112.28:8000/play/a08u/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Tv peru Op 12
-http://45.186.254.75:8000/play/a0c4/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Tv peru Op 13
-http://201.240.104.137:8000/play/a07b/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Tv peru Op 14
-http://38.56.111.14:8000/play/a030/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Tv peru Op 15
-http://38.224.231.176:8000/play/a081/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Tv peru Op 16
-http://45.188.229.33:8000/play/a0v7/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Tv peru Op 17
-http://181.224.200.5:2277/play/a0dx/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Tv peru Op 18
-http://38.56.111.14:8000/play/a044/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Tv peru resp
-http://177.53.153.21:8000/play/a18r/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Tv peruanisima
-https://k20.usastreams.com:8081/tvperuanisima/index.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Tv plata
 https://ss2.tvrdomi.com:1936/tvplata/tvplata/playlist.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Tv publica fueguina
 https://nd106.republicaservers.com/hls/c8094/index.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Tv quisqueya
 https://cloud5.livescast.com:19360/canaltvquisqueya/canaltvquisqueya.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Tv sabadell-valles
-https://ingest1-video.streaming-pro.com/canaltaronja/sabadell/playlist.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Tv senado (chile)
-https://janus-tv-ply.senado.cl/playlist/playlist.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Tv show oruro
-http://tv.istbolivia.com:1935/tvshow/tvshow/playlist.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Tv sur canal 9
-http://tv.ticosmedia.com:1935/TVSUR/TVSUR/playlist.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Tv sur canal 14
-https://k20.usastreams.com:8081/tvsur/index.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Tv tiempo Op 1
 http://190.181.61.93:8000/play/a00o/index.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Tv tiempo Op 2
@@ -5621,8 +5327,6 @@ http://38.7.197.119:4000/play/a01h/index.m3u8
 http://181.78.88.113:9800/play/a07e/index.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Tv+ 2 Op 2
 http://45.191.100.217:9800/play/a07e/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Tv+ chincha
-https://live-evg11.tv360.bitel.com.pe/bitel/tvchincha/playlist.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Tv+ Op 1
 https://jireh-8-hls-video-us-isp.dps.live/hls-video/ey6283je82983je9823je8jowowiekldk9838274/tvmas/tvmas.smil/playlist.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Tv+ Op 2
@@ -5641,14 +5345,6 @@ http://181.78.8.199:8000/play/a0e5/index.m3u8
 http://38.65.175.84:8000/play/a0bf/index.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Tvcd
 http://38.65.175.84:8000/play/a0kl/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Tvchile Op 1
-http://45.5.118.152:8000/play/a07c/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Tvchile Op 2
-http://181.66.249.246:8000/play/a00m/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Tvchile Op 3
-http://45.239.31.254:8000/play/a021/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Tvchile Op 4
-http://45.5.117.57:8200/play/a0gh/index.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Tve internacional america
 https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/tvei_ame_main_1080.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Tve internacional europe
@@ -5685,16 +5381,6 @@ https://srt.tvdatta.com/tvenlinea/index.m3u8
 http://200.59.191.177:8000/play/a0l7/index.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Tves Op 2
 http://45.226.205.96:48000/play/a0dn/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Tvg eventos 1 (galicia)
-https://crtvg-events1.flumotion.cloud/playlist.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Tvg eventos 2 (galicia)
-https://crtvg-events2.flumotion.cloud/playlist.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Tvg eventos 3 (galicia)
-https://crtvg-events3.flumotion.cloud/playlist.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Tvg universo castelao (galicia)
-https://crtvg-universo-castelao-schlive.flumotion.cloud/playlist.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Tvg xabarin (galicia)
-https://crtvg-infantil-schlive.flumotion.cloud/crtvglive/smil:channel5PRG.smil/playlist.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Tvgracia
 https://vs20.live.opencaster.com/diego_57244803/index.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Tvm25 Op 1
@@ -5705,18 +5391,14 @@ http://181.119.177.253:8000/play/a06s/index.m3u8
 http://45.182.22.53:8000/play/a0bp/index.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Tvm25 Op 4
 http://187.245.231.227:8000/play/a0tx/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Tvm cordoba
-https://d16pwlnz9msuji.cloudfront.net/wct-dad9c712-1c61-4a61-aeee-8be9f5c9e6e9/continuous/8fbfd2f5-30c2-4d48-a24e-73f5d35ba491/index.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Tvm para ti
 https://streamtv.intervenhosting.net:3529/live/tvmparatilive.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Tvmas (xhgv-tdt)
 https://5ca9af4645e15.streamlock.net/rtv/videortv/playlist.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Tvn24
+#EXTINF:-1 group-title="Noticias",Tvn24
 https://edge.essastream.com/vozzmedia/index.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Tvn 3
 https://mdstrm.com/live-stream-playlist/5653641561b4eba30a7e4929.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Tvn (dominican republic)
-https://5790d294af2dc.streamlock.net/tvn/tvn/playlist.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Tvn (local)
 http://181.78.121.15:8000/play/a00k/index.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Tvn canal 14
@@ -5781,24 +5463,16 @@ http://45.187.0.19:9090/tvusa/index.m3u8
 https://5ca3e84a76d30.streamlock.net/gpacifico1/smil:gpculiacan.smil/playlist.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Tvp mazatlan
 https://5ca3e84a76d30.streamlock.net/gpacifico4/smil:mazatlan.smil/playlist.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Tvperu 7.3
-http://38.52.200.209:8000/play/a02d/index.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Tvr
 http://38.7.197.119:4000/play/a01r/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Tvr (chile)
-https://unlimited1-us.dps.live/tvr/tvr.smil/playlist.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Tvr movil
 http://38.7.197.119:4000/play/a01v/index.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Tvs
 https://imagenuniversaltv.net:3741/live/tvslive.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Tvs (venezuela)
-https://vcp10.myplaytv.com/tvs/tvs/playlist.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Tvsa public channel
 https://edge-f.swagit.com/live/sanantoniotx/live-2-a/playlist.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Tvu
 https://unlimited1-cl-isp.dps.live/tvu/tvu.smil/playlist.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Tvu pando
-http://190.181.61.93:8000/play/a006/index.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Tvu sucre
 http://190.181.61.93:8000/play/a008/index.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Tvuno
@@ -5811,9 +5485,7 @@ https://5fe2654d6127d.streamlock.net:443/uaa2/videouaa2/playlist.m3u8
 https://5fe2654d6127d.streamlock.net/uaa2/videouaa2/playlist.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Uatv
 https://unlimited1-us.dps.live/uatv/uatv.smil/playlist.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Ucayalina de television
-https://live-evg11.tv360.bitel.com.pe/bitel/utv/playlist.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Ucl
+#EXTINF:-1 group-title="Deportes",Ucl
 http://38.199.5.160:8000/play/a0ep/index.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Uctv
 https://59e8e1c60a2b2.streamlock.net/509/509.stream/playlist.m3u8
@@ -5839,7 +5511,7 @@ https://live.enhdtv.com:8081/8026/index.m3u8
 https://edge.enhdtv.com/8190/index.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Umtv
 https://60417ddeaf0d9.streamlock.net/montemorelos/videomontemorelos/playlist.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Un24
+#EXTINF:-1 group-title="Noticias",Un24
 http://200.59.191.177:8000/play/a00g/index.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Un web tv
 https://cdnapi.kaltura.com/p/2503451/sp/250345100/playManifest/entryId/1_gb6tjmle/protocol/https/format/applehttp/a.m3u8
@@ -5887,8 +5559,6 @@ https://tigocloud.desdeparaguay.net/800tv/800tv/playlist.m3u8
 https://5ff3d9babae13.streamlock.net/ubyecbxnfd/ubyecbxnfd/playlist.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Unitel
 http://200.59.191.177:8000/play/a0md/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Unitel (peru)
-https://play.agenciastreaming.com:8081/uniteltv/index.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Uniteve
 https://vivo.solumedia.com:19360/uniteve/uniteve.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Unitv
@@ -5897,91 +5567,91 @@ https://vcp6.myplaytv.com/unitv/unitv/playlist.m3u8
 https://master.tucableip.com/univalletv/playlist.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Univers tv
 https://cloud2.streaminglivehd.com:1936/universfaller/universfaller/playlist.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Universal channel Op 1
+#EXTINF:-1 group-title="Cine y series",Universal channel Op 1
 http://181.225.190.242:8000/play/a03m
-#EXTINF:-1 group-title="Entretenimiento",Universal channel Op 2
+#EXTINF:-1 group-title="Cine y series",Universal channel Op 2
 http://190.61.42.218:9000/play/a00g/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Universal channel Op 3
+#EXTINF:-1 group-title="Cine y series",Universal channel Op 3
 http://201.240.104.137:8000/play/a09t/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Universal channel Op 4
+#EXTINF:-1 group-title="Cine y series",Universal channel Op 4
 http://177.53.152.117:8000/play/a048/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Universal channel Op 5
+#EXTINF:-1 group-title="Cine y series",Universal channel Op 5
 http://200.59.191.177:8000/play/a0pg/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Universal channel Op 6
+#EXTINF:-1 group-title="Cine y series",Universal channel Op 6
 http://38.52.200.209:8000/play/a09c/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Universal channel Op 7
+#EXTINF:-1 group-title="Cine y series",Universal channel Op 7
 http://190.119.168.226:4000/play/a06c/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Universal channel Op 8
+#EXTINF:-1 group-title="Cine y series",Universal channel Op 8
 http://190.119.112.28:8000/play/a05m/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Universal channel Op 9
+#EXTINF:-1 group-title="Cine y series",Universal channel Op 9
 http://190.119.143.218:8000/play/a0hp/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Universal channel Op 10
+#EXTINF:-1 group-title="Cine y series",Universal channel Op 10
 http://177.53.153.21:8000/play/a17a/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Universal channel Op 11
+#EXTINF:-1 group-title="Cine y series",Universal channel Op 11
 http://181.66.253.160:8000/play/a0lx/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Universal channel Op 12
+#EXTINF:-1 group-title="Cine y series",Universal channel Op 12
 http://181.205.130.194:4000/play/a0fr
-#EXTINF:-1 group-title="Entretenimiento",Universal channel Op 13
+#EXTINF:-1 group-title="Cine y series",Universal channel Op 13
 http://38.224.231.176:8000/play/a028/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Universal channel Op 14
+#EXTINF:-1 group-title="Cine y series",Universal channel Op 14
 http://170.247.204.9:8000/play/a0a5/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Universal channel Op 15
+#EXTINF:-1 group-title="Cine y series",Universal channel Op 15
 http://170.247.204.9:8000/play/a0ca/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Universal channel Op 16
+#EXTINF:-1 group-title="Cine y series",Universal channel Op 16
 http://170.247.204.9:8000/play/a0ge/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Universal channel Op 17
+#EXTINF:-1 group-title="Cine y series",Universal channel Op 17
 http://201.240.104.137:8000/play/a047/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Universal channel Op 18
+#EXTINF:-1 group-title="Cine y series",Universal channel Op 18
 http://38.224.48.4:8000/play/a0if/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Universal channel Op 19
+#EXTINF:-1 group-title="Cine y series",Universal channel Op 19
 http://186.33.57.100:8000/play/a1zq/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Universal channel Op 20
+#EXTINF:-1 group-title="Cine y series",Universal channel Op 20
 http://152.231.29.139:8000/play/a0h9/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Universal channel Op 21
+#EXTINF:-1 group-title="Cine y series",Universal channel Op 21
 http://181.66.249.246:8000/play/a0ex/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Universal channel Op 22
+#EXTINF:-1 group-title="Cine y series",Universal channel Op 22
 http://45.186.254.75:8000/play/a04e/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Universal channel Op 23
+#EXTINF:-1 group-title="Cine y series",Universal channel Op 23
 http://190.60.60.114:8000/play/a047/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Universal channel Op 24
+#EXTINF:-1 group-title="Cine y series",Universal channel Op 24
 http://192.141.98.91:8000/play/a1oj/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Universal channel Op 25
+#EXTINF:-1 group-title="Cine y series",Universal channel Op 25
 http://190.60.60.114:8000/play/a03y/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Universal channel Op 26
+#EXTINF:-1 group-title="Cine y series",Universal channel Op 26
 http://181.78.21.38:8000/play/a088/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Universal channel Op 27
+#EXTINF:-1 group-title="Cine y series",Universal channel Op 27
 http://170.247.204.9:8000/play/a0bx/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Universal channel Op 28
+#EXTINF:-1 group-title="Cine y series",Universal channel Op 28
 http://45.191.100.217:9800/play/a0ew/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Universal channel Op 29
+#EXTINF:-1 group-title="Cine y series",Universal channel Op 29
 http://181.78.88.113:9800/play/a0ew/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Universal channel Op 30
+#EXTINF:-1 group-title="Cine y series",Universal channel Op 30
 http://38.56.111.14:8000/play/a01z/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Universal channel Op 31
+#EXTINF:-1 group-title="Cine y series",Universal channel Op 31
 http://200.115.120.1:8000/play/ca142/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Universal channel Op 32
+#EXTINF:-1 group-title="Cine y series",Universal channel Op 32
 http://45.188.229.33:8000/play/a12m/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Universal channel Op 33
+#EXTINF:-1 group-title="Cine y series",Universal channel Op 33
 http://190.108.83.69:8000/play/a031/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Universal channel Op 34
+#EXTINF:-1 group-title="Cine y series",Universal channel Op 34
 http://181.224.255.210:8001/play/a0lp/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Universal channel Op 35
+#EXTINF:-1 group-title="Cine y series",Universal channel Op 35
 http://38.210.105.10:8000/play/a079/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Universal channel Op 36
+#EXTINF:-1 group-title="Cine y series",Universal channel Op 36
 http://38.199.5.160:8000/play/a0aw/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Universal channel Op 37
+#EXTINF:-1 group-title="Cine y series",Universal channel Op 37
 http://38.156.13.106:8888/play/a04e/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Universal channel Op 38
+#EXTINF:-1 group-title="Cine y series",Universal channel Op 38
 http://181.225.96.99:8000/play/a066/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Universal channel Op 39
+#EXTINF:-1 group-title="Cine y series",Universal channel Op 39
 http://181.225.96.100:8000/play/a066/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Universal channel Op 40
+#EXTINF:-1 group-title="Cine y series",Universal channel Op 40
 http://181.225.96.98:8000/play/a066/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Universal channel Op 41
+#EXTINF:-1 group-title="Cine y series",Universal channel Op 41
 http://181.225.96.101:8000/play/a066/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Universal channel Op 42
+#EXTINF:-1 group-title="Cine y series",Universal channel Op 42
 http://181.225.96.102:8000/play/a066/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Universal Crime
+#EXTINF:-1 group-title="Cine y series",Universal Crime
 http://45.186.254.75:8000/play/a08p/index.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Universalime Op 1
 http://38.225.117.1:9005/play/a00g/index.m3u8
@@ -6031,15 +5701,15 @@ http://190.60.48.150:8000/play/univision/index.m3u8
 http://168.228.44.241:9997/play/a09d/index.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Unsion tv
 http://provedores.unsion.tv:8081/srt/1/playlist.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Unsolved mysteries
+#EXTINF:-1 group-title="Documentales y cultura",Unsolved mysteries
 https://d31z96rdrmwfsp.cloudfront.net/master.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Untold stories of the er
+#EXTINF:-1 group-title="Documentales y cultura",Untold stories of the er
 https://jmp2.uk/plu-678533155e0e6a000828cd48.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Upea tv (el alto)
 https://tvstream.upea.bo/hls/oSs0jSWumTFIIVY97559.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Uranio tv
 https://live-evg8.tv360.bitel.com.pe/bitel/uranioyurimaguasSRT/playlist.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Urban mix
+#EXTINF:-1 group-title="Musica",Urban mix
 https://cloud.tvomix.com/URBANMIX/index.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Urplay
 http://45.5.117.57:8200/play/a0fy/index.m3u8
@@ -6085,14 +5755,12 @@ http://38.210.105.10:8000/play/a0b7/index.m3u8
 http://45.170.130.224:8000/play/a019/index.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Usa Op 15
 http://wispcinema2.sytes.net:25461/play/JayomOVSAUQ-NK0hQUhQMZCC0tkZ-eJdnGb0gyuzc4k/ts
-#EXTINF:-1 group-title="Entretenimiento",Usa today
+#EXTINF:-1 group-title="Noticias",Usa today
 https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg00731-gannettcoinc-usatodaynews-plex/playlist.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Usmptv
 http://187.102.210.46/USMP/index.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Utalca tv
 https://unlimited1-us.dps.live/campustv/campustv.smil/campustv/livestream1/chunks.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Utv (chile)
-https://v2.tustreaming.cl/utv/index.m3u8
 #EXTINF:-1 group-title="Entretenimiento",V---s Op 1
 http://45.130.161.15:8000/play/a01o/index.m3u8
 #EXTINF:-1 group-title="Entretenimiento",V---s Op 2
@@ -6135,8 +5803,6 @@ https://jmp2.uk/plu-5f28009b150b2500077766b8.m3u8
 https://capomo01-enitv.eninetworks.com/locales_vbmedia_publico/index.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Ve plus
 http://186.148.196.100:8000/play/a01d
-#EXTINF:-1 group-title="Entretenimiento",Ve plus (venezuela)
-https://veplus-ioriver-cdn.encoders.immergo.tv/master.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Vea canal Op 1
 http://200.115.120.1:8000/play/ca087/index.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Vea canal Op 2
@@ -6197,15 +5863,15 @@ http://45.170.130.224:8000/play/a025/index.m3u8
 https://5ca9af4645e15.streamlock.net/vibetv/videovibetv/playlist.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Vice tv
 http://23.237.104.106:8080/USA_VICETV/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Video mix tv
+#EXTINF:-1 group-title="Musica",Video mix tv
 https://2-fss-2.streamhoster.com/pl_118/206436-3189488-1/playlist.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Video rola Op 1
+#EXTINF:-1 group-title="Musica",Video rola Op 1
 http://187.245.231.227:8000/play/a0uy/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Video rola Op 2
+#EXTINF:-1 group-title="Musica",Video rola Op 2
 http://38.65.175.84:8000/play/a0b5/index.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Video tour channel
 https://59ef525c24caa.streamlock.net/videotour/videotour/playlist.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Videorola
+#EXTINF:-1 group-title="Musica",Videorola
 http://200.115.120.1:8000/play/ca050/index.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Villa altagracia tv
 https://cdn.streamrd.cloud/watch/villa-altagracia-tv.m3u8
@@ -6221,14 +5887,10 @@ https://cdn-cloudfront.us-east-1.prod.ingest.aws-infra.dacast.com/live/c1804a4c-
 https://soportedvb.click:3891/live/visionndvlive.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Vision plus tv
 https://5ff3d9babae13.streamlock.net/jwagpqxehu/jwagpqxehu/playlist.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Vision sur
-https://live-evg8.tv360.bitel.com.pe/bitel/visionsur/playlist.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Vision tv Op 1
 https://cdn.streamhispanatv.net:3076/live/visiontvlive.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Vision tv Op 2
 https://cloudvideo.servers10.com:8081/8016/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Viva tv yurimaguas
-https://live.obslivestream.com/vivatv/index.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Vive Op 1
 https://vivo.solumedia.com:19360/vivetv/vivetv.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Vive Op 2
@@ -6249,8 +5911,6 @@ https://ingest2-video.streaming-pro.com/votv/streaming_web/playlist.m3u8
 http://200.59.191.177:8000/play/a0lm/index.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Vplus
 http://181.225.190.242:8000/play/a03q
-#EXTINF:-1 group-title="Entretenimiento",Vr canal 21 nasca
-https://live-evg10.tv360.bitel.com.pe/bitel/nasca/playlist.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Vsin
 https://vsin-sgrewind.streamguys1.com/scte/live-2k/playlist.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Vtv
@@ -6261,8 +5921,6 @@ https://cnn.livestreaminggroup.info:3507/live/vtv32live.m3u8
 http://177.53.153.21:8000/play/a135/index.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Vtv canal 35 Op 2
 http://45.182.22.53:8000/play/a09o/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Vtv plus uruguay
-http://186.33.57.100:8000/play/a1st/index.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Vtv valle de aconcagua
 https://unlimited1-us.dps.live/vtv/vtv.smil/playlist.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Wapa
@@ -6271,121 +5929,121 @@ http://doubleclicktv.live/live/Jessica123/Jessica123/688577.m3u8
 https://wapa.hostless.app/WAPA-TV-4-1.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Wapp
 https://stream.wapptv.cl/video/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Warner channel Op 1
+#EXTINF:-1 group-title="Cine y series",Warner channel Op 1
 http://200.59.191.177:8000/play/a0oa/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Warner channel Op 2
+#EXTINF:-1 group-title="Cine y series",Warner channel Op 2
 http://170.247.204.9:8000/play/a01w/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Warner channel Op 3
+#EXTINF:-1 group-title="Cine y series",Warner channel Op 3
 http://45.191.100.217:9800/play/a0eu/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Warner channel Op 4
+#EXTINF:-1 group-title="Cine y series",Warner channel Op 4
 http://181.78.88.113:9800/play/a0eu/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Warner channel Op 5
+#EXTINF:-1 group-title="Cine y series",Warner channel Op 5
 http://181.232.188.21:8282/play/a04e/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Warner channel Op 6
+#EXTINF:-1 group-title="Cine y series",Warner channel Op 6
 http://45.188.229.33:8000/play/a1b3/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Warner channel Op 7
+#EXTINF:-1 group-title="Cine y series",Warner channel Op 7
 http://190.108.83.69:8000/play/a04b/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Warner channel Op 8
+#EXTINF:-1 group-title="Cine y series",Warner channel Op 8
 http://190.108.80.138:8000/play/a082/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Warner channel Op 9
+#EXTINF:-1 group-title="Cine y series",Warner channel Op 9
 http://45.188.229.33:8000/play/a1kw/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Warner channel Op 10
+#EXTINF:-1 group-title="Cine y series",Warner channel Op 10
 http://38.156.13.106:8888/play/a07a/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Warner channel Op 11
+#EXTINF:-1 group-title="Cine y series",Warner channel Op 11
 http://45.188.229.33:8000/play/a1ai/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Warner channel Op 12
+#EXTINF:-1 group-title="Cine y series",Warner channel Op 12
 http://38.224.231.176:8000/play/a013/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Warner channel Op 13
+#EXTINF:-1 group-title="Cine y series",Warner channel Op 13
 http://38.199.5.160:8000/play/a0co/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Warner channel Op 14
+#EXTINF:-1 group-title="Cine y series",Warner channel Op 14
 http://181.78.197.59:8000/play/a07s/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Warner channel Op 15
+#EXTINF:-1 group-title="Cine y series",Warner channel Op 15
 http://205.235.6.29:8000/play/a0ys/index.m3u8?hls
-#EXTINF:-1 group-title="Entretenimiento",Warner channel Op 16
+#EXTINF:-1 group-title="Cine y series",Warner channel Op 16
 http://45.5.116.228:8000/play/a07j/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Warner channel Op 17
+#EXTINF:-1 group-title="Cine y series",Warner channel Op 17
 http://wispcinema2.sytes.net:25461/play/JayomOVSAUQ-NK0hQUhQMfhFnSs0hBxNuE7jjX3T078/ts
-#EXTINF:-1 group-title="Entretenimiento",Warner Op 1
+#EXTINF:-1 group-title="Cine y series",Warner Op 1
 http://186.33.57.100:8000/play/a1ym/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Warner Op 2
+#EXTINF:-1 group-title="Cine y series",Warner Op 2
 http://181.66.253.160:8000/play/a0mj/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Warner Op 3
+#EXTINF:-1 group-title="Cine y series",Warner Op 3
 http://181.119.177.253:8000/play/a0eg/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Warner Op 4
+#EXTINF:-1 group-title="Cine y series",Warner Op 4
 http://181.78.8.199:8000/play/a0ia/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Warner Op 5
+#EXTINF:-1 group-title="Cine y series",Warner Op 5
 http://45.4.3.177:9999/play/a0bb
-#EXTINF:-1 group-title="Entretenimiento",Warner Op 6
+#EXTINF:-1 group-title="Cine y series",Warner Op 6
 http://190.119.168.226:4000/play/a07u/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Warner Op 7
+#EXTINF:-1 group-title="Cine y series",Warner Op 7
 http://181.78.8.199:8000/play/a0cb/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Warner Op 8
+#EXTINF:-1 group-title="Cine y series",Warner Op 8
 http://181.66.249.246:8000/play/a0cy/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Warner Op 9
+#EXTINF:-1 group-title="Cine y series",Warner Op 9
 http://158.172.217.18:8000/play/a00q/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Warner Op 10
+#EXTINF:-1 group-title="Cine y series",Warner Op 10
 http://152.231.29.139:8000/play/a0ep/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Warner Op 11
+#EXTINF:-1 group-title="Cine y series",Warner Op 11
 http://192.141.98.91:8000/play/a1yz/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Warner Op 12
+#EXTINF:-1 group-title="Cine y series",Warner Op 12
 http://209.14.108.65:8000/play/a016/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Warner Op 13
+#EXTINF:-1 group-title="Cine y series",Warner Op 13
 http://190.119.112.28:8000/play/a06h/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Warner Op 14
+#EXTINF:-1 group-title="Cine y series",Warner Op 14
 http://190.61.42.218:9000/play/a04d/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Warner Op 15
+#EXTINF:-1 group-title="Cine y series",Warner Op 15
 http://181.78.21.38:8000/play/a02h/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Warner Op 16
+#EXTINF:-1 group-title="Cine y series",Warner Op 16
 http://45.182.22.53:8000/play/a0ar/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Warner Op 17
+#EXTINF:-1 group-title="Cine y series",Warner Op 17
 http://45.182.22.53:8000/play/a0b3/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Warner Op 18
+#EXTINF:-1 group-title="Cine y series",Warner Op 18
 http://181.66.249.246:8000/play/a0fy/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Warner Op 19
+#EXTINF:-1 group-title="Cine y series",Warner Op 19
 http://192.141.98.91:8000/play/a0yy/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Warner Op 20
+#EXTINF:-1 group-title="Cine y series",Warner Op 20
 http://45.186.254.75:8000/play/a012/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Warner Op 21
+#EXTINF:-1 group-title="Cine y series",Warner Op 21
 http://45.191.100.217:9800/play/a0g7/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Warner Op 22
+#EXTINF:-1 group-title="Cine y series",Warner Op 22
 http://181.78.88.113:9800/play/a0g7/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Warner Op 23
+#EXTINF:-1 group-title="Cine y series",Warner Op 23
 http://181.78.61.202:8000/play/a021
-#EXTINF:-1 group-title="Entretenimiento",Warner Op 24
+#EXTINF:-1 group-title="Cine y series",Warner Op 24
 http://38.56.111.14:8000/play/a00c/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Warner Op 25
+#EXTINF:-1 group-title="Cine y series",Warner Op 25
 http://45.188.229.33:8000/play/a18o/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Warner Op 26
+#EXTINF:-1 group-title="Cine y series",Warner Op 26
 http://45.5.117.57:8200/play/a036/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Warner Op 27
+#EXTINF:-1 group-title="Cine y series",Warner Op 27
 http://45.5.117.57:8200/play/a02u/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Warner Op 28
+#EXTINF:-1 group-title="Cine y series",Warner Op 28
 http://38.65.175.84:8000/play/a0cf/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Warner Op 29
+#EXTINF:-1 group-title="Cine y series",Warner Op 29
 http://45.170.130.224:8000/play/a01u/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Warner Op 30
+#EXTINF:-1 group-title="Cine y series",Warner Op 30
 http://45.188.229.33:8000/play/a1in/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Warner Op 31
+#EXTINF:-1 group-title="Cine y series",Warner Op 31
 http://45.188.229.33:8000/play/a10a/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Warner Op 32
+#EXTINF:-1 group-title="Cine y series",Warner Op 32
 http://181.224.255.210:8001/play/a0od/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Warner Op 33
+#EXTINF:-1 group-title="Cine y series",Warner Op 33
 http://38.224.231.176:8000/play/a03l/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Warner Op 34
+#EXTINF:-1 group-title="Cine y series",Warner Op 34
 http://38.210.105.10:8000/play/a0f8/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Warner Op 35
+#EXTINF:-1 group-title="Cine y series",Warner Op 35
 http://38.199.5.160:8000/play/a0ej/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Warner Op 36
+#EXTINF:-1 group-title="Cine y series",Warner Op 36
 http://181.225.96.99:8000/play/a071/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Warner Op 37
+#EXTINF:-1 group-title="Cine y series",Warner Op 37
 http://181.225.96.100:8000/play/a071/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Warner Op 38
+#EXTINF:-1 group-title="Cine y series",Warner Op 38
 http://181.225.96.98:8000/play/a071/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Warner Op 39
+#EXTINF:-1 group-title="Cine y series",Warner Op 39
 http://181.225.96.101:8000/play/a071/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Warner Op 40
+#EXTINF:-1 group-title="Cine y series",Warner Op 40
 http://181.225.96.102:8000/play/a071/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Watch it scream!
+#EXTINF:-1 group-title="Cine y series",Watch it scream!
 https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=2246
 #EXTINF:-1 group-title="Entretenimiento",Waterbear
 https://amg01415-waterbearnetwor-waterbear-samsunguk-1h0y8.amagi.tv/playlist/amg01415-waterbearnetwor-waterbear-samsunguk/playlist.m3u8
@@ -6393,10 +6051,6 @@ https://amg01415-waterbearnetwor-waterbear-samsunguk-1h0y8.amagi.tv/playlist/amg
 https://waypoint-waypointtv-firetv.amagi.tv/playlist.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Wayra tv
 https://live-evg11.tv360.bitel.com.pe/bitel/wayratv/playlist.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Wbtv 64.1
-https://d2ugl2g2gz1giy.cloudfront.net/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Wcetv digital channel 31.8
-https://h5cul1yar48um3t.wcetv.com/hls/wcetv318.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Wcot
 https://stream.talgov.net/WCOT/smil:WCOT.smil/playlist.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Weathernation
@@ -6419,101 +6073,99 @@ https://cablered.iptvperu.tv:1936/cablered/west/playlist.m3u8
 http://38.210.105.10:8000/play/a0bn/index.m3u8
 #EXTINF:-1 group-title="Entretenimiento",West Op 3
 http://181.224.255.210:8001/play/a0rq/index.m3u8?hls
-#EXTINF:-1 group-title="Entretenimiento",Western Op 1
+#EXTINF:-1 group-title="Cine y series",Western Op 1
 https://jmp2.uk/plu-5e8df4bc16e34700077e77d3.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Westerns 4u
+#EXTINF:-1 group-title="Cine y series",Westerns 4u
 http://181.224.255.210:8001/play/a0rq/index.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Wggs-tv 16.1
 https://wggstv16.ddns.net:9953/hls/WGGS1.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Whiplash
+#EXTINF:-1 group-title="Cine y series",Whiplash
 https://cdn.whiplash.cc/whiplash/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Whiplash ii
+#EXTINF:-1 group-title="Cine y series",Whiplash ii
 https://cdn.whiplash.cc/whiplash-2/index.m3u8
 #EXTINF:-1 group-title="Entretenimiento",White plains community media
 https://stream.swagit.com/live-edge/whiteplainsny/smil:std-4x3-1-b/playlist.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Whoh-tv
-https://stream.swagit.com/live-edge/hastingsonhudsonny/smil:std-4x3-1-a/playlist.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Wild 'n out
 https://jmp2.uk/plu-5d48678d34ceb37d3c458a55.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Willamette falls media center
 https://reflect-greater-clackamas-county-tv.cablecast.tv/live-7/live/stream-4/live.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Willax lima
+#EXTINF:-1 group-title="Noticias",Willax lima
 http://38.224.48.4:8000/play/a0el/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Willax Op 1
+#EXTINF:-1 group-title="Noticias",Willax Op 1
 http://45.5.57.58:8000/play/a06y/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Willax Op 2
+#EXTINF:-1 group-title="Noticias",Willax Op 2
 http://190.119.168.226:4000/play/a02k/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Willax Op 3
+#EXTINF:-1 group-title="Noticias",Willax Op 3
 http://45.186.254.75:8000/play/a0ex/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Willax Op 4
+#EXTINF:-1 group-title="Noticias",Willax Op 4
 http://190.119.112.28:8000/play/a07z/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Willax Op 5
+#EXTINF:-1 group-title="Noticias",Willax Op 5
 http://181.66.253.160:8000/play/a0hx/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Willax Op 6
+#EXTINF:-1 group-title="Noticias",Willax Op 6
 http://190.119.143.218:8000/play/a0ju/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Willax Op 7
+#EXTINF:-1 group-title="Noticias",Willax Op 7
 http://192.141.98.91:8000/play/a1y1/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Willax Op 8
+#EXTINF:-1 group-title="Noticias",Willax Op 8
 http://45.186.254.75:8000/play/a0c6/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Willax Op 9
+#EXTINF:-1 group-title="Noticias",Willax Op 9
 http://201.240.104.137:8000/play/a07d/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Willax Op 10
+#EXTINF:-1 group-title="Noticias",Willax Op 10
 http://177.53.153.21:8000/play/a0kb/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Willax Op 11
+#EXTINF:-1 group-title="Noticias",Willax Op 11
 http://181.66.249.246:8000/play/a01z/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Willax Op 12
+#EXTINF:-1 group-title="Noticias",Willax Op 12
 http://190.119.168.226:4000/play/a0fi/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Willax Op 13
+#EXTINF:-1 group-title="Noticias",Willax Op 13
 http://38.56.111.14:8000/play/a033/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Willax Op 14
+#EXTINF:-1 group-title="Noticias",Willax Op 14
 http://45.188.229.33:8000/play/a1f7/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Willax Op 15
+#EXTINF:-1 group-title="Noticias",Willax Op 15
 http://45.188.229.33:8000/play/a0v0/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Willax Op 16
+#EXTINF:-1 group-title="Noticias",Willax Op 16
 http://190.108.83.69:8000/play/a07t/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Willax Op 17
+#EXTINF:-1 group-title="Noticias",Willax Op 17
 http://181.224.255.210:8001/play/a0sp/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Willax Op 18
+#EXTINF:-1 group-title="Noticias",Willax Op 18
 http://190.108.80.138:8000/play/a0jq/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Willax Op 19
+#EXTINF:-1 group-title="Noticias",Willax Op 19
 http://38.224.231.176:8000/play/a082/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Willax Op 20
+#EXTINF:-1 group-title="Noticias",Willax Op 20
 http://190.93.224.42/WILLAX/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Willax Op 21
+#EXTINF:-1 group-title="Noticias",Willax Op 21
 http://38.56.111.14:8000/play/a040/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Willax resp
+#EXTINF:-1 group-title="Noticias",Willax resp
 http://177.53.153.21:8000/play/a19e/index.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Wimn-tv
 https://video2.getstreamhosting.com:1936/8040/8040/playlist.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Win Op 1
+#EXTINF:-1 group-title="Deportes",Win Op 1
 http://152.231.29.139:8000/play/a0g4/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Win Op 2
+#EXTINF:-1 group-title="Deportes",Win Op 2
 http://38.19.41.143:8000/play/a0cm/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Win Op 3
+#EXTINF:-1 group-title="Deportes",Win Op 3
 http://190.60.60.114:8000/play/a00p/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Win Op 4
+#EXTINF:-1 group-title="Deportes",Win Op 4
 http://45.188.229.33:8000/play/a0w6/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Win Op 5
+#EXTINF:-1 group-title="Deportes",Win Op 5
 http://38.224.231.176:8000/play/a0dx/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Win Op 6
+#EXTINF:-1 group-title="Deportes",Win Op 6
 http://181.225.96.99:8000/play/a088/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Win Op 7
+#EXTINF:-1 group-title="Deportes",Win Op 7
 http://181.225.96.100:8000/play/a088/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Win Op 8
+#EXTINF:-1 group-title="Deportes",Win Op 8
 http://181.225.96.98:8000/play/a088/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Win Op 9
+#EXTINF:-1 group-title="Deportes",Win Op 9
 http://181.225.96.101:8000/play/a088/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Win Op 10
+#EXTINF:-1 group-title="Deportes",Win Op 10
 http://181.225.96.102:8000/play/a088/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Win+ Op 1
+#EXTINF:-1 group-title="Deportes",Win+ Op 1
 http://186.148.184.22:8000/play/a0ih/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Win+ Op 2
+#EXTINF:-1 group-title="Deportes",Win+ Op 2
 http://181.78.21.38:8000/play/a07r/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Win+ Op 3
+#EXTINF:-1 group-title="Deportes",Win+ Op 3
 http://wispcinema2.sytes.net:25461/play/JayomOVSAUQ-NK0hQUhQMdgqAb7fmFlc4XbmHc38TPM/ts
 #EXTINF:-1 group-title="Entretenimiento",Window tv
 https://cdn.whiplash.cc/whiplash-windowtv/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Wine watches & whiskey
+#EXTINF:-1 group-title="Estilo de vida",Wine watches & whiskey
 https://w3-orka.b-cdn.net/W3-ORKA/index.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Wipe out
 https://jmp2.uk/plu-5ed6828192e8b3000743ef61.m3u8
@@ -6527,20 +6179,14 @@ https://edge.enhdtv.com/8150/index.m3u8
 https://nbculocallive.akamaized.net/hls/live/2037499/puertorico/stream2/master.m3u8
 #EXTINF:-1 group-title="Entretenimiento",World channel
 https://world.lls.pbs.org/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento",World channel wgtv
-https://wgtvdt3.lls.pbs.org/wgtvdt3-cmaf-hls.m3u8
 #EXTINF:-1 group-title="Entretenimiento",World poker tour
 https://d2e00kr7m9coe4.cloudfront.net/scheduler/scheduleMaster/406.m3u8
 #EXTINF:-1 group-title="Entretenimiento",World poker tour (internacional)
 https://amg00218-wptenterprisesi-wptespanol-samsungspain-9s2tf.amagi.tv/ts-eu-w1-n2/playlist/amg00218-wptenterprisesi-wptespanol-samsungspain/playlist.m3u8
-#EXTINF:-1 group-title="Entretenimiento",World tv guatemala
-https://183.giatvcdn.com/giatv/giatv-worldtvgt/worldtvgt/playlist.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Wrua-dt1 (tiva tv)
 https://link.frontlayer.com/services/hls2/fl496518/index.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Wtv
 https://live-evg7.tv360.bitel.com.pe/bitel/ncanalSRT/playlist.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Wtv canal 20 (nicaragua) Op 1
-https://cloudvideo.servers10.com:8081/8130/index.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Wu tang collection
 https://dbrb49pjoymg4.cloudfront.net/10001/99991745/hls/master.m3u8?ads.xumo_channelId=99991745
 #EXTINF:-1 group-title="Entretenimiento",Wuam+
@@ -6553,8 +6199,6 @@ https://video1.getstreamhosting.com:1936/8152/8152/playlist.m3u8
 https://2-fss-2.streamhoster.com/pl_138/amlst:207282-6094500/playlist.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Wwon-tv channel 48
 https://tv2.fastcast4u.com:3943/stream/play.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Wwxy-dt1 (boricua tv)
-https://2-fss-2.streamhoster.com/pl_138/amlst:201284-1347630/playlist.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Wxwz-ld 23.1
 https://5bf8041cb3fed.streamlock.net/mastvpr/mastvpr/playlist.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Xfc tv
@@ -6599,20 +6243,12 @@ https://younghollywood-rakuten-samsung.amagi.tv/playlist.m3u8
 https://gist.githubusercontent.com/iptvonlinetv/8a6b2f12e5e968537378f1245cea02c9/raw/78bf84476f8e24cc8ea9d5ac24855078c61b18db/udp305.575.530:3030.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Yta tv
 https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=16767
-#EXTINF:-1 group-title="Entretenimiento",Yu-gi-oh Op 1
+#EXTINF:-1 group-title="Anime",Yu-gi-oh Op 1
 https://amg01796-amg01796c19-rakuten-gb-7486.playouts.now.amagi.tv/playlist/amg01796-fastmediafast-yugioh2en-rakutengb/playlist.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Yu-gi-oh Op 2
+#EXTINF:-1 group-title="Anime",Yu-gi-oh Op 2
 https://jmp2.uk/plu-5fceaab478f2af00080ff51f.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Yu-gi-oh! en español
+#EXTINF:-1 group-title="Anime",Yu-gi-oh! en español
 https://amg01796-amg01796c18-rakuten-es-7491.playouts.now.amagi.tv/playlist/amg01796-fastmediafast-yugiohees-rakutenes/playlist.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Yuma77
-https://securestream10.champds.com/LIVE/YumaCoAZLIVE/YumaCoAZLIVE.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Yuma channel 72
-https://livestream.telvue.com/yumaaz1/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Yuma channel 73
-https://livestream.telvue.com/yumaaz2/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
-#EXTINF:-1 group-title="Entretenimiento",Yurimaguas tv
-https://live-evg7.tv360.bitel.com.pe/bitel/yurimaguastvSRT/playlist.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Yurivision
 https://live-evg5.tv360.bitel.com.pe/bitel/yurivisionSRT/playlist.m3u8
 #EXTINF:-1 group-title="Entretenimiento",Z nation
@@ -6963,7 +6599,7 @@ https://hwlive.streamingmediahosting.com/14215-live/0_obd393sh/playlist.m3u8
 https://cloud.tvomix.com/CUMBIAMIX/index.m3u8
 #EXTINF:-1 group-title="Musica",Dance fm
 https://5eaccbab48461.streamlock.net:1936/dancefm_1/dancefm_1/playlist.m3u8
-#EXTINF:-1 group-title="Musica",Energy tv. Fashion
+#EXTINF:-1 group-title="Estilo de vida",Energy tv. Fashion
 https://59ec5453559f0.streamlock.net/energytvDJ/smil:WEB/playlist.m3u8
 #EXTINF:-1 group-title="Musica",Energy tv. Music
 https://59ec5453559f0.streamlock.net/energytvmusic/smil:WEB/playlist.m3u8
@@ -7347,3 +6983,4 @@ https://jmp2.uk/rok-1d889b474b205fe385a2c552aa909b94.m3u8
 https://jmp2.uk/rok-7b5699f58b2b54be9da4d23fe354fb59.m3u8
 #EXTINF:-1 group-title="Telenovelas",Zylo todo novelas
 https://dtsszjrztq9ti.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-yshah5p4v45g1/ToDoNovelas_ES.m3u8
+
